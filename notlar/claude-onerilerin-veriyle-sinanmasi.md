@@ -91,20 +91,20 @@ Her öneri için üç soru sordum: Türkiye verisi öneriyi destekliyor mu, ulus
 **Veri ne diyor?**
 - Ocak–Ekim cari açık 2025’te 18,6, 2026’da 26,8 milyar USD (TCMB). 12 aylık açık 38,4 milyar USD.
 - Kasım’da ihracat 24,56 milyar USD (+%9,1), ithalat 34,99 milyar USD (+%14,7), karşılama oranı %70,2 (Ticaret Bakanlığı).
-- Üçüncü çeyrekte reel ihracat −%0,6 (TÜİK). Nominal artışla reel düşüş birlikte duruyor.
+- Üçüncü çeyrekte mal ve hizmet ihracatı reel olarak −%0,6 (TÜİK, milli gelir). Bu, Kasım’daki nominal artışla aynı dönem değil; ikisi birlikte bir fiyat-miktar ayrıştırması yerine geçmez.
 - Ekim’de ithalat 32,58 milyar USD (+%3,4). Enerji ve altın hariç ithalat ise %0,8 azaldı (23,67 milyar USD). Yani ithalattaki artışın tamamı enerji ve altından geliyor: bu iki kalem birlikte 8,91 milyar USD, yıllık yaklaşık +%16 (TÜİK, Ekim 2026 dış ticaret bülteni). Enerji ve altın hariç ticaret 402 milyon USD fazla veriyor.
 - Haberlerde geçen “enerji ithalatı +%72” rakamını TÜİK bülteninde doğrulayamadım, çünkü bülten enerjiyi ayrı vermiyor. Bu yüzden metinde kullanmadım.
 - AB’ye CBAM kapsamındaki ihracat 2025’te 11,7 milyar avro; 2026 için tahmini CBAM maliyeti 1,66 milyar avro, bunun yaklaşık %65’i çelik (Fastmarkets analizi, resmî değil).
 
 **Kanıt ne diyor?** Bu öneri için nedensel çalışma toplamadım. CBAM kesin dönemi 1 Ocak 2026’da başladı (Avrupa Komisyonu).
 
-**Önerim:** “İhracat faturası arttı diye rekabet gücü arttı sonucuna varma” uyarısı veriyle doğrulanıyor: nominal ihracat artarken reel ihracat düştü. Başlangıç verilerine cari açıktaki kötüleşme ve enerji ile altın ithalatı eklenmeli, çünkü açığın kaynağı çekirdek ticaret değil. CBAM maliyetinin çoğu çelikte toplandığına göre, emisyon ölçümü ve doğrulama desteği önce çelikten başlayabilir.
+**Önerim:** “İhracat faturası arttı diye rekabet gücü arttı sonucuna varma” uyarısı dikkate değer: üçüncü çeyrekte reel ihracat düştü, aylık nominal rakamlar ise artıyor. Aynı dönem için fiyat ve miktar ayrıştırması yapılmadan rekabet gücü sonucu çıkarılmamalı. Başlangıç verilerine cari açıktaki kötüleşme ve enerji ile altın ithalatı eklenmeli, çünkü açığın kaynağı çekirdek ticaret değil. CBAM maliyetinin çoğu çelikte toplandığına göre, emisyon ölçümü ve doğrulama desteği önce çelikten başlayabilir.
 
 ## 6. Finansman ve denetim
 
 **Veri ne diyor?**
 - Ocak–Ekim 2026 bütçe açığı 2,32 trilyon TL; bir yıl önce 1,44 trilyon TL (Hazine ve Maliye Bakanlığı).
-- 2026 yıl sonu açık tahmini 2,63 trilyon TL (SBB). 2027 bütçe teklifinde açık 3,87 trilyon TL (ikincil kaynak, doğrulanmalı).
+- 2026 yıl sonu açık tahmini 2,63 trilyon TL (SBB). 2027 bütçe teklifinde açık 3,87 trilyon TL, faiz gideri 3,98 trilyon TL (SBB, 2027 Merkezi Yönetim Bütçe Kanunu Teklifi; açık, teklifin 1. ve 2. maddelerinden hesaplandı). Bu rakamlar Ocak–Ekim gerçekleşmesiyle aynı tür değil, karşılaştırılmamalı.
 - 2026 bütçe kanununda faiz gideri 2,74 trilyon TL.
 
 **Hesap:** Tekir’in orta senaryodaki toplam pilot maliyeti yaklaşık 1,90 milyar TL. Bu, 2026 yıl sonu açık tahmininin yaklaşık binde 0,7’si, 2026 faiz giderinin binde 0,7’si. Pilot bütçesi mali açıdan küçük. Asıl mali soru, olumlu sonuç çıkarsa ulusal ölçeğe büyütmenin maliyeti.
@@ -116,8 +116,8 @@ Her öneri için üç soru sordum: Türkiye verisi öneriyi destekliyor mu, ulus
 Tekir daha iyimser olmak için dört şart sayıyor. Bugünkü veriye göre hiçbiri karşılanmış değil:
 - **Hizmet enflasyonu düşüyor mu?** %36,21; manşetin 6 puan üstünde.
 - **Beklentiler düşüyor mu?** Hanehalkı düşüyor (52,2 → 43,2), piyasa yükseliyor (23,5 → 24,0).
-- **Makine yatırımı artıyor mu?** Üçüncü çeyrekte toplam yatırım −%1,0 (TÜİK).
-- **İmalatta çalışılan saat artıyor mu?** Sanayide yıllık −%2,6, çeyreklik −%3,2 (TÜİK, İşgücü Girdi Endeksleri III. Çeyrek 2026). Toplam −%0,6 yıllık, −%2,1 çeyreklik. Bir önceki çeyrekte sanayi yıllık +%0,2 idi.
+- **Makine yatırımı artıyor mu?** Üçüncü çeyrekte makine-teçhizat yatırımı yıllık −%1,6 (SBB, TÜİK verisi). Toplam sabit sermaye yatırımı ayrıca −%1,0.
+- **İmalatta çalışılan saat artıyor mu?** Bülten imalatı ayrı vermiyor, sanayi toplamını veriyor (madencilik ve enerji dahil). Sanayide yıllık −%2,6, çeyreklik −%3,2 (TÜİK, İşgücü Girdi Endeksleri III. Çeyrek 2026). Toplam −%0,6 yıllık, −%2,1 çeyreklik. Bir önceki çeyrekte sanayi yıllık +%0,2 idi.
 
 Bu tablo Tekir’in “temkinli iyimser” duruşuyla uyumlu.
 

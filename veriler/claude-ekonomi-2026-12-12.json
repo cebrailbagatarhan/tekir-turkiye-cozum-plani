@@ -12299,7 +12299,7 @@
    "status": "resmî program öngörüsü",
    "source": "Bütçe teklifi (Dünya gazetesi aktarımı)",
    "source_url": "https://www.dunya.com/ekonomi/2027-butcesi-aciklandi-273-trilyon-liralik-harcama-39-trilyon-liralik-acik-haberi-844112",
-   "note": "[ikincil kaynak: resmî sayfada doğrulanmalı] ikincil kaynak; 27 trilyon 276 milyar TL"
+   "note": "[ikincil kaynak: resmî sayfada doğrulanmalı] ikincil kaynak; 27 trilyon 276 milyar TL | Konsolide tutar resmî belgede bulunamadı; gider − gelir farkı (3.868) kanun teklifinden hesaplanan açıkla tutarlı"
   },
   {
    "category": "Para, finans ve maliye",
@@ -12309,9 +12309,9 @@
    "value": 3975.0,
    "unit": "milyar TL",
    "status": "resmî program öngörüsü",
-   "source": "Bütçe teklifi (Dünya gazetesi aktarımı)",
-   "source_url": "https://www.dunya.com/ekonomi/2027-butcesi-aciklandi-273-trilyon-liralik-harcama-39-trilyon-liralik-acik-haberi-844112",
-   "note": "[ikincil kaynak: resmî sayfada doğrulanmalı] ikincil kaynak; 3 trilyon 975 milyar TL"
+   "source": "Strateji ve Bütçe Başkanlığı (2027 MYB Kanunu Teklifi)",
+   "source_url": "https://www.sbb.gov.tr/wp-content/uploads/2026/10/2027-MYB-KanunuTeklifi.pdf",
+   "note": "A cetveli faiz giderleri toplamı 3.975.000.000.000 TL; resmî belgede okundu"
   },
   {
    "category": "Para, finans ve maliye",
@@ -12323,7 +12323,7 @@
    "status": "resmî program öngörüsü",
    "source": "Bütçe teklifi (Dünya gazetesi aktarımı)",
    "source_url": "https://www.dunya.com/ekonomi/2027-butcesi-aciklandi-273-trilyon-liralik-harcama-39-trilyon-liralik-acik-haberi-844112",
-   "note": "[ikincil kaynak: resmî sayfada doğrulanmalı] ikincil kaynak; 23 trilyon 408 milyar TL"
+   "note": "[ikincil kaynak: resmî sayfada doğrulanmalı] ikincil kaynak; 23 trilyon 408 milyar TL | Konsolide tutar resmî belgede bulunamadı; gider − gelir farkı (3.868) kanun teklifinden hesaplanan açıkla tutarlı"
   },
   {
    "category": "Para, finans ve maliye",
@@ -12333,9 +12333,9 @@
    "value": -3868.0,
    "unit": "milyar TL",
    "status": "resmî program öngörüsü",
-   "source": "Bütçe teklifi (Dünya gazetesi aktarımı)",
-   "source_url": "https://www.dunya.com/ekonomi/2027-butcesi-aciklandi-273-trilyon-liralik-harcama-39-trilyon-liralik-acik-haberi-844112",
-   "note": "[ikincil kaynak: resmî sayfada doğrulanmalı] ikincil kaynak; 3 trilyon 868 milyar TL açık; GSYH'ye oran %3.5 (deprem hariç %2.8)"
+   "source": "Strateji ve Bütçe Başkanlığı (2027 MYB Kanunu Teklifi)",
+   "source_url": "https://www.sbb.gov.tr/wp-content/uploads/2026/10/2027-MYB-KanunuTeklifi.pdf",
+   "note": "Kanun teklifinden hesaplandı: genel bütçe ödeneği 27.030,97 − genel bütçe geliri 23.149,88 = 3.881,09 milyar TL; özel bütçeli idarelerin gelir fazlası 13,00 milyar TL düşülünce 3.868,09 milyar TL açık"
   },
   {
    "category": "Para, finans ve maliye",

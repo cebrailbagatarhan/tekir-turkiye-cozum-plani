@@ -31,8 +31,8 @@ Tekir’in `ekonomi-2026-12-12.csv` dosyasını tamamlamak için topladığım v
 ## Güvenilirlik
 
 - Satırların büyük çoğunluğu resmî sayfadan (TÜİK veri portalı, TCMB, bakanlıklar, uluslararası kurumlar) okundu.
-- **64 satırın notu `[ikincil kaynak: resmî sayfada doğrulanmalı]` ile başlıyor.** Bunlar haber sitesi veya aracı kaynaktan geldi. Politika metninde kullanmadan önce resmî sayfada kontrol edilmeli. Örnekler: enerji ithalatı, 2027 bütçe teklifi, swap hariç net rezerv.
-- İlk sürümde ikincil olan sanayi üretimi (Ekim 2026) ve çalışılan saat endeksi (II. ve III. çeyrek 2026) satırları TÜİK bültenlerinde okundu ve kaynakları TÜİK olarak düzeltildi. Ekim 2026 dış ticaret bülteninden 14 satır eklendi.
+- **62 satırın notu `[ikincil kaynak: resmî sayfada doğrulanmalı]` ile başlıyor.** Bunlar haber sitesi veya aracı kaynaktan geldi. Politika metninde kullanmadan önce resmî sayfada kontrol edilmeli. Örnekler: enerji ithalatı, 2027 bütçe teklifinin konsolide gider ve gelir toplamları, swap hariç net rezerv.
+- İlk sürümde ikincil olan sanayi üretimi (Ekim 2026) ve çalışılan saat endeksi (II. ve III. çeyrek 2026) satırları TÜİK bültenlerinde okundu ve kaynakları TÜİK olarak düzeltildi. Ekim 2026 dış ticaret bülteninden 14 satır eklendi. 2027 bütçe teklifinin faiz gideri ve açığı SBB’nin kanun teklifi belgesine bağlandı.
 - Aynı gösterge için farklı kurumların tahmini ayrı satırlarda duruyor (ör. IMF ve OECD 2027 büyüme tahmini 3,6 ve 3,5). `source` sütunu ayırt eder.
 - Bazı değerler uzak tarayıcı veya önbellek kopyasından okundu; `note` sütununda belirtildi.
 
