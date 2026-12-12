@@ -168,6 +168,16 @@ if f.exists():
              "https://rplumber.ilo.org/data/indicator/?id=EMP_NIFL_SEX_ECO_RT_A&ref_area=TUR&format=.csv",
              "ILO kayıt dışılık tanımı; TÜİK'in 'sosyal güvenliğe kayıtlı olmama' oranından farklı olabilir", "işgücü")
 
+f = HAM / "ilostat" / "HOW_TEMP_SEX_ECO_NB_A.csv"
+if f.exists():
+    for r in csv.DictReader(f.open(encoding="utf-8-sig")):
+        ad_ = {"ECO_AGGREGATE_MAN": "imalat", "ECO_AGGREGATE_TOTAL": "tüm sektörler"}.get(r["classif1"])
+        if r["sex"] == "SEX_T" and ad_:
+            ekle(f"Çalışan başına haftalık fiili çalışma saati, {ad_}", "TR", r["time"], r["obs_value"] or None, "saat",
+                 "gerçekleşme", "ILOSTAT (kaynak: TÜİK HİA)",
+                 "https://rplumber.ilo.org/data/indicator/?id=HOW_TEMP_SEX_ECO_NB_A&ref_area=TUR&format=.csv",
+                 "İstihdam edilenlerin ana işte fiilen çalıştığı ortalama saat", "işgücü")
+
 f = HAM / "ilostat" / "EMP_TEMP_SEX_ECO_NB_A.csv"
 if f.exists():
     rows = [r for r in csv.DictReader(f.open(encoding="utf-8-sig")) if r["sex"] == "SEX_T" and r["classif1"].startswith("ECO_SECTOR")]

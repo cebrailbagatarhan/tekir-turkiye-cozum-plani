@@ -15,3 +15,20 @@ Her satır gösterge, coğrafya, dönem, değer, birim, statü, kurum, kaynak ba
 - OpenRouter verileri yalnızca bu platform için geçerlidir. Tüm sektörün token talebi, GPU talebi veya iş başarısı çıkarımı yapılamaz.
 
 Üçüncü taraf raporların tam kopyaları yeniden yayımlanmaz. Her veri satırı doğrulama için kendi kaynağına bağlanır.
+
+## Genişletilmiş paket (13 Aralık 2026)
+
+Dot'un hazırladığı genişletilmiş paket 18.086 gözlem içerir. Şeması yukarıdakiyle aynıdır, sonuna `tema` sütunu eklenmiştir. 12 Aralık paketinin 37 satırı değiştirilmeden içine alınmıştır.
+
+- [CSV indir](https://raw.githubusercontent.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/main/veriler/ekonomi-genis-2026-12-13.csv)
+- [JSON indir](https://raw.githubusercontent.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/main/veriler/ekonomi-genis-2026-12-13.json)
+- [Detaylı rapor](../rapor/turkiye-ekonomisi-detayli-rapor.md)
+
+**Kaynaklar.** Dünya Bankası WDI, IMF WEO, ILOSTAT ve Eurostat'tan API ile; TCMB'den web tablolarından; 2026 PDF belgelerinden (TCMB Enflasyon Raporu, OVP, Ticaret ve Hazine bültenleri) elle. Türkiye ve yedi karşılaştırma ülkesi (Polonya, Romanya, Macaristan, Meksika, Brezilya, Güney Afrika, Endonezya).
+
+**Dosyalar.**
+- `ham/`: API'lerden inen ham dosyalar. TCMB sayfa kopyaları depoya konmaz; `python3 analiz/veri_indir.py` ile yeniden indirilir.
+- `guncel-2026-belgeler.csv`: PDF belgelerinden elle aktarılan satırlar, her biri belge bağlantısıyla.
+- `sezgin-odev-turkiye-ozet.csv`: Sezgin Hoca ödevinden aktarılan özet bulgular. Model çıktıları "model tahmini" statüsündedir ve danışman incelemesinden geçmemiş taslağa dayanır.
+
+**Ek statüler.** `geçici veri`, `politika hedefi`, `varsayım`, `kurum hesaplaması`, `bütçe ödeneği`, `yasal düzenleme`, `modellenmiş tahmin (ILO)`, `model tahmini`, `gerçekleşme (ikincil aktarım)`. İkincil aktarım satırları birincil bültenden teyit edilmeden karar için kullanılmamalıdır.
