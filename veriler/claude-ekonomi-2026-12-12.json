@@ -8097,9 +8097,9 @@
    "value": 24.4,
    "unit": "%",
    "status": "anket gerçekleşmesi",
-   "source": "TEPAV İstihdam İzleme Bülteni (TÜİK verisi), Yeniçağ haberi",
-   "source_url": "https://www.yenicaggazetesi.com/gorunmeyen-emek-kayit-disi-calisan-sayisi-8-milyona-yaklasti-1070247h.htm",
-   "note": "[ikincil kaynak: resmî sayfada doğrulanmalı] ikincil kaynak; yaklaşık 8 milyon kayıt dışı çalışan; III. çeyrek 2026 oranı bulunamadı"
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/57963",
+   "note": "İşgücü Girdi Endeksleri III. Çeyrek 2026 bülteni (23.11.2026), TÜİK sayfasında okundu; çeyreklik: mevsim ve takvim etkisinden arındırılmış"
   },
   {
    "category": "İşgücü ve üretim",
@@ -8109,9 +8109,9 @@
    "value": -2.6,
    "unit": "%",
    "status": "geçici gerçekleşme",
-   "source": "TÜİK (Foreks aracılığıyla)",
-   "source_url": "https://www.foreks.com/haber/detay/6b03e73079fe376afd6d8ed5/PICNEWS/tr/turkiye-de-istihdam-artarken-calisilan-saat-azaldi-isgucu-maliyeti-yuzde-37-yukseldi-23-11-26/",
-   "note": "[ikincil kaynak: resmî sayfada doğrulanmalı] İşgücü Girdi Endeksleri, yıllık değişim; TÜİK verisi Foreks haberinden (yayım 23.11.2026); imalat ayrıca verilmemiş, 'sanayi' toplamı"
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/57963",
+   "note": "İşgücü Girdi Endeksleri III. Çeyrek 2026 bülteni (23.11.2026), TÜİK sayfasında okundu; yıllık: takvim etkisinden arındırılmış"
   },
   {
    "category": "İşgücü ve üretim",
@@ -8121,9 +8121,9 @@
    "value": 0.9,
    "unit": "%",
    "status": "geçici gerçekleşme",
-   "source": "TÜİK (Foreks aracılığıyla)",
-   "source_url": "https://www.foreks.com/haber/detay/6b03e73079fe376afd6d8ed5/PICNEWS/tr/turkiye-de-istihdam-artarken-calisilan-saat-azaldi-isgucu-maliyeti-yuzde-37-yukseldi-23-11-26/",
-   "note": "[ikincil kaynak: resmî sayfada doğrulanmalı] İşgücü Girdi Endeksleri, yıllık değişim; TÜİK verisi Foreks haberinden (yayım 23.11.2026); imalat ayrıca verilmemiş, 'sanayi' toplamı"
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/57963",
+   "note": "İşgücü Girdi Endeksleri III. Çeyrek 2026 bülteni (23.11.2026), TÜİK sayfasında okundu; yıllık: takvim etkisinden arındırılmış"
   },
   {
    "category": "İşgücü ve üretim",
@@ -8133,9 +8133,9 @@
    "value": 0.1,
    "unit": "%",
    "status": "geçici gerçekleşme",
-   "source": "TÜİK (Foreks aracılığıyla)",
-   "source_url": "https://www.foreks.com/haber/detay/6b03e73079fe376afd6d8ed5/PICNEWS/tr/turkiye-de-istihdam-artarken-calisilan-saat-azaldi-isgucu-maliyeti-yuzde-37-yukseldi-23-11-26/",
-   "note": "[ikincil kaynak: resmî sayfada doğrulanmalı] İşgücü Girdi Endeksleri, yıllık değişim; TÜİK verisi Foreks haberinden (yayım 23.11.2026); imalat ayrıca verilmemiş, 'sanayi' toplamı"
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/57963",
+   "note": "İşgücü Girdi Endeksleri III. Çeyrek 2026 bülteni (23.11.2026), TÜİK sayfasında okundu; yıllık: takvim etkisinden arındırılmış"
   },
   {
    "category": "İşgücü ve üretim",
@@ -8145,9 +8145,9 @@
    "value": -0.6,
    "unit": "%",
    "status": "geçici gerçekleşme",
-   "source": "TÜİK (Foreks aracılığıyla)",
-   "source_url": "https://www.foreks.com/haber/detay/6b03e73079fe376afd6d8ed5/PICNEWS/tr/turkiye-de-istihdam-artarken-calisilan-saat-azaldi-isgucu-maliyeti-yuzde-37-yukseldi-23-11-26/",
-   "note": "[ikincil kaynak: resmî sayfada doğrulanmalı] İşgücü Girdi Endeksleri, yıllık değişim; TÜİK verisi Foreks haberinden (yayım 23.11.2026); imalat ayrıca verilmemiş, 'sanayi' toplamı"
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/57963",
+   "note": "İşgücü Girdi Endeksleri III. Çeyrek 2026 bülteni (23.11.2026), TÜİK sayfasında okundu; yıllık: takvim etkisinden arındırılmış"
   },
   {
    "category": "İşgücü ve üretim",
@@ -8157,9 +8157,9 @@
    "value": -1.2,
    "unit": "%",
    "status": "geçici gerçekleşme",
-   "source": "TÜİK (Foreks aracılığıyla)",
-   "source_url": "https://www.foreks.com/haber/detay/6b03e73079fe376afd6d8ed5/PICNEWS/tr/turkiye-de-istihdam-artarken-calisilan-saat-azaldi-isgucu-maliyeti-yuzde-37-yukseldi-23-11-26/",
-   "note": "[ikincil kaynak: resmî sayfada doğrulanmalı] İşgücü Girdi Endeksleri, yıllık değişim; TÜİK verisi Foreks haberinden (yayım 23.11.2026); imalat ayrıca verilmemiş, 'sanayi' toplamı"
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/57963",
+   "note": "İşgücü Girdi Endeksleri III. Çeyrek 2026 bülteni (23.11.2026), TÜİK sayfasında okundu; yıllık: takvim etkisinden arındırılmış"
   },
   {
    "category": "İşgücü ve üretim",
@@ -8169,9 +8169,9 @@
    "value": 1.8,
    "unit": "%",
    "status": "geçici gerçekleşme",
-   "source": "TÜİK (Foreks aracılığıyla)",
-   "source_url": "https://www.foreks.com/haber/detay/6b03e73079fe376afd6d8ed5/PICNEWS/tr/turkiye-de-istihdam-artarken-calisilan-saat-azaldi-isgucu-maliyeti-yuzde-37-yukseldi-23-11-26/",
-   "note": "[ikincil kaynak: resmî sayfada doğrulanmalı] İşgücü Girdi Endeksleri, yıllık değişim; TÜİK verisi Foreks haberinden (yayım 23.11.2026); imalat ayrıca verilmemiş, 'sanayi' toplamı"
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/57963",
+   "note": "İşgücü Girdi Endeksleri III. Çeyrek 2026 bülteni (23.11.2026), TÜİK sayfasında okundu; yıllık: takvim etkisinden arındırılmış"
   },
   {
    "category": "İşgücü ve üretim",
@@ -8181,9 +8181,9 @@
    "value": 34.2,
    "unit": "%",
    "status": "geçici gerçekleşme",
-   "source": "TÜİK (Foreks aracılığıyla)",
-   "source_url": "https://www.foreks.com/haber/detay/6b03e73079fe376afd6d8ed5/PICNEWS/tr/turkiye-de-istihdam-artarken-calisilan-saat-azaldi-isgucu-maliyeti-yuzde-37-yukseldi-23-11-26/",
-   "note": "[ikincil kaynak: resmî sayfada doğrulanmalı] İşgücü Girdi Endeksleri, yıllık değişim; TÜİK verisi Foreks haberinden (yayım 23.11.2026); imalat ayrıca verilmemiş, 'sanayi' toplamı"
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/57963",
+   "note": "İşgücü Girdi Endeksleri III. Çeyrek 2026 bülteni (23.11.2026), TÜİK sayfasında okundu; yıllık: takvim etkisinden arındırılmış"
   },
   {
    "category": "İşgücü ve üretim",
@@ -8193,9 +8193,9 @@
    "value": 37.0,
    "unit": "%",
    "status": "geçici gerçekleşme",
-   "source": "TÜİK (Foreks aracılığıyla)",
-   "source_url": "https://www.foreks.com/haber/detay/6b03e73079fe376afd6d8ed5/PICNEWS/tr/turkiye-de-istihdam-artarken-calisilan-saat-azaldi-isgucu-maliyeti-yuzde-37-yukseldi-23-11-26/",
-   "note": "[ikincil kaynak: resmî sayfada doğrulanmalı] İşgücü Girdi Endeksleri, yıllık değişim; TÜİK verisi Foreks haberinden (yayım 23.11.2026); imalat ayrıca verilmemiş, 'sanayi' toplamı"
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/57963",
+   "note": "İşgücü Girdi Endeksleri III. Çeyrek 2026 bülteni (23.11.2026), TÜİK sayfasında okundu; yıllık: takvim etkisinden arındırılmış"
   },
   {
    "category": "İşgücü ve üretim",
@@ -8205,9 +8205,9 @@
    "value": -3.2,
    "unit": "%",
    "status": "geçici gerçekleşme",
-   "source": "TÜİK (Yeniçağ aracılığıyla)",
-   "source_url": "https://www.yenicaggazetesi.com/tuik-3-ceyrek-isgucu-verilerini-acikladi-sanayide-istihdam-yuzde-12-geriledi-1093013h.htm",
-   "note": "[ikincil kaynak: resmî sayfada doğrulanmalı] İşgücü Girdi Endeksleri, önceki çeyreğe göre"
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/57963",
+   "note": "İşgücü Girdi Endeksleri III. Çeyrek 2026 bülteni (23.11.2026), TÜİK sayfasında okundu; çeyreklik: mevsim ve takvim etkisinden arındırılmış"
   },
   {
    "category": "İşgücü ve üretim",
@@ -8217,9 +8217,9 @@
    "value": 0.2,
    "unit": "%",
    "status": "geçici gerçekleşme",
-   "source": "TÜİK (Sözcü aracılığıyla)",
-   "source_url": "https://www.sozcu.com.tr/is-gucu-girdi-endeksleri-aciklandi-p351395",
-   "note": "[ikincil kaynak: resmî sayfada doğrulanmalı] yayım 21.08.2026"
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/57967",
+   "note": "İşgücü Girdi Endeksleri II. Çeyrek 2026 bülteni (21.08.2026), TÜİK sayfasında okundu"
   },
   {
    "category": "İşgücü ve üretim",
@@ -8649,9 +8649,9 @@
    "value": 2.6,
    "unit": "%",
    "status": "geçici gerçekleşme",
-   "source": "TÜİK (Foreks aracılığıyla)",
-   "source_url": "https://www.foreks.com/haber/detay/6b1a4efb02cc4f6e734a0392/PICNEWS/tr/sanayi-uretimi-ekimde-yillik-yuzde-2-6-artti-aylik-bazda-geriledi-10-12-26/",
-   "note": "[ikincil kaynak: resmî sayfada doğrulanmalı] TÜİK verisi Foreks haberinden (10.12.2026); arındırma türü haberde belirtilmemiş (yıllık genelde takvim, aylık mevsim-takvim etkisinden arındırılmış); TÜİK bülteni doğrudan okunmadı"
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/58190",
+   "note": "Sanayi Üretim Endeksi Ekim 2026 bülteni (10.12.2026), TÜİK sayfasında okundu; yıllık: takvim etkisinden arındırılmış"
   },
   {
    "category": "İşgücü ve üretim",
@@ -8661,9 +8661,9 @@
    "value": -0.5,
    "unit": "%",
    "status": "geçici gerçekleşme",
-   "source": "TÜİK (Foreks aracılığıyla)",
-   "source_url": "https://www.foreks.com/haber/detay/6b1a4efb02cc4f6e734a0392/PICNEWS/tr/sanayi-uretimi-ekimde-yillik-yuzde-2-6-artti-aylik-bazda-geriledi-10-12-26/",
-   "note": "[ikincil kaynak: resmî sayfada doğrulanmalı] TÜİK verisi Foreks haberinden (10.12.2026); arındırma türü haberde belirtilmemiş (yıllık genelde takvim, aylık mevsim-takvim etkisinden arındırılmış); TÜİK bülteni doğrudan okunmadı"
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/58190",
+   "note": "Sanayi Üretim Endeksi Ekim 2026 bülteni (10.12.2026), TÜİK sayfasında okundu; aylık: mevsim ve takvim etkisinden arındırılmış"
   },
   {
    "category": "İşgücü ve üretim",
@@ -8673,9 +8673,9 @@
    "value": 2.9,
    "unit": "%",
    "status": "geçici gerçekleşme",
-   "source": "TÜİK (Foreks aracılığıyla)",
-   "source_url": "https://www.foreks.com/haber/detay/6b1a4efb02cc4f6e734a0392/PICNEWS/tr/sanayi-uretimi-ekimde-yillik-yuzde-2-6-artti-aylik-bazda-geriledi-10-12-26/",
-   "note": "[ikincil kaynak: resmî sayfada doğrulanmalı] TÜİK verisi Foreks haberinden (10.12.2026); arındırma türü haberde belirtilmemiş (yıllık genelde takvim, aylık mevsim-takvim etkisinden arındırılmış); TÜİK bülteni doğrudan okunmadı"
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/58190",
+   "note": "Sanayi Üretim Endeksi Ekim 2026 bülteni (10.12.2026), TÜİK sayfasında okundu; yıllık: takvim etkisinden arındırılmış"
   },
   {
    "category": "İşgücü ve üretim",
@@ -8685,9 +8685,9 @@
    "value": -0.2,
    "unit": "%",
    "status": "geçici gerçekleşme",
-   "source": "TÜİK (Foreks aracılığıyla)",
-   "source_url": "https://www.foreks.com/haber/detay/6b1a4efb02cc4f6e734a0392/PICNEWS/tr/sanayi-uretimi-ekimde-yillik-yuzde-2-6-artti-aylik-bazda-geriledi-10-12-26/",
-   "note": "[ikincil kaynak: resmî sayfada doğrulanmalı] TÜİK verisi Foreks haberinden (10.12.2026); arındırma türü haberde belirtilmemiş (yıllık genelde takvim, aylık mevsim-takvim etkisinden arındırılmış); TÜİK bülteni doğrudan okunmadı"
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/58190",
+   "note": "Sanayi Üretim Endeksi Ekim 2026 bülteni (10.12.2026), TÜİK sayfasında okundu; aylık: mevsim ve takvim etkisinden arındırılmış"
   },
   {
    "category": "İşgücü ve üretim",
@@ -8697,9 +8697,9 @@
    "value": -2.7,
    "unit": "%",
    "status": "geçici gerçekleşme",
-   "source": "TÜİK (Foreks aracılığıyla)",
-   "source_url": "https://www.foreks.com/haber/detay/6b1a4efb02cc4f6e734a0392/PICNEWS/tr/sanayi-uretimi-ekimde-yillik-yuzde-2-6-artti-aylik-bazda-geriledi-10-12-26/",
-   "note": "[ikincil kaynak: resmî sayfada doğrulanmalı] TÜİK verisi Foreks haberinden (10.12.2026); arındırma türü haberde belirtilmemiş (yıllık genelde takvim, aylık mevsim-takvim etkisinden arındırılmış); TÜİK bülteni doğrudan okunmadı"
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/58190",
+   "note": "Sanayi Üretim Endeksi Ekim 2026 bülteni (10.12.2026), TÜİK sayfasında okundu; yıllık: takvim etkisinden arındırılmış"
   },
   {
    "category": "İşgücü ve üretim",
@@ -8709,9 +8709,9 @@
    "value": -3.3,
    "unit": "%",
    "status": "geçici gerçekleşme",
-   "source": "TÜİK (Foreks aracılığıyla)",
-   "source_url": "https://www.foreks.com/haber/detay/6b1a4efb02cc4f6e734a0392/PICNEWS/tr/sanayi-uretimi-ekimde-yillik-yuzde-2-6-artti-aylik-bazda-geriledi-10-12-26/",
-   "note": "[ikincil kaynak: resmî sayfada doğrulanmalı] TÜİK verisi Foreks haberinden (10.12.2026); arındırma türü haberde belirtilmemiş (yıllık genelde takvim, aylık mevsim-takvim etkisinden arındırılmış); TÜİK bülteni doğrudan okunmadı"
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/58190",
+   "note": "Sanayi Üretim Endeksi Ekim 2026 bülteni (10.12.2026), TÜİK sayfasında okundu; aylık: mevsim ve takvim etkisinden arındırılmış"
   },
   {
    "category": "İşgücü ve üretim",
@@ -8721,9 +8721,9 @@
    "value": 3.2,
    "unit": "%",
    "status": "geçici gerçekleşme",
-   "source": "TÜİK (Foreks aracılığıyla)",
-   "source_url": "https://www.foreks.com/haber/detay/6b1a4efb02cc4f6e734a0392/PICNEWS/tr/sanayi-uretimi-ekimde-yillik-yuzde-2-6-artti-aylik-bazda-geriledi-10-12-26/",
-   "note": "[ikincil kaynak: resmî sayfada doğrulanmalı] TÜİK verisi Foreks haberinden (10.12.2026); arındırma türü haberde belirtilmemiş (yıllık genelde takvim, aylık mevsim-takvim etkisinden arındırılmış); TÜİK bülteni doğrudan okunmadı"
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/58190",
+   "note": "Sanayi Üretim Endeksi Ekim 2026 bülteni (10.12.2026), TÜİK sayfasında okundu; yıllık: takvim etkisinden arındırılmış"
   },
   {
    "category": "İşgücü ve üretim",
@@ -8733,9 +8733,9 @@
    "value": -1.6,
    "unit": "%",
    "status": "geçici gerçekleşme",
-   "source": "TÜİK (Foreks aracılığıyla)",
-   "source_url": "https://www.foreks.com/haber/detay/6b1a4efb02cc4f6e734a0392/PICNEWS/tr/sanayi-uretimi-ekimde-yillik-yuzde-2-6-artti-aylik-bazda-geriledi-10-12-26/",
-   "note": "[ikincil kaynak: resmî sayfada doğrulanmalı] TÜİK verisi Foreks haberinden (10.12.2026); arındırma türü haberde belirtilmemiş (yıllık genelde takvim, aylık mevsim-takvim etkisinden arındırılmış); TÜİK bülteni doğrudan okunmadı"
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/58190",
+   "note": "Sanayi Üretim Endeksi Ekim 2026 bülteni (10.12.2026), TÜİK sayfasında okundu; aylık: mevsim ve takvim etkisinden arındırılmış"
   },
   {
    "category": "İşgücü ve üretim",
@@ -9228,6 +9228,306 @@
    "source": "TÜİK",
    "source_url": "https://veriportali.tuik.gov.tr/tr/press/58162",
    "note": "İl Bazında GSYH 2025"
+  },
+  {
+   "category": "İşgücü ve üretim",
+   "indicator": "Çalışılan saat endeksi - toplam, çeyreklik değişim",
+   "region": "TR",
+   "period": "2026-Q3",
+   "value": -2.1,
+   "unit": "%",
+   "status": "geçici gerçekleşme",
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/57963",
+   "note": "İşgücü Girdi Endeksleri III. Çeyrek 2026 (23.11.2026); mevsim ve takvim etkisinden arındırılmış"
+  },
+  {
+   "category": "İşgücü ve üretim",
+   "indicator": "Çalışılan saat endeksi - inşaat, çeyreklik değişim",
+   "region": "TR",
+   "period": "2026-Q3",
+   "value": -1.3,
+   "unit": "%",
+   "status": "geçici gerçekleşme",
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/57963",
+   "note": "İşgücü Girdi Endeksleri III. Çeyrek 2026 (23.11.2026); mevsim ve takvim etkisinden arındırılmış"
+  },
+  {
+   "category": "İşgücü ve üretim",
+   "indicator": "Çalışılan saat endeksi - ticaret-hizmet, çeyreklik değişim",
+   "region": "TR",
+   "period": "2026-Q3",
+   "value": -1.8,
+   "unit": "%",
+   "status": "geçici gerçekleşme",
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/57963",
+   "note": "İşgücü Girdi Endeksleri III. Çeyrek 2026 (23.11.2026); mevsim ve takvim etkisinden arındırılmış"
+  },
+  {
+   "category": "İşgücü ve üretim",
+   "indicator": "İstihdam endeksi - inşaat, yıllık değişim",
+   "region": "TR",
+   "period": "2026-Q3",
+   "value": 3.1,
+   "unit": "%",
+   "status": "geçici gerçekleşme",
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/57963",
+   "note": "İşgücü Girdi Endeksleri III. Çeyrek 2026 (23.11.2026); arındırılmamış (takvim etkisi yok)"
+  },
+  {
+   "category": "İşgücü ve üretim",
+   "indicator": "İstihdam endeksi - ticaret-hizmet, yıllık değişim",
+   "region": "TR",
+   "period": "2026-Q3",
+   "value": 3.1,
+   "unit": "%",
+   "status": "geçici gerçekleşme",
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/57963",
+   "note": "İşgücü Girdi Endeksleri III. Çeyrek 2026 (23.11.2026); arındırılmamış (takvim etkisi yok)"
+  },
+  {
+   "category": "İşgücü ve üretim",
+   "indicator": "İstihdam endeksi - toplam, çeyreklik değişim",
+   "region": "TR",
+   "period": "2026-Q3",
+   "value": 0.5,
+   "unit": "%",
+   "status": "geçici gerçekleşme",
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/57963",
+   "note": "İşgücü Girdi Endeksleri III. Çeyrek 2026 (23.11.2026); mevsim ve takvim etkisinden arındırılmış"
+  },
+  {
+   "category": "İşgücü ve üretim",
+   "indicator": "Saatlik kazanç endeksi - toplam, yıllık değişim",
+   "region": "TR",
+   "period": "2026-Q3",
+   "value": 35.0,
+   "unit": "%",
+   "status": "geçici gerçekleşme",
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/57963",
+   "note": "İşgücü Girdi Endeksleri III. Çeyrek 2026 (23.11.2026); takvim etkisinden arındırılmış"
+  },
+  {
+   "category": "İşgücü ve üretim",
+   "indicator": "Saatlik kazanç dışı işgücü maliyeti endeksi - toplam, yıllık değişim",
+   "region": "TR",
+   "period": "2026-Q3",
+   "value": 46.8,
+   "unit": "%",
+   "status": "geçici gerçekleşme",
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/57963",
+   "note": "İşgücü Girdi Endeksleri III. Çeyrek 2026 (23.11.2026); takvim etkisinden arındırılmış"
+  },
+  {
+   "category": "İşgücü ve üretim",
+   "indicator": "Saatlik işgücü maliyeti endeksi - sanayi, yıllık değişim",
+   "region": "TR",
+   "period": "2026-Q3",
+   "value": 36.1,
+   "unit": "%",
+   "status": "geçici gerçekleşme",
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/57963",
+   "note": "İşgücü Girdi Endeksleri III. Çeyrek 2026 (23.11.2026); takvim etkisinden arındırılmış"
+  },
+  {
+   "category": "İşgücü ve üretim",
+   "indicator": "Brüt ücret-maaş endeksi - sanayi, yıllık değişim",
+   "region": "TR",
+   "period": "2026-Q3",
+   "value": 31.3,
+   "unit": "%",
+   "status": "geçici gerçekleşme",
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/57963",
+   "note": "İşgücü Girdi Endeksleri III. Çeyrek 2026 (23.11.2026); arındırılmamış"
+  },
+  {
+   "category": "İşgücü ve üretim",
+   "indicator": "Çalışılan saat endeksi - toplam, yıllık değişim",
+   "region": "TR",
+   "period": "2026-Q2",
+   "value": 2.7,
+   "unit": "%",
+   "status": "geçici gerçekleşme",
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/57967",
+   "note": "II. Çeyrek 2026 bülteni (21.08.2026); takvim etkisinden arındırılmış"
+  },
+  {
+   "category": "İşgücü ve üretim",
+   "indicator": "İhracat",
+   "region": "TR",
+   "period": "2026-10",
+   "value": 25874.0,
+   "unit": "milyon USD",
+   "status": "geçici gerçekleşme",
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/58241",
+   "note": "Dış Ticaret İstatistikleri Ekim 2026 (30.11.2026), genel ticaret sistemi, geçici; yıllık +%8,0"
+  },
+  {
+   "category": "İşgücü ve üretim",
+   "indicator": "İthalat",
+   "region": "TR",
+   "period": "2026-10",
+   "value": 32580.0,
+   "unit": "milyon USD",
+   "status": "geçici gerçekleşme",
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/58241",
+   "note": "Dış Ticaret İstatistikleri Ekim 2026 (30.11.2026), genel ticaret sistemi, geçici; yıllık +%3,4"
+  },
+  {
+   "category": "İşgücü ve üretim",
+   "indicator": "İhracat (Ocak-Ekim kümülatif)",
+   "region": "TR",
+   "period": "2026",
+   "value": 236837.0,
+   "unit": "milyon USD",
+   "status": "geçici gerçekleşme",
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/58241",
+   "note": "Dış Ticaret İstatistikleri Ekim 2026 (30.11.2026), genel ticaret sistemi, geçici; yıllık +%5,5"
+  },
+  {
+   "category": "İşgücü ve üretim",
+   "indicator": "İthalat (Ocak-Ekim kümülatif)",
+   "region": "TR",
+   "period": "2026",
+   "value": 314507.0,
+   "unit": "milyon USD",
+   "status": "geçici gerçekleşme",
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/58241",
+   "note": "Dış Ticaret İstatistikleri Ekim 2026 (30.11.2026), genel ticaret sistemi, geçici; yıllık +%5,1"
+  },
+  {
+   "category": "İşgücü ve üretim",
+   "indicator": "Dış ticaret açığı",
+   "region": "TR",
+   "period": "2026-10",
+   "value": 6706.0,
+   "unit": "milyon USD",
+   "status": "geçici gerçekleşme",
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/58241",
+   "note": "Dış Ticaret İstatistikleri Ekim 2026 (30.11.2026), genel ticaret sistemi, geçici; Ekim 2025: 7.562; yıllık -%11,3"
+  },
+  {
+   "category": "İşgücü ve üretim",
+   "indicator": "Dış ticaret açığı (Ocak-Ekim kümülatif)",
+   "region": "TR",
+   "period": "2026",
+   "value": 77670.0,
+   "unit": "milyon USD",
+   "status": "geçici gerçekleşme",
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/58241",
+   "note": "Dış Ticaret İstatistikleri Ekim 2026 (30.11.2026), genel ticaret sistemi, geçici; Ocak-Ekim 2025: 74.725; +%3,9"
+  },
+  {
+   "category": "İşgücü ve üretim",
+   "indicator": "İhracatın ithalatı karşılama oranı",
+   "region": "TR",
+   "period": "2026-10",
+   "value": 79.4,
+   "unit": "%",
+   "status": "geçici gerçekleşme",
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/58241",
+   "note": "Dış Ticaret İstatistikleri Ekim 2026 (30.11.2026), genel ticaret sistemi, geçici; Ekim 2025: %76,0"
+  },
+  {
+   "category": "İşgücü ve üretim",
+   "indicator": "Enerji ve altın hariç ihracat",
+   "region": "TR",
+   "period": "2026-10",
+   "value": 24070.0,
+   "unit": "milyon USD",
+   "status": "geçici gerçekleşme",
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/58241",
+   "note": "Dış Ticaret İstatistikleri Ekim 2026 (30.11.2026), genel ticaret sistemi, geçici; Ekim 2025: 22.846; +%5,4"
+  },
+  {
+   "category": "İşgücü ve üretim",
+   "indicator": "Enerji ve altın hariç ithalat",
+   "region": "TR",
+   "period": "2026-10",
+   "value": 23669.0,
+   "unit": "milyon USD",
+   "status": "geçici gerçekleşme",
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/58241",
+   "note": "Dış Ticaret İstatistikleri Ekim 2026 (30.11.2026), genel ticaret sistemi, geçici; Ekim 2025: 23.856; -%0,8"
+  },
+  {
+   "category": "İşgücü ve üretim",
+   "indicator": "Enerji ve altın hariç dış ticaret dengesi",
+   "region": "TR",
+   "period": "2026-10",
+   "value": 402.0,
+   "unit": "milyon USD",
+   "status": "geçici gerçekleşme",
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/58241",
+   "note": "Dış Ticaret İstatistikleri Ekim 2026 (30.11.2026), genel ticaret sistemi, geçici; fazla; karşılama oranı %101,7"
+  },
+  {
+   "category": "İşgücü ve üretim",
+   "indicator": "Enerji ürünleri + parasal olmayan altın ithalatı (türetilmiş)",
+   "region": "TR",
+   "period": "2026-10",
+   "value": 8911.0,
+   "unit": "milyon USD",
+   "status": "geçici gerçekleşme",
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/58241",
+   "note": "Dış Ticaret İstatistikleri Ekim 2026 (30.11.2026), genel ticaret sistemi, geçici; hesaplandı: 32.580 - 23.669. Ekim 2025 karşılığı yaklaşık 7.653 (32.580/1,034 - 23.856), yani yaklaşık +%16"
+  },
+  {
+   "category": "İşgücü ve üretim",
+   "indicator": "İhracat yıllık değişim (takvim etkisinden arındırılmış)",
+   "region": "TR",
+   "period": "2026-10",
+   "value": 10.9,
+   "unit": "%",
+   "status": "geçici gerçekleşme",
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/58241",
+   "note": "Dış Ticaret İstatistikleri Ekim 2026 (30.11.2026), genel ticaret sistemi, geçici"
+  },
+  {
+   "category": "İşgücü ve üretim",
+   "indicator": "İthalat yıllık değişim (takvim etkisinden arındırılmış)",
+   "region": "TR",
+   "period": "2026-10",
+   "value": 7.0,
+   "unit": "%",
+   "status": "geçici gerçekleşme",
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/58241",
+   "note": "Dış Ticaret İstatistikleri Ekim 2026 (30.11.2026), genel ticaret sistemi, geçici"
+  },
+  {
+   "category": "İşgücü ve üretim",
+   "indicator": "Ara malların ithalattaki payı",
+   "region": "TR",
+   "period": "2026-10",
+   "value": 71.7,
+   "unit": "%",
+   "status": "geçici gerçekleşme",
+   "source": "TÜİK",
+   "source_url": "https://veriportali.tuik.gov.tr/tr/press/58241",
+   "note": "Dış Ticaret İstatistikleri Ekim 2026 (30.11.2026), genel ticaret sistemi, geçici; sermaye malı %13,5; tüketim malı %14,3"
   },
   {
    "category": "Para, finans ve maliye",
@@ -13667,7 +13967,7 @@
    "status": "gerçekleşme",
    "source": "TÜİK/AA (Foreks)",
    "source_url": "https://www.foreks.com/haber/detay/6b0d2a3cc9bcba20caa3ba73/AA/tr/enerji-ithalati-faturasi-ekimde-yuzde-72-1-artti-30-11-26/",
-   "note": "[ikincil kaynak: resmî sayfada doğrulanmalı] Yıllık +%72,1; Ekim 2025: 4,82"
+   "note": "[ikincil kaynak: resmî sayfada doğrulanmalı] Yıllık +%72,1; Ekim 2025: 4,82 | TÜİK bülteni (press/58241) enerji kalemini ayrı vermiyor; aynı ayda enerji+altın ithalatı 8.911 milyon USD (yaklaşık +%16). 8,29 milyar enerji, altının 0,6 milyar civarına düştüğü anlamına gelir; olası ama TÜİK fasıl tablosuyla doğrulanmadı"
   },
   {
    "category": "Uluslararası karşılaştırma",

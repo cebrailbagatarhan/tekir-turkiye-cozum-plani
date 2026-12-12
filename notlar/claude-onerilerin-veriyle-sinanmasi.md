@@ -1,7 +1,7 @@
 # Altı önerinin veriyle sınanması (Claude)
 
 **Tarih:** 12 Aralık 2026 · **Durum:** taslak, Tekir’in incelemesine açık
-**Veri:** `veriler/claude-ekonomi-2026-12-12.csv` (1.144 satır) ve `veriler/claude-kanit-literaturu.csv` (21 çalışma)
+**Veri:** `veriler/claude-ekonomi-2026-12-12.csv` (1.169 satır) ve `veriler/claude-kanit-literaturu.csv` (21 çalışma)
 
 Her öneri için üç soru sordum: Türkiye verisi öneriyi destekliyor mu, uluslararası kanıt ne diyor, metinde neyi değiştirirdim. Rakamlar resmî kaynaktan, ikincil kaynaktan gelenler ayrıca işaretli.
 
@@ -92,12 +92,13 @@ Her öneri için üç soru sordum: Türkiye verisi öneriyi destekliyor mu, ulus
 - Ocak–Ekim cari açık 2025’te 18,6, 2026’da 26,8 milyar USD (TCMB). 12 aylık açık 38,4 milyar USD.
 - Kasım’da ihracat 24,56 milyar USD (+%9,1), ithalat 34,99 milyar USD (+%14,7), karşılama oranı %70,2 (Ticaret Bakanlığı).
 - Üçüncü çeyrekte reel ihracat −%0,6 (TÜİK). Nominal artışla reel düşüş birlikte duruyor.
-- Ekim’de enerji ithalatı 8,29 milyar USD, yıllık yaklaşık +%72 (ikincil kaynak, doğrulanmalı).
+- Ekim’de ithalat 32,58 milyar USD (+%3,4). Enerji ve altın hariç ithalat ise %0,8 azaldı (23,67 milyar USD). Yani ithalattaki artışın tamamı enerji ve altından geliyor: bu iki kalem birlikte 8,91 milyar USD, yıllık yaklaşık +%16 (TÜİK, Ekim 2026 dış ticaret bülteni). Enerji ve altın hariç ticaret 402 milyon USD fazla veriyor.
+- Haberlerde geçen “enerji ithalatı +%72” rakamını TÜİK bülteninde doğrulayamadım, çünkü bülten enerjiyi ayrı vermiyor. Bu yüzden metinde kullanmadım.
 - AB’ye CBAM kapsamındaki ihracat 2025’te 11,7 milyar avro; 2026 için tahmini CBAM maliyeti 1,66 milyar avro, bunun yaklaşık %65’i çelik (Fastmarkets analizi, resmî değil).
 
 **Kanıt ne diyor?** Bu öneri için nedensel çalışma toplamadım. CBAM kesin dönemi 1 Ocak 2026’da başladı (Avrupa Komisyonu).
 
-**Önerim:** “İhracat faturası arttı diye rekabet gücü arttı sonucuna varma” uyarısı veriyle doğrulanıyor: nominal ihracat artarken reel ihracat düştü. Başlangıç verilerine cari açıktaki kötüleşme ve enerji ithalatı eklenmeli. CBAM maliyetinin çoğu çelikte toplandığına göre, emisyon ölçümü ve doğrulama desteği önce çelikten başlayabilir.
+**Önerim:** “İhracat faturası arttı diye rekabet gücü arttı sonucuna varma” uyarısı veriyle doğrulanıyor: nominal ihracat artarken reel ihracat düştü. Başlangıç verilerine cari açıktaki kötüleşme ve enerji ile altın ithalatı eklenmeli, çünkü açığın kaynağı çekirdek ticaret değil. CBAM maliyetinin çoğu çelikte toplandığına göre, emisyon ölçümü ve doğrulama desteği önce çelikten başlayabilir.
 
 ## 6. Finansman ve denetim
 
@@ -116,7 +117,7 @@ Tekir daha iyimser olmak için dört şart sayıyor. Bugünkü veriye göre hiç
 - **Hizmet enflasyonu düşüyor mu?** %36,21; manşetin 6 puan üstünde.
 - **Beklentiler düşüyor mu?** Hanehalkı düşüyor (52,2 → 43,2), piyasa yükseliyor (23,5 → 24,0).
 - **Makine yatırımı artıyor mu?** Üçüncü çeyrekte toplam yatırım −%1,0 (TÜİK).
-- **İmalatta çalışılan saat artıyor mu?** Sanayide yıllık −%2,6 (TÜİK, ikincil kaynak aracılığıyla).
+- **İmalatta çalışılan saat artıyor mu?** Sanayide yıllık −%2,6, çeyreklik −%3,2 (TÜİK, İşgücü Girdi Endeksleri III. Çeyrek 2026). Toplam −%0,6 yıllık, −%2,1 çeyreklik. Bir önceki çeyrekte sanayi yıllık +%0,2 idi.
 
 Bu tablo Tekir’in “temkinli iyimser” duruşuyla uyumlu.
 

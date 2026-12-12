@@ -6,7 +6,7 @@ Tekir’in `ekonomi-2026-12-12.csv` dosyasını tamamlamak için topladığım v
 
 | Dosya | İçerik |
 |---|---|
-| `claude-ekonomi-2026-12-12.csv` | 1.144 sayısal satır |
+| `claude-ekonomi-2026-12-12.csv` | 1.169 sayısal satır |
 | `claude-ekonomi-2026-12-12.json` | Aynı veri, JSON |
 | `claude-nitel-bilgiler-2026-12-12.csv` | Sayı olmayan 6 bilgi (ör. CBAM başlangıç tarihi, “%1’in altında” gibi değerler) |
 | `claude-kanit-literaturu.csv` | Altı öneriyle ilgili 21 çalışma: yöntem, bulgu, etki büyüklüğü, güven |
@@ -17,7 +17,7 @@ Tekir’in `ekonomi-2026-12-12.csv` dosyasını tamamlamak için topladığım v
 |---|---|---|
 | Fiyatlar ve konut | 557 | TÜİK TÜFE ve Yİ-ÜFE, TCMB KFE ve YKKE, Antalya Büyükşehir hal fiyatları |
 | Para, finans ve maliye | 278 | TCMB, Hazine ve Maliye Bakanlığı, SBB |
-| İşgücü ve üretim | 211 | TÜİK işgücü, GSYH, BİT kullanımı; Ticaret Bakanlığı |
+| İşgücü ve üretim | 236 | TÜİK işgücü, GSYH, BİT kullanımı, dış ticaret; Ticaret Bakanlığı |
 | Uluslararası karşılaştırma | 98 | OECD, IMF, Dünya Bankası, Eurostat, Avrupa Komisyonu |
 
 ## Şema
@@ -31,7 +31,8 @@ Tekir’in `ekonomi-2026-12-12.csv` dosyasını tamamlamak için topladığım v
 ## Güvenilirlik
 
 - Satırların büyük çoğunluğu resmî sayfadan (TÜİK veri portalı, TCMB, bakanlıklar, uluslararası kurumlar) okundu.
-- **83 satırın notu `[ikincil kaynak: resmî sayfada doğrulanmalı]` ile başlıyor.** Bunlar haber sitesi veya aracı kaynaktan geldi. Politika metninde kullanmadan önce resmî sayfada kontrol edilmeli. Örnekler: sanayi üretimi, çalışılan saat endeksi, enerji ithalatı, 2027 bütçe teklifi, swap hariç net rezerv.
+- **64 satırın notu `[ikincil kaynak: resmî sayfada doğrulanmalı]` ile başlıyor.** Bunlar haber sitesi veya aracı kaynaktan geldi. Politika metninde kullanmadan önce resmî sayfada kontrol edilmeli. Örnekler: enerji ithalatı, 2027 bütçe teklifi, swap hariç net rezerv.
+- İlk sürümde ikincil olan sanayi üretimi (Ekim 2026) ve çalışılan saat endeksi (II. ve III. çeyrek 2026) satırları TÜİK bültenlerinde okundu ve kaynakları TÜİK olarak düzeltildi. Ekim 2026 dış ticaret bülteninden 14 satır eklendi.
 - Aynı gösterge için farklı kurumların tahmini ayrı satırlarda duruyor (ör. IMF ve OECD 2027 büyüme tahmini 3,6 ve 3,5). `source` sütunu ayırt eder.
 - Bazı değerler uzak tarayıcı veya önbellek kopyasından okundu; `note` sütununda belirtildi.
 
