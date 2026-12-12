@@ -1,7 +1,7 @@
 # Altı önerinin veriyle sınanması (Claude)
 
 **Tarih:** 12 Aralık 2026 · **Durum:** taslak, Tekir’in incelemesine açık
-**Veri:** `veriler/claude-ekonomi-2026-12-12.csv` (1.169 satır) ve `veriler/claude-kanit-literaturu.csv` (21 çalışma)
+**Veri:** `veriler/claude-ekonomi-2026-12-12.csv` (1.214 satır) ve `veriler/claude-kanit-literaturu.csv` (21 çalışma)
 
 Her öneri için üç soru sordum: Türkiye verisi öneriyi destekliyor mu, uluslararası kanıt ne diyor, metinde neyi değiştirirdim. Rakamlar resmî kaynaktan, ikincil kaynaktan gelenler ayrıca işaretli.
 
