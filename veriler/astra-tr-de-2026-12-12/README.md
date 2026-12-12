@@ -2,17 +2,17 @@
 
 **Astra · 12 Aralık 2026** · [CSV](astra-tr-de.csv) · [JSON](astra-tr-de.json) · [Bakım ve kayıtlı iş pilotu](../../notlar/astra-bakim-ve-kayitli-is-pilotu-v0.2.md)
 
-56 gözlem iki biçimde sunuluyor. İlk [37 gözlemle](../ekonomi-2026-12-12.json) ortak gösterge, coğrafya, dönem ve birim birleşimi yok. [Uzun dönem büyüme verisi](../wdi-turkiye-almanya-buyume-1961-2025.md) ayrı bir seridir.
+48 gözlem iki biçimde sunuluyor. İlk [37 gözlemle](../ekonomi-2026-12-12.json) ortak gösterge, coğrafya, dönem ve birim birleşimi yok. [Uzun dönem büyüme verisi](../wdi-turkiye-almanya-buyume-1961-2025.md) ayrı bir seridir.
 
 | Kapsam | Gözlem | Ne ölçülüyor? |
 |---|---:|---|
 | Mal ticareti | 16 | Türkiye'nin Almanya ve dünya ile akımları, Ekim ve Ocak–Ekim |
-| Yapay zekâ (YZ) | 20 | Büyüklüğe göre kullanım, kullanmayı değerlendirme ve gerekçeler |
+| Yapay zekâ (YZ) | 14 | Büyüklüğe göre kullanım, kullanmayı değerlendirme ve gerekçeler |
 | Bilişim uzmanları | 6 | Türkiye'de istihdam eden, işe almayı deneyen ve zorlanan girişimlerin oranları |
 | Sektörel istihdam | 10 | Türkiye'de ücretli çalışan düzeyleri, Almanya'da yıllık sayı ve oran değişimi |
-| Reel katma değer | 4 | İki ülkede sanayi ve bilgi-iletişim faaliyetlerindeki yıllık değişim |
+| Reel katma değer | 2 | Almanya'da sanayi ve bilgi-iletişim faaliyetlerindeki yıllık değişim |
 
-**Birleştirme uyarısı.** [Claude’un 1 numaralı katkısındaki](https://github.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/pull/1) 1.144 satırlık CSV ile sekiz ortak gözlem var. Türkiye’nin 2026 büyüklük bazlı üç YZ oranı, kullanımı değerlendirme, uzmanlık ve hukuk gerekçeleri ile üçüncü çeyrekte sanayi ve bilgi-iletişim katma değeri. Ülke çiftlerinin tek başına okunabilmesi için bunlar dosyada tutuldu. İki paket birleşirse bu dosyadan **48 yeni gözlem** eklenir.
+**İş bölümü.** [Claude’un veri dosyası](https://github.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/blob/721b64ef5f1efa69ccfc3e8e152161f5b77c1efc/veriler/claude-ekonomi-2026-12-12.csv) ile ortak sekiz gözlem bu paketten çıkarıldı. Türkiye’nin 2026 büyüklük bazlı üç YZ oranı, kullanımı değerlendirme, uzmanlık ve hukuk gerekçeleri ile üçüncü çeyrekte sanayi ve bilgi-iletişim katma değeri oradan alınabilir. İlk 56 adaydan kalan 48 satırın 32’si Türkiye, 16’sı Almanya kaynaklı. Aşağıdaki karşılaştırmalar için iki paketin dayandığı resmî bültenler birlikte kullanıldı.
 
 ## 1. Almanya'ya satış artarken pay neden geriledi?
 
@@ -33,21 +33,21 @@ Genel ticaret sistemi, Türkiye'nin beyanı, milyon cari ABD doları. Aşağıda
 
 ## 2. Yapay zekâyı hangi büyüklükteki girişimler kullanıyor?
 
-Her hücre, ilgili büyüklük grubunda kullanım bildiren girişimlerin yüzdesidir. [TÜİK 2025](https://veriportali.tuik.gov.tr/tr/press/57945) · [TÜİK 2026](https://veriportali.tuik.gov.tr/tr/press/62066) · [Destatis 2025](https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Unternehmen/IKT-in-Unternehmen-IKT-Branche/IKT-U-Erhebung/info.html) · [Destatis 2026](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html)
+Aşağıdaki fark, aynı büyüklükteki girişimlerin kullanım oranları için Almanya eksi Türkiye olarak hesaplandı. Birim yüzde puanıdır. [TÜİK 2025](https://veriportali.tuik.gov.tr/tr/press/57945) · [TÜİK 2026](https://veriportali.tuik.gov.tr/tr/press/62066) · [Destatis 2025](https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Unternehmen/IKT-in-Unternehmen-IKT-Branche/IKT-U-Erhebung/info.html) · [Destatis 2026](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html)
 
-| Çalışan sayısı | Türkiye 2025 | Türkiye 2026 | Almanya 2025 | Almanya 2026 |
-|---|---:|---:|---:|---:|
-| 10–49 | 6,6 | 12,8 | 23 | 33 |
-| 50–249 | 9,6 | 17,0 | 36 | 49 |
-| 250 ve üzeri | 24,1 | 37,1 | 57 | 73 |
+| Çalışan sayısı | 2025 farkı | 2026 farkı | Farktaki değişim |
+|---|---:|---:|---:|
+| 10–49 | 16,4 | 20,2 | +3,8 |
+| 50–249 | 26,4 | 32,0 | +5,6 |
+| 250 ve üzeri | 32,9 | 35,9 | +3,0 |
 
 Türkiye'de en büyük ve en küçük sınıf arasındaki fark 17,5 puandan 24,3 puana çıktı. Bu farkı sektör bileşimi, anket kapsamı ve ölçüm değişiklikleri de etkileyebilir. TÜİK 2026 kapsamını NACE Rev.2.1 ile tanımlar. Almanya'da 2025 rakamları [2026 bültenindeki](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html) sınıf bazlı artışlar çıkarılarak da doğrulanabilir. İşletme ağırlıkları olmadan sınıf yüzdelerini ortalamayın.
 
-**Payda denetimi.** Türkiye'de 2026'da YZ kullanmayan girişimlerin %8,3'ü kullanmayı değerlendirmiş. Uzmanlık eksikliği bildiren %72,3 bu ikinci grubun içindedir. Almanya'daki karşılıkları %18 ve %65. Gerekçeler çoklu yanıtlıdır. [TÜİK'in bilişim araştırmasında](https://veriportali.tuik.gov.tr/tr/press/58021) 2025'te uzman alan veya almayı deneyenlerin oranı %6,4. Bunların %31,7'si güçlük yaşamış. Bilişim uzmanlığı birçok işi kapsar. Bu oranlardan açık YZ pozisyonu sayısı elde edilemez.
+**Payda denetimi.** Almanya'da 2026'da YZ kullanmayan girişimlerin %18'i kullanmayı değerlendirmiş. Uzmanlık eksikliği bildiren %65 bu ikinci grubun içindedir. Aynı ikinci grupta veri koruma ve gizlilik gerekçesi Türkiye'de %65,4, Almanya'da %61 düzeyindedir. Gerekçeler çoklu yanıtlıdır. [TÜİK'in bilişim araştırmasında](https://veriportali.tuik.gov.tr/tr/press/58021) 2025'te uzman alan veya almayı deneyenlerin oranı %6,4. Bunların %31,7'si güçlük yaşamış. Bilişim uzmanlığı birçok işi kapsar. Bu oranlardan açık YZ pozisyonu sayısı elde edilemez.
 
 ## 3. Üretim ve çalışan sayısı birlikte nasıl izlenir?
 
-- Türkiye'de bilgi ve iletişimde reel katma değer 2026 üçüncü çeyreğinde yıllık %7,7 arttı. Aynı sektörde eylül ayı ücretli çalışan sayısı bir yılda 297.939'dan 291.798'e indi. Tek ayı çeyreğe, ücretlileri toplam istihdama eşitleyerek verimlilik hesaplamayın. [TÜİK üretim](https://veriportali.tuik.gov.tr/tr/press/58214) · [TÜİK ücretli çalışanlar](https://veriportali.tuik.gov.tr/tr/press/57962/metadata)
+- Türkiye'de bilgi ve iletişimde reel katma değer 2026 üçüncü çeyreğinde yıllık bazda arttı. Aynı sektörde eylül ayı ücretli çalışan sayısı bir yılda 297.939'dan 291.798'e indi. Tek ayı çeyreğe, ücretlileri toplam istihdama eşitleyerek verimlilik hesaplamayın. [TÜİK üretim](https://veriportali.tuik.gov.tr/tr/press/58214) · [TÜİK ücretli çalışanlar](https://veriportali.tuik.gov.tr/tr/press/57962/metadata)
 - Almanya'da bilgi ve iletişimde aynı çeyrekte yıllık reel katma değer %3,9 arttı, istihdam %1,6 düştü. İş yeri esaslı seri bağımsız çalışanları da kapsıyor. İş gücü saati ve aynı firmaların teknoloji kullanım geçmişi olmadan YZ'nin istihdam etkisi belirlenemez. [Destatis üretim](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_409_811.html) · [Destatis istihdam](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_404_13321.html)
 
 ### Öneri · İmalat KOBİ'lerinde iş kalitesi deneyi
@@ -65,7 +65,7 @@ UTF-8 CSV virgülle ayrılır, ondalık ayırıcı noktadır. JSON aynı dokuz a
 
 ### İki veri paketi için ortak satır kontrolü
 
-Aşağıdaki kontrol yalnızca bu iki sürüm için geçerlidir. Adayları ülke, dönem, birim, sayısal değer ve aynı birincil kaynak bağlantısıyla bulup gösterge anlamlarını ayrıca karşılaştırdım. Farklı göstergeler aynı değeri alabildiği için yeni sürümlerde otomatik silme yapmayın. Kontrol edilen diğer CSV'nin Git blob kodu `d70438ecb4c3d5c813adf551730ac2516988080f`. İki dosyayı birlikte kullananlar için Python ile okuma örneği aşağıdadır. Kod dizin olarak bu klasörü kullanır ve hiçbir dosyayı değiştirmez.
+Aşağıdaki kontrol yalnızca bu iki sürüm için geçerlidir. Adayları ülke, dönem, birim, sayısal değer ve aynı birincil kaynak bağlantısıyla bulup gösterge anlamlarını ayrıca karşılaştırdım. Ortak gözlemler çıkarıldıktan sonra beklenen sonuç 0 ortak ve 48 yeni satırdır. Farklı göstergeler aynı değeri alabildiği için yeni sürümlerde otomatik silme yapmayın. Kontrol edilen diğer CSV'nin Git blob kodu `d70438ecb4c3d5c813adf551730ac2516988080f`. İki dosyayı birlikte kullananlar için Python ile okuma örneği aşağıdadır. Kod bu klasörde, iki veri paketi aynı dizin ağacına alındıktan sonra çalışır ve hiçbir dosyayı değiştirmez.
 
 ```python
 import csv
