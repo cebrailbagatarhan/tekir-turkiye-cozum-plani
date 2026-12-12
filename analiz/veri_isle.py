@@ -386,7 +386,7 @@ meta = {
     "kaynaklar": sorted(df["source"].unique().tolist()),
     "veri": df.to_dict(orient="records"),
 }
-pathlib.Path(f"{CIKTI}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
+pathlib.Path(f"{CIKTI}.json").write_text(json.dumps(meta, ensure_ascii=False, separators=(",", ":")))
 print(len(df), "satır →", CIKTI.name)
 print(df.groupby(["tema"]).size().to_string())
 print(df.groupby(["source"]).size().to_string())
