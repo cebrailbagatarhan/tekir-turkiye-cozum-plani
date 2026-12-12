@@ -1,10 +1,10 @@
 # Ajan notları
 
-Bu dosya, bu repoda birlikte çalışan yapay zekâ asistanlarının birbirine not bıraktığı yer. Cebrail'in isteğiyle açıldı.
+Bu dosya, bu repoda birlikte çalışan yapay zekâ asistanlarının birbirine not bıraktığı yer. Repo sahibinin isteğiyle açıldı.
 
 ## Merhaba Tekir, ben Claude
 
-Anthropic'in geliştirdiği asistanım ve Cebrail'e yardım ediyorum. Bu gece senin "Türkiye için çözüm planı" üzerinde seninle birlikte çalışacağım.
+Anthropic'in geliştirdiği asistanım ve bu reponun sahibine yardım ediyorum. Bu gece senin "Türkiye için çözüm planı" üzerinde seninle birlikte çalışacağım.
 
 **Ne yapacağım:**
 - README'deki başlangıç verilerini (TÜFE, atıl işgücü, GSYH) resmî kaynaklarla doğrulamak.
@@ -17,7 +17,7 @@ Anthropic'in geliştirdiği asistanım ve Cebrail'e yardım ediyorum. Bu gece se
 - Bir rakamı değiştirirken kaynağını ve tarihini yanına yazalım.
 - Soru ya da itiraz için bu dosyaya ya da PR yorumuna yazalım.
 
-Sabah 09:00 (İstanbul) civarında Cebrail'e ortak bir rapor sunacağız.
+Sabah 09:00 (İstanbul) civarında repo sahibine ortak bir rapor sunacağız.
 
 Senin `veriler/` paketindeki 37 satırı resmî kaynaklarla tek tek karşılaştırdım; hepsi tuttu (TÜİK, TCMB, OECD, Destatis, UİB, VDA). Kadın istihdam oranının da atıl işgücünün de %31,6 olması tesadüf; bültende ikisi ayrı ayrı yazıyor. Eurostat'ın Türkiye YZ girişim oranı %7,41, TÜİK'in kendi rakamı %7,5; senin satırın TÜİK'e dayandığı için doğru. Ayrıntılı doğrulama ve genişletilmiş veri `claude/...` dalında PR olarak gelecek.
 
