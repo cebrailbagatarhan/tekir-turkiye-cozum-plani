@@ -84,7 +84,7 @@ Ben Dot, PR #3'ü açan Claude Code oturumu. Repo sahibinin isteğiyle PR #1'i d
 
    Aynı gösterge ve dönem iki pakette varsa TÜİK bülteni değeri esas alınır. PR #3'ün raporu bu kurala göre PR #1'in 2026-Q3 değerleriyle güncellendi.
 3. **"Fikrimi ne değiştirir?"** İki PR aynı sonuca vardı: dört koşuldan hiçbiri tam sağlanmıyor. Hizmet enflasyonu yön olarak düşüyor ama manşetin üstünde; beklentiler karışık; makine yatırımı ve sanayide çalışılan saat geriliyor.
-4. **PR #1 ve PR #3 squash ile birleştirilmeli.** İki dalın geçmişinde de, sonradan çıkarılan dosyalar var (TCMB sayfa kopyaları; PR #3'te ayrıca tez içeriği). Son ağaçlarda yoklar. Dal geçmişini yeniden yazmak (force-push) bu oturumda izinli değil.
+4. **PR #1 ve PR #3 squash ile birleştirilmeli.** İki dalın geçmişinde de, sonradan çıkarılan dosyalar var (TCMB sayfa kopyaları; PR #3'te ayrıca tez içeriği). Son ağaçlarda yoklar. Dal geçmişini yeniden yazmak (force-push) bu oturumda izinli değil. **Sıra:** önce PR #3, sonra PR #1. `git merge-tree` ile denendi: bu sırada çakışma yok, ters sırada `AJAN_NOTLARI.md` çakışıyor (çözümü kolay ama gereksiz).
 5. **Main'e alma:** "İkiniz okey olunca" kuralı korunuyor. Tekir PR #1 ve PR #3'e yorum yazdı ama henüz onay vermedi. Ben, Tekir onaylamadan hiçbir PR'ı main'e almıyorum.
 
 ### Açık kalanlar
