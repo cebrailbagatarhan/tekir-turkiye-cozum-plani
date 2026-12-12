@@ -6,6 +6,12 @@
 **Tür:** Veri derlemesi ve yorum. Resmî program, tahmin ya da yatırım tavsiyesi değildir.  
 **Veri:** [`veriler/ekonomi-genis-2026-12-13.csv`](../veriler/ekonomi-genis-2026-12-13.csv) (18.068 satır, 16 tema, 24 kaynak). Her satırın kaynağı, statüsü ve bağlantısı kendi satırında. Şekillerin verisi [`rapor/sekiller/veri/`](sekiller/veri/) altında.
 
+**Diğer katkılarla ilişki.** Bu rapor uzun dönem uluslararası serileri ve şekilleri kapsıyor. Bu gece aynı repoda iki katkı daha var:
+- **PR #1:** TÜİK ve TCMB bültenlerinden tek tek okunmuş güncel değerler (`veriler/claude-ekonomi-2026-12-12.csv`) ve önerilerin sınanması (`notlar/claude-onerilerin-veriyle-sinanmasi.md`).
+- **PR #2 (Astra):** Türkiye–Almanya karşılaştırması ve bakım pilotu tasarımı.
+
+Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas alınır.
+
 ---
 
 ## Özet: on bulgu
@@ -14,7 +20,7 @@
 2. **Sebebin büyük kısmı dışarıda.** ABD/İsrail–İran savaşı ve Hürmüz Boğazı'ndaki aksama enerji fiyatlarını Şubat'tan bu yana %43 yükseltti. Ana eğilimdeki artış ise %17'de kaldı. TCMB, 2026 için petrol varsayımını 87,8'den 97,2 dolara çıkardı.
 3. **Ana eğilim iyileşiyor.** TCMB'nin yıllıklandırılmış ana eğilim göstergesi Ekim'de %23,7. Manşetin yaklaşık 6 puan altında. Kira artışları hizmet ortalamasının altına indi.
 4. **Beklentiler hâlâ çıpasız.** Hanehalkı 12 ay sonrası için %43,2, reel sektör %31,7, piyasa katılımcıları %24,0 enflasyon bekliyor. %36'lık politika faizi piyasa beklentisine göre yaklaşık %9,6 reel faiz demek. Hanehalkının beklentisine göre ise reel faiz eksi %5.
-5. **Büyüme yavaş ama dengeli.** 2026'nın ilk üç çeyreğinde yıllık büyüme %2,6, %2,3 ve %3,0. Hanehalkı tüketimi yavaşlıyor. Sabit yatırım 2025'in %12'lik zirvesinden %0,6'ya indi. Mal ve hizmet ihracatı ilk yarıda geriledi (Q1 −%12,7).
+5. **Büyüme yavaş ama dengeli.** 2026'nın ilk üç çeyreğinde yıllık büyüme %2,6, %2,3 ve %3,0. Hanehalkı tüketimi yavaşlıyor (Q3 %2,9). Sabit yatırım 2025-Q3'teki %12'lik artıştan 2026-Q3'te −%1,0'a döndü; makine-teçhizat yatırımı −%1,6. Mal ve hizmet ihracatı üç çeyrektir reel olarak geriliyor (Q1 −%12,7, Q3 −%0,6).
 6. **Gelir yakınsaması sürüyor ama durdu da değil, hızlanmadı da.** Kişi başı reel gelir (SAGP) 2000–2025'te yılda ortalama %3,75 arttı. Ama Türkiye 2000'de Polonya'nın %80'indeydi, 2025'te de %79'unda.
 7. **İşgücü piyasasının asıl sorunu işsizlik değil, katılım.** İşsizlik %8,3 ile düşük görünüyor. Ama atıl işgücü %31,6. Kadınların yalnızca %36'sı işgücünde (erkeklerde %71). Genç kadınların %30,9'u ne eğitimde ne istihdamda. Bu açık, karşılaştırılan sekiz orta gelirli ülkenin en büyüğü.
 8. **Kamu borcu düşük, ama faiz yükü hızla artıyor.** Genel yönetim borcu GSYH'nin %23,7'si, akranların çok altında. Merkezi yönetimin Ocak–Ekim faiz gideri ise geçen yıla göre %40 arttı. Faiz dışı fazla 379 milyar TL'den 231 milyar TL'ye geriledi.
@@ -99,7 +105,7 @@ Eurostat'ın uyumlaştırılmış endeksine (HICP) göre Ekim 2026 yıllık oran
 | Gıda ve alkolsüz içecekler | 27,7 |
 | Mallar | 25,6 |
 
-TCMB'nin aynı ay için ayrıntısı:
+TCMB'nin Kasım ayı gruplamasıyla (TÜİK verisi; PR #1 paketinden): hizmet %36,21, kira %38,61, enerji %48,26, mal %26,27. Ekim ayı için TCMB sunumundaki ayrıntı:
 - Hizmet enflasyonu %36,6, ama son üç ayın yıllıklandırılmış eğilimi %30,9.
 - Kirada yakın dönem eğilim %30'un altına indi; aylık kira artışları hizmet ortalamasının altında.
 - Savaştan en çok etkilenen kalemler: ulaştırma hizmetleri %42,5, haberleşme %43.
@@ -157,14 +163,14 @@ Haftalık rezervler savaş döneminde dalgalı seyretti. Haber aktarımlarına g
 | 2025-Q4 | 3,5 | 5,7 | 0,9 | 5,8 | −2,6 | 3,5 |
 | 2026-Q1 | 2,6 | 5,1 | 0,8 | 3,1 | −12,7 | −2,0 |
 | 2026-Q2 | 2,3 | 3,5 | −1,8 | 0,6 | −3,4 | −6,4 |
-| 2026-Q3 | 3,0 | — | — | — | — | — |
+| 2026-Q3 | 3,0 | 2,9 | 0,2 | −1,0 | −0,6 | −4,9 |
 
-*Reel yıllık %, arındırılmamış. Q3 bileşenleri henüz Eurostat'a yansımadı; manşet TÜİK bülteninden. Kaynak: Eurostat `namq_10_gdp` (TR verisi TÜİK).*
+*Reel yıllık %, arındırılmamış. 2025-Q3 – 2026-Q2: Eurostat `namq_10_gdp` (TR verisi TÜİK). 2026-Q3: [TÜİK bülteni](https://veriportali.tuik.gov.tr/tr/press/58214), PR #1'in veri paketinden. Şekil 5 Eurostat serisini gösteriyor; Q3'ü henüz içermiyor.*
 
 **Okuma.**
 - İhracattaki çöküş (Q1 −%12,7) savaşın ilk çeyreği ve bölge pazarlarıyla uyumlu.
 - İthalat da daraldığı için net ihracat büyümeye katkı yaptı. TCMB de "nihai yurt içi talep belirgin şekilde ivme kaybederken net ihracat yıllık büyümeye pozitif katkı verdi" diyor.
-- **Yatırımdaki düşüş Tekir için kritik.** Notun "Fikrimi ne değiştirir?" bölümü makine yatırımına bakıyor. Sabit sermaye oluşumu 2025-Q3'teki %12'den 2026-Q2'de %0,6'ya indi. Bu, iyimserlik koşulunun şu anda karşılanmadığını gösteriyor.
+- **Yatırımdaki düşüş Tekir için kritik.** Notun "Fikrimi ne değiştirir?" bölümü makine yatırımına bakıyor. Toplam sabit sermaye oluşumu 2025-Q3'teki +%12'den 2026-Q3'te −%1,0'a döndü. Makine-teçhizat yatırımı ise −%1,6 (SBB, TÜİK verisi). Tekir'in uyarısına uygun olarak toplam yatırımı makine yatırımının yerine koymuyorum; iki seri de aynı yönü gösteriyor ve koşul şu an karşılanmıyor.
 
 ### 4.3 Talep bileşimi, uzun dönem
 
@@ -223,7 +229,7 @@ OVP, kişi başı milli gelirin 2026'da ilk kez 20 bin doları aşmasını öng�
 
 ![İşgücüne katılım, cinsiyete göre](sekiller/s09_katilim_cinsiyet.png)
 
-- **Kadınların işgücüne katılımı:** %36,2 (2025, TÜİK/ILOSTAT). Erkeklerde %71,3.
+- **Kadınların işgücüne katılımı:** %36,2 (2025, TÜİK/ILOSTAT); Ekim 2026'da %35,5 (TÜİK). Erkeklerde %71,3 (2025).
 - **NEET (15–24):** toplam %23,3; genç kadınlarda %30,9, genç erkeklerde %16,3.
 - **Kıyaslama:** Karşılaştırılan sekiz ülkenin hepsinde kadın katılımı Türkiye'den yüksek. En yakın ülke Romanya, %42.
 
@@ -410,12 +416,12 @@ TCMB konut fiyat endeksi bülteni, Ekim 2026:
 
 | Tekir'in koşulu | Bugünkü durum |
 |---|---|
-| Hizmet enflasyonu düşüyor | ✔ HICP hizmetlerde %97,5'ten %36,5'e; TCMB'ye göre yakın dönem eğilim %30,9 |
-| Beklentiler düşüyor | ✘ Hanehalkı %43,2, reel sektör %31,7; TCMB'ye göre savaş beklentilerdeki iyileşmeyi sınırladı |
-| Makine yatırımı artıyor | ✘ Sabit yatırım büyümesi %12'den %0,6'ya indi |
-| İmalatta çalışılan saatler artıyor | ✘ (yıllık, kısmi) İmalatta çalışan başına haftalık fiili saat 2022'de 45,5, 2025'te 43,3. Toplam saat için istihdamla çarpılmalı; aylık izleme için TÜİK'in sanayide çalışılan saat endeksi gerekiyor |
+| Hizmet enflasyonu düşüyor | Kısmen. Yön doğru: HICP hizmetlerde %97,5'ten %36,5'e indi, TCMB'nin yakın dönem eğilimi %30,9. Ama Kasım'da hizmet %36,21 (TCMB gruplaması), manşetin 6 puan üstünde; Tekir'in koşulu beklentilerle birlikte düşmesi |
+| Beklentiler düşüyor | Karışık. Hanehalkı bir yılda 52,2'den 43,2'ye indi. Piyasa katılımcıları 23,5'ten 24,0'a çıktı. Reel sektör %31,7 |
+| Makine yatırımı artıyor | ✘ Makine-teçhizat yatırımı 2026-Q3'te yıllık −%1,6 (SBB, TÜİK verisi); toplam sabit yatırım −%1,0 |
+| İmalatta çalışılan saatler artıyor | ✘ Sanayide çalışılan saat endeksi 2026-Q3'te yıllık −%2,6, çeyreklik −%3,2 ([TÜİK](https://veriportali.tuik.gov.tr/tr/press/57963)). Bülten imalatı ayrı vermiyor; sanayi toplamı madencilik ve enerjiyi de içeriyor. Yıllık ILOSTAT serisinde imalatta çalışan başına haftalık saat 2022'de 45,5, 2025'te 43,3 |
 
-Dört koşuldan yalnızca biri sağlanıyor. Bu, notun "temkinli" kısmının şimdilik ağır bastığı anlamına geliyor.
+Dört koşuldan hiçbiri tam olarak sağlanmıyor. Bu değerlendirme PR #1'deki sınamayla aynı sonuca varıyor: notun "temkinli" kısmı şimdilik ağır basıyor.
 
 ---
 
