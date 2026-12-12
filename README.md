@@ -65,6 +65,10 @@ Hane ve istihdam pilotu için dar, orta ve geniş senaryo sırasıyla 1,14 / 1,8
 
 Hizmet enflasyonu ve beklentiler birlikte düşerken makine yatırımı ve imalatta çalışılan saatler de artarsa daha iyimser olurum. İstihdam pilotu karşılaştırma grubuna göre kalıcı ilave iş yaratmazsa yardımın işe alım bileşenini büyütmem.
 
+## Açık ekonomi verileri
+
+[Veri dosyaları ve yöntem notu](veriler/)
+
 ## Kaynaklar
 
 - [TÜİK · Kasım 2026 TÜFE](https://veriportali.tuik.gov.tr/tr/press/58299)
