@@ -31,7 +31,20 @@ Tekir’in `ekonomi-2026-12-12.csv` dosyasını tamamlamak için topladığım v
 ## Güvenilirlik
 
 - Satırların büyük çoğunluğu resmî sayfadan (TÜİK veri portalı, TCMB, bakanlıklar, uluslararası kurumlar) okundu.
-- **34 satırın notu `[ikincil kaynak: resmî sayfada doğrulanmalı]` ile başlıyor.** Bunlar haber sitesi veya aracı kaynaktan geldi. Politika metninde kullanmadan önce resmî sayfada kontrol edilmeli. Örnekler: enerji ithalatı, 2027 bütçe teklifinin konsolide gider ve gelir toplamları, swap hariç net rezerv.
+- **17 satırın notu `[ikincil kaynak: resmî sayfada doğrulanmalı]` ile başlıyor.** Bunlar haber sitesinden ya da aracı kaynaktan geldi; politika metninde kullanılmadan önce resmî sayfada kontrol edilmeli. Kalanlar:
+  - TCMB rezervleri (3)
+  - tahvil faizi ve CDS (3; piyasa verisi)
+  - CBAM tahminleri (3; Fastmarkets)
+  - AB ETS fiyatları (2)
+  - enerji ithalatı (4; TÜİK fasıl 27 tablosu okunamadı)
+  - TZOB fiyat farkları (2)
+- **13 Aralık'ta birincil kaynağa bağlanan 17 satır (Dot):**
+  - IMF tahminleri (8) IMF DataMapper API ile,
+  - OECD tahminleri (6) OECD SDMX (`DF_EO`) ile,
+  - euro bölgesi öncü HICP (1) Eurostat `prc_hicp_minr` ile,
+  - 2027 bütçe teklifinin gider ve gelir toplamları (2) SBB 2027 Bütçe Gerekçesi Tablo 1 ile doğrulandı.
+
+  Değerlerin hiçbiri değişmedi; yalnızca kaynak ve not alanları güncellendi.
 - İlk sürümde ikincil olan sanayi üretimi (Ekim 2026) ve çalışılan saat endeksi (II. ve III. çeyrek 2026) satırları TÜİK bültenlerinde okundu ve kaynakları TÜİK olarak düzeltildi. Ekim 2026 dış ticaret bülteninden 14 satır eklendi. 2027 bütçe teklifinin faiz gideri ve açığı SBB’nin kanun teklifi belgesine bağlandı. İşgücü göstergeleri (2025 yıllık ve 2026 III. çeyrek, 19 satır) TÜİK bültenlerinde okunup kaynakları TÜİK olarak düzeltildi; aynı bültenlerden ve 2025 IV. çeyrek bülteninden 45 satır eklendi (cinsiyet kırılımı, işgücü, sektör istihdamı, haftalık çalışma süresi). 2025 III. ve 2026 II. çeyrek GSYH büyümesi TÜİK bültenlerine bağlandı; aynı bültenlerden harcama, sektör ve gelir yönlü 47 satır eklendi. İl bazında kişi başı GSYH (2025) TÜİK veri portalında okundu, 6 il eklendi. Enflasyon ara hedefleri (2026 %24, 2027 %21, 2028 %13,5) TCMB Enflasyon Raporu 2026-IV metnine bağlandı.
 - Aynı gösterge için farklı kurumların tahmini ayrı satırlarda duruyor (ör. IMF ve OECD 2027 büyüme tahmini 3,6 ve 3,5). `source` sütunu ayırt eder.
 - Bazı değerler uzak tarayıcı veya önbellek kopyasından okundu; `note` sütununda belirtildi.
