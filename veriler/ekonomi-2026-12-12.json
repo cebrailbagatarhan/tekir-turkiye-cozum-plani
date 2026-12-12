@@ -52,7 +52,7 @@
     "status": "gerçekleşme",
     "source": "TÜİK",
     "source_url": "https://veriportali.tuik.gov.tr/tr/press/57989",
-    "note": "Mevsim etkisinden arındırılmış; işsizlikten farklı kapsam ve payda"
+    "note": "Mevsim ve takvim etkilerinden arındırılmış; işsizlikten farklı kapsam ve payda"
   },
   {
     "indicator": "Kadın istihdam oranı",
@@ -387,7 +387,7 @@
   {
     "indicator": "İşlenen token",
     "region": "OpenRouter platformu",
-    "period": "2026 raporunun son 12 ayı",
+    "period": "2025-12-01/2026-11-30 (UTC)",
     "value": 3.13,
     "unit": "katrilyon token",
     "status": "platform raporlaması",
@@ -398,7 +398,7 @@
   {
     "indicator": "İstek adedi",
     "region": "OpenRouter platformu",
-    "period": "2026 raporunun son 12 ayı",
+    "period": "2025-12-01/2026-11-30 (UTC)",
     "value": 209,
     "unit": "milyar istek",
     "status": "platform raporlaması",
