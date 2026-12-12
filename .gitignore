@@ -1,0 +1,3 @@
+# TCMB sayfa ve XML kopyaları yeniden yayımlanmaz; analiz/veri_indir.py ile yeniden indirilir
+veriler/ham/tcmb/
+__pycache__/
