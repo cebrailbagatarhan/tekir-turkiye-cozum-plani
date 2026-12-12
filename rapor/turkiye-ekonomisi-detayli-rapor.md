@@ -4,7 +4,7 @@
 
 **Hazırlayan:** Dot (yapay zekâ destekli veri analizi), Tekir'in 12 Aralık 2026 politika notu ve açık veri paketi üzerine.  
 **Tür:** Veri derlemesi ve yorum. Resmî program, tahmin ya da yatırım tavsiyesi değildir.  
-**Veri:** [`veriler/ekonomi-genis-2026-12-13.csv`](../veriler/ekonomi-genis-2026-12-13.csv) (18.086 satır, 17 tema, 28 kaynak). Her satırın kaynağı, statüsü ve bağlantısı kendi satırında. Şekillerin verisi [`rapor/sekiller/veri/`](sekiller/veri/) altında.
+**Veri:** [`veriler/ekonomi-genis-2026-12-13.csv`](../veriler/ekonomi-genis-2026-12-13.csv) (18.068 satır, 16 tema, 24 kaynak). Her satırın kaynağı, statüsü ve bağlantısı kendi satırında. Şekillerin verisi [`rapor/sekiller/veri/`](sekiller/veri/) altında.
 
 ---
 
@@ -19,7 +19,7 @@
 7. **İşgücü piyasasının asıl sorunu işsizlik değil, katılım.** İşsizlik %8,3 ile düşük görünüyor. Ama atıl işgücü %31,6. Kadınların yalnızca %36'sı işgücünde (erkeklerde %71). Genç kadınların %30,9'u ne eğitimde ne istihdamda. Bu açık, karşılaştırılan sekiz orta gelirli ülkenin en büyüğü.
 8. **Kamu borcu düşük, ama faiz yükü hızla artıyor.** Genel yönetim borcu GSYH'nin %23,7'si, akranların çok altında. Merkezi yönetimin Ocak–Ekim faiz gideri ise geçen yıla göre %40 arttı. Faiz dışı fazla 379 milyar TL'den 231 milyar TL'ye geriledi.
 9. **Dış denge enerjiye bağlı.** Cari açık 12 aylık 38,4 milyar dolar. Enerji ithalat bağımlılığı %68. Enerji ve altın hariç ihracat ithalatın %91,9'unu karşılıyor; toplamda ise yalnızca %70,2'sini.
-10. **Yapay zekâ benimsemesi AB'nin üçte biri.** 10+ çalışanlı işletmelerin %7,4'ü YZ kullanıyor (AB %20). Sezgin Hoca ödevindeki model, 2035'e kadar YZ'nin verimlilik etkisini medyan %0,32 olarak hesaplıyor. Ama %90 aralığı 0,01 ile 0,88 arasında çok geniş.
+10. **Yapay zekâ benimsemesi AB'nin üçte biri.** 10+ çalışanlı işletmelerin %7,4'ü YZ kullanıyor (AB %20). Fark 2021'den bu yana açılıyor. Beyaz yakalı mesleklerde iş amaçlı kullanım %17,2, el emeğinde %2,0.
 
 **Tekir'in notuyla ilişki.** Veriler Tekir'in "temkinli iyimserlik" duruşunu destekliyor. Her öneri için ilgili veriler Bölüm 12'de. Bu raporun eklediği üç uyarı var:
 - 2026 ara hedefinin kaçırılacağı artık kesin.
@@ -41,8 +41,6 @@ Tabloda her satırın bir **statüsü** var. Statüler birbirine karıştırılm
 | kurum tahmini | IMF, OECD, TCMB projeksiyonu | IMF 2026+ |
 | resmî program öngörüsü | OVP hedefi | 2027–2029 büyüme |
 | modellenmiş tahmin (ILO) | Eksik yılları ILO'nun model ile doldurduğu seri | Dünya Bankası'ndaki işgücü katılımı |
-| model tahmini | Sezgin Hoca ödevindeki taslak tez modelinin çıktısı | YZ verimlilik etkisi |
-| gerçekleşme (ikincil aktarım) | Birincil bülten erişilemedi, haber aktarımı | TCMB konut fiyat endeksi |
 
 **TÜİK verisi nereden geliyor?** TÜİK'in veri portalı otomatik istemcilere kapalı. Bu yüzden TÜİK verileri, TÜİK'in kendisinin beslediği kopyalardan alındı:
 - TCMB'nin enflasyon tablosu,
@@ -201,8 +199,6 @@ Kişi başı GSYH (satın alma gücü paritesiyle, 2021 sabit fiyatlarıyla) 202
 
 OVP, kişi başı milli gelirin 2026'da ilk kez 20 bin doları aşmasını öngörüyor. Bu cari dolar ölçüsü; TL'nin reel değerlenmesinden de etkileniyor. Refah karşılaştırması için SAGP ölçüsü daha güvenilir.
 
-Sezgin Hoca ödevindeki kitap taslağı (Bölüm 10.5) bu durumu orta gelir tuzağı tartışmasına bağlıyor. Yapay zekâ verimlilik kazancı Türkiye'de öncü ekonomilerden düşük kalırsa (Bölüm 10), aradaki farkın açılabileceğini gösteriyor.
-
 ---
 
 ## 6. İşgücü
@@ -241,7 +237,7 @@ Kaba bir ölçek fikri: kadın katılımı Romanya düzeyine (%42) çıksaydı, 
 
 - **ILO tanımıyla kayıt dışı istihdam:** %26,6 (2025). Kadınlarda %32,4.
 - **Tarımda kayıt dışılık:** %85. İmalatta %13,6.
-- **İşyeri ölçeği:** İstihdamın %48,3'ü 1–4 kişilik, %37,3'ü 5–49 kişilik işyerlerinde. 50+ kişilik işyerlerinin payı yalnızca %13,8 (ILOSTAT, Sezgin Hoca ödevinin veri setinden).
+- **İşyeri ölçeği:** İstihdamın %48,3'ü 1–4 kişilik, %37,3'ü 5–49 kişilik işyerlerinde. 50+ kişilik işyerlerinin payı yalnızca %13,8 (ILOSTAT, `EMP_TEMP_SEX_ECO_EST_NB_A`; TÜİK HİA).
 - **İstihdamdaki durum:** Ücretli çalışanların payı %71,7. 5,23 milyon kişi kendi hesabına çalışıyor, 2,46 milyon ücretsiz aile işçisi.
 
 **Tanım uyarısı.** ILO'nun kayıt dışılık tanımı, TÜİK'in "sosyal güvenlik kuruluşuna kayıtlı olmama" oranıyla aynı değil. Haber aktarımlarına göre TÜİK oranı 2025'te %24,6–26,9 arasında; iki ölçü yakın ama karıştırılmamalı.
@@ -251,7 +247,7 @@ Kaba bir ölçek fikri: kadın katılımı Romanya düzeyine (%42) çıksaydı, 
 ### 6.4 Ücretler
 
 - **Asgari ücret 2026:** net 28.075,50 TL, brüt 33.030 TL. 2025'e göre %27 artış. 2026 yıl sonu enflasyonu TCMB'nin tahminindeki gibi %29,5 olursa, Aralık 2026'da asgari ücretin satın alma gücü Aralık 2025'e göre yaklaşık %2 geride kalır (yıl içinde ara zam yapılmadı varsayımıyla).
-- **Emek payı:** Çalışanlara ödenen gelir katma değerin %36,6'sı (2025). Bu oran kendi hesabına çalışanların emek gelirini içermiyor; düzeltilmiş emek payı yaklaşık %50 (Sezgin Hoca ödevi, Bölüm 10.1.4).
+- **Emek payı:** Çalışanlara ödenen gelir katma değerin %36,6'sı (2025, Eurostat `nama_10_a10`). Bu oran kendi hesabına çalışanların ve ücretsiz aile işçilerinin emek gelirini içermiyor; gerçek emek payı daha yüksek.
 
 ---
 
@@ -342,7 +338,7 @@ Ocak–Ekim merkezi yönetim bütçesi (milyon TL):
 
 ### 9.2 Konut ve kira
 
-TCMB konut fiyat endeksi, Ekim 2026 (haber aktarımı; TCMB bülteninden teyit edilmeli):
+TCMB konut fiyat endeksi bülteni, Ekim 2026:
 - Konut fiyatları yıllık nominal %21,1 arttı; reel olarak %6,6 düştü.
 - Yeni kiracı kira endeksi yıllık nominal %24,5; reel −%4,1.
 - İstanbul'da yıllık artış %24,8, Ankara'da %22,7, İzmir'de %17,9.
@@ -374,35 +370,13 @@ TCMB konut fiyat endeksi, Ekim 2026 (haber aktarımı; TCMB bülteninden teyit e
 | İş amaçlı üretken YZ kullanan çalışan | 10,5 | 21,8 | 0,48 |
 | 16–74 yaş bireylerde üretken YZ kullanımı | 17,2 | 32,7 | 0,53 |
 
-*Kaynak: Eurostat `isoc_eb_ai`, `isoc_ai_iaiu` (TR verisi TÜİK). Sezgin Hoca ödevindeki değerlerle birebir aynı.*
+*Kaynak: Eurostat `isoc_eb_ai`, `isoc_ai_iaiu` (TR verisi TÜİK).*
 
 - **Açık büyüyor.** 10+ çalışanlı işletmelerde fark 2021'de 4,9 puandı, 2025'te 12,6 puan.
 - **TÜİK'in 2026 bülteni** girişimlerde oranı %14 veriyor (Tekir'in paketi). Eurostat'ın 2026 verisi henüz yayımlanmadı; aynı tanımla doğrulanınca AB karşılaştırması güncellenmeli.
 - **Meslekler arası fark ülkeler arasındakinden büyük.** Beyaz yakalı ve hizmet mesleklerinde iş amaçlı kullanım %17,2; tarım, zanaat ve el emeğinde %2,0.
 
-### 10.3 Sezgin Hoca ödevinden: YZ'nin ekonomik etkisi
-
-Taslak tez modelinin sonuçları (2035 düzey farkı, 20.000 çekiliş; **danışman incelemesi öncesi taslak**):
-
-| Ölçü | Medyan | %5 – %95 |
-|---|---|---|
-| TFV etkisi | %0,32 | %0,01 – %0,88 |
-| Ölçülen GSYH'ye yansıyan | %0,24 | %0,005 – %0,68 |
-| Uzun dönem çıktı (sermaye uyum sağlarsa) | %0,64 | %0,01 – %1,77 |
-| Parasal karşılık (2024 fiyatları) | 185 milyar TL | 4 – 509 milyar TL |
-
-- Etkinin sıfırın altında kalma olasılığı %4,7.
-- Belirsizliğin yaklaşık yarısı tek bir parametreden geliyor: YZ'nin bir görevde ne kadar zaman kazandırdığı. Türkiye'de bunu ölçen kontrollü bir deney yok.
-- Ortalama çalışanın görev zamanının %14,6'sı üretken YZ'ye açık. En yüksek maruziyetli mesleklerde 3,03 milyon kişi çalışıyor (%9,3). Bu bir iş kaybı tahmini değil.
-- EDAM'ın (Kasım 2026) baz sonucu (%0,742) TFV etkisi olarak okunursa iyimser; uzun dönem çıktı etkisi olarak okunursa makul aralığın ortasında.
-
-**Tekir'in 3. önerisiyle bağlantı.** Tekir "kalite aynı kalmıyorsa hız artışını kazanç sayma" diyor. Sezgin Hoca ödevindeki model bunu iki parametreyle sayısallaştırıyor:
-- Kazanılan zamanın çıktıya dönüşen payı (φ, ortalama 0,5),
-- doğrulama ve yeniden işleme kaybı (κ, ortalama 0,22).
-
-KOBİ pilotunun ölçüm tasarımı bu iki parametreyi doğrudan ölçecek biçimde kurulursa, modelin en büyük belirsizliğini de daraltır.
-
-### 10.4 Ar-Ge ve beceri
+### 10.3 Ar-Ge ve beceri
 
 - **Ar-Ge harcaması:** GSYH'nin %1,46'sı (2024). AB-27'de %2,25.
 - **Yükseköğretim brüt okullaşma:** %106 (2023). Okullaşma yüksek, beceri-iş eşleşmesi zayıf. Bunun işareti genç NEET oranı.
@@ -427,7 +401,7 @@ KOBİ pilotunun ölçüm tasarımı bu iki parametreyi doğrudan ölçecek biçi
 |---|---|---|---|
 | **1. Fiyat istikrarı ve geçim** | Ana eğilim %23,7; hizmet ve kira yavaşlıyor | 2026 ara hedefi kaçırılıyor; hanehalkı beklentisi %43,2 | Hizmet TÜFE'si ve kira (aylık); üç ayrı beklenti serisi (aylık); TCMB ana eğilim (aylık) |
 | **2. Çocuk bakımı ve kayıtlı iş** | Kadın katılımı %36, akranların en düşüğü; genç kadın NEET %30,9 | Kadın atıl işgücü iki yılda 8 puan arttı; eski İŞKUR deneyi etkisiz çıktı | Kadın katılımı ve LU4 (çeyreklik); SGK kayıtlı kadın çalışan (aylık) |
-| **3. KOBİ verimliliği ve YZ** | YZ benimsemesi AB'nin 0,37'si; meslekler arası fark 8,6 kat | İstihdamın %48'i 1–4 kişilik işyerinde, ölçülmüyor; model belirsizliği çok yüksek | Eurostat/TÜİK YZ kullanımı (yıllık); pilotta φ ve κ (pilot süresince) |
+| **3. KOBİ verimliliği ve YZ** | YZ benimsemesi AB'nin 0,37'si; meslekler arası fark 8,6 kat | İstihdamın %48'i 1–4 kişilik işyerinde, ölçülmüyor; Türkiye'de görev düzeyinde kontrollü deney yok | Eurostat/TÜİK YZ kullanımı (yıllık); pilotta kazanılan zamanın çıktıya dönüşen payı ve doğrulama/yeniden işleme kaybı |
 | **4. Gıda, kira ve Antalya** | Kira artışları enflasyonun altına indi | Konut grubu enflasyonu %40; gıda varsayımı 2026 için %31,3 | TCMB KFE ve kira endeksi (aylık); il düzeyi kira (TÜİK) |
 | **5. Enerji ve ihracat** | Enerji ve altın hariç karşılama %91,9 | Enerji bağımlılığı %68; reel ihracat ilk yarıda düştü | İhracat birim değer ve miktar endeksleri (aylık); enerji ithalatı (aylık) |
 | **6. Finansman ve denetim** | Borç stoku %23,7 | Faiz gideri +%40; faiz dışı fazla eriyor | Merkezi yönetim faiz dışı denge (aylık); IMF/OVP açık patikası |
@@ -452,30 +426,10 @@ Dört koşuldan yalnızca biri sağlanıyor. Bu, notun "temkinli" kısmının ş
 3. **Ulusal TÜFE ile HICP farklı endeksler.** Ekim 2026'da TÜFE %29,77, HICP %29,7. Bileşim analizinde HICP kullanıldı çünkü Eurostat alt grupları açık veriyle sunuyor.
 4. **Kayıt dışılık:** ILO tanımı (%26,6) ile TÜİK'in sosyal güvenlik kaydı ölçüsü farklı.
 5. **Bireysel üretken YZ kullanımı:** Eurostat %17,19 (2025); basına yansıyan TÜİK bülteni %19,2. Tanım farkı kontrol edilmeli.
-6. **Konut fiyat endeksi** haber aktarımından alındı; TCMB bülteninden teyit edilmeli. Veri tablosunda statüsü "ikincil aktarım".
-7. **Haftalık rezervler** savaş döneminde çok oynak ve haber aktarımları tutarsız; tabloya yalnızca OVP'deki 28 Ağustos değeri alındı.
-8. **Dünya Bankası'nın işgücü katılım serileri** ILO'nun modellenmiş tahminleri. Türkiye için doğrudan TÜİK verisi tercih edildi; akran karşılaştırmasında modellenmiş seri kullanıldı.
-9. **Sezgin Hoca ödevinin model çıktıları** danışman incelemesinden geçmemiş taslak. Rakamlar bunu belirten statüyle (model tahmini) ve kaynak adıyla tabloya girdi.
-10. **IMF projeksiyonları** DataMapper'dan Aralık 2026'da alındı. En son WEO turunu yansıtıyor; tur tarihi API'de ayrıca belirtilmiyor.
-
----
-
-## Sezgin Hoca ödevinden aktarılanlar
-
-Kaynak: `yuksek_lisans/Sezgin_Hoca_Odev/` (özel depo). Bu açık depoya **yalnızca özet sayılar** aktarıldı:
-- Ham veri, kod ve lisansı yeniden dağıtıma izin vermeyen dosyalar (Pew, GESIS/Eurobarometer birey verisi) aktarılmadı.
-- Taslak tez metni kopyalanmadı.
-
-| Aktarılan | Ödevdeki yeri | Bu rapordaki yeri |
-|---|---|---|
-| YZ ekonomik etki modelinin 2035 sonuçları | `turkiye_yz_ekonomik_etki/rapor/` ve `sonuc/ozet.json` | Bölüm 10.3 |
-| Maruziyet (%14,6; 3,03 milyon kişi) | `yz_ekonomi_kitap/bolumler/10_turkiye.md` §10.1.2 | Bölüm 10.3 |
-| YZ benimseme tablosu (Eurostat) | §10.1.3 | Bölüm 10.2 (Eurostat'tan yeniden indirildi ve doğrulandı) |
-| İşyeri ölçeği, istihdamdaki durum | §10.1.1 (ILOSTAT) | Bölüm 6.3 |
-| Emek payı düzeltmesi | §10.1.4 | Bölüm 6.4 |
-| EDAM (2026) baz sonucu | `yz_ekonomi_kitap/veri/tahminler_4_yz_turkiye.csv` | Bölüm 10.3 |
-
-Ödevdeki Eurostat ve ILOSTAT rakamları, bu raporun bağımsız indirmesiyle karşılaştırıldı. YZ benimseme oranlarının hepsi, istihdam (32,57 milyon) ve tarım istihdamı (4,56 milyon) birebir tuttu.
+6. **Haftalık rezervler** savaş döneminde çok oynak ve haber aktarımları tutarsız; tabloya yalnızca OVP'deki 28 Ağustos değeri alındı.
+7. **Dünya Bankası'nın işgücü katılım serileri** ILO'nun modellenmiş tahminleri. Türkiye için doğrudan TÜİK verisi tercih edildi; akran karşılaştırmasında modellenmiş seri kullanıldı.
+8. **ILOSTAT'ın aylık ve çeyreklik "mevsimsellikten arındırılmış" serileri** ILOSTAT'ın kendi arındırması; TÜİK'in resmî arındırmasıyla aynı değil. Toplam işsizlikte fark küçük (2026-Q3: 8,12'ye karşı 8,1), gençlerde 0,3–0,5 puan (14,39'a karşı 14,1). Metinde TÜİK bülten değerleri kullanıldı; şekil 7 ILOSTAT serisini gösteriyor.
+9. **IMF projeksiyonları** DataMapper'dan Aralık 2026'da alındı. En son WEO turunu yansıtıyor; tur tarihi API'de ayrıca belirtilmiyor.
 
 ---
 
@@ -491,7 +445,7 @@ Kaynak: `yuksek_lisans/Sezgin_Hoca_Odev/` (özel depo). Bu açık depoya **yaln�
 - [Ticaret Bakanlığı · Kasım 2026 dış ticaret veri bülteni](https://ticaret.gov.tr/data/6b111214269de17e988c8496/T%C4%B0CARET%20BAKANLI%C4%9EI%20-%20Ayl%C4%B1k%20D%C4%B1%C5%9F%20Ticaret%20Veri%20B%C3%BClteni_Kas%C4%B1m%20(1).pdf)
 - [Hazine ve Maliye Bakanlığı · Ekim 2026 bütçe gerçekleşme raporu](https://ms.hmb.gov.tr/uploads/sites/23/2026/11/Ekim-2026-Aylik-Butce-Gerceklesme-Raporu-c1317d17b4c4be38.pdf)
 - [ÇSGB · 2026 asgari ücreti](https://www.csgb.gov.tr/adsp/haberler/23122025/)
-- [CNBC-e · Ekim 2026 konut fiyat endeksi (TCMB verisinin aktarımı)](https://www.cnbce.com/veriler/konut-fiyatlari-ekimde-reel-bazda-yuzde-66-geriledi-h41983)
+- [TCMB · Konut fiyat endeksi ve yeni kiracı kira endeksi, Ekim 2026](https://www.tcmb.gov.tr/wps/wcm/connect/8bbac42a-c854-4c58-8b0c-e7e55c35ec2d/KFE.pdf?MOD=AJPERES)
 
 **Veri tabanları (API)**
 - [Dünya Bankası · World Development Indicators](https://data.worldbank.org/country/turkiye)
@@ -512,9 +466,7 @@ python3 analiz/veri_isle.py      # veriler/ekonomi-genis-2026-12-13.csv ve .json
 python3 analiz/sekiller.py       # rapor/sekiller/*.png ve şekil verileri
 ```
 
-Elle aktarılan satırlar iki dosyada, her biri kaynak bağlantısıyla:
-- `veriler/guncel-2026-belgeler.csv`: 2026 PDF belgeleri.
-- `veriler/sezgin-odev-turkiye-ozet.csv`: Sezgin Hoca ödevi özeti.
+Elle aktarılan satırlar `veriler/guncel-2026-belgeler.csv` dosyasında, her biri belge bağlantısıyla.
 
 ---
 

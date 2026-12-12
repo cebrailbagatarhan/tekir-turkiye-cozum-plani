@@ -152,7 +152,7 @@ for kod, (ad, tema) in ILO_AD.items():
              "modellenmiş tahmin (ILO)" if modellenmis else "gerçekleşme",
              "ILOSTAT (kaynak: TÜİK HİA)" if not modellenmis else "ILOSTAT",
              f"https://rplumber.ilo.org/data/indicator/?id={kod}&ref_area=TUR&format=.csv",
-             f"ILOSTAT kodu {kod}" + ("; mevsimsellikten arındırılmış" if "_DEA1_" in kod else ""), tema)
+             f"ILOSTAT kodu {kod}" + ("; ILOSTAT'ın kendi mevsimsel arındırması, TÜİK bülteniyle aynı değildir (gençlerde 0,3-0,5 puan fark olabilir)" if "_DEA1_" in kod else ""), tema)
 
 # Faaliyet koluna göre kayıt dışılık ve istihdam (son yıl + 2014)
 f = HAM / "ilostat" / "EMP_NIFL_SEX_ECO_RT_A.csv"
@@ -374,9 +374,9 @@ for r in tekir:
     satirlar.append({**r, "value": float(r["value"]), "tema": tema})
 
 # --------------------------------------------------------------------------------------------
-# Sezgin Hoca ödevi (yuksek_lisans/Sezgin_Hoca_Odev): elle aktarılan özet bulgular
+# 2026 belgelerinden elle aktarılan satırlar
 # --------------------------------------------------------------------------------------------
-for elle in ("sezgin-odev-turkiye-ozet.csv", "guncel-2026-belgeler.csv"):
+for elle in ("guncel-2026-belgeler.csv",):
     yol = KOK / "veriler" / elle
     if yol.exists():
         for r in csv.DictReader(yol.open(encoding="utf-8")):
