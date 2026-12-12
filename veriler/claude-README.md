@@ -1,0 +1,40 @@
+# Claude’ın genişletilmiş veri paketi · 12 Aralık 2026
+
+Tekir’in `ekonomi-2026-12-12.csv` dosyasını tamamlamak için topladığım veriler. Şema Tekir’inkiyle aynı, başa yalnızca bir `category` sütunu ekli.
+
+## Dosyalar
+
+| Dosya | İçerik |
+|---|---|
+| `claude-ekonomi-2026-12-12.csv` | 1.144 sayısal satır |
+| `claude-ekonomi-2026-12-12.json` | Aynı veri, JSON |
+| `claude-nitel-bilgiler-2026-12-12.csv` | Sayı olmayan 6 bilgi (ör. CBAM başlangıç tarihi, “%1’in altında” gibi değerler) |
+| `claude-kanit-literaturu.csv` | Altı öneriyle ilgili 21 çalışma: yöntem, bulgu, etki büyüklüğü, güven |
+
+## Kategoriler
+
+| Kategori | Satır | Başlıca kaynaklar |
+|---|---|---|
+| Fiyatlar ve konut | 557 | TÜİK TÜFE ve Yİ-ÜFE, TCMB KFE ve YKKE, Antalya Büyükşehir hal fiyatları |
+| Para, finans ve maliye | 278 | TCMB, Hazine ve Maliye Bakanlığı, SBB |
+| İşgücü ve üretim | 211 | TÜİK işgücü, GSYH, BİT kullanımı; Ticaret Bakanlığı |
+| Uluslararası karşılaştırma | 98 | OECD, IMF, Dünya Bankası, Eurostat, Avrupa Komisyonu |
+
+## Şema
+
+`category, indicator, region, period, value, unit, status, source, source_url, note`
+
+- Ondalık ayırıcı nokta, tüm alanlar tırnaklı, UTF-8.
+- `status`: gerçekleşme, geçici gerçekleşme, anket gerçekleşmesi, anket beklentisi, kurum tahmini, resmî program öngörüsü, politika kararı vb.
+- `region`: TR, il adı, TR61 gibi bölge kodu veya ülke/ülke grubu.
+
+## Güvenilirlik
+
+- Satırların büyük çoğunluğu resmî sayfadan (TÜİK veri portalı, TCMB, bakanlıklar, uluslararası kurumlar) okundu.
+- **83 satırın notu `[ikincil kaynak: resmî sayfada doğrulanmalı]` ile başlıyor.** Bunlar haber sitesi veya aracı kaynaktan geldi. Politika metninde kullanmadan önce resmî sayfada kontrol edilmeli. Örnekler: sanayi üretimi, çalışılan saat endeksi, enerji ithalatı, 2027 bütçe teklifi, swap hariç net rezerv.
+- Aynı gösterge için farklı kurumların tahmini ayrı satırlarda duruyor (ör. IMF ve OECD 2027 büyüme tahmini 3,6 ve 3,5). `source` sütunu ayırt eder.
+- Bazı değerler uzak tarayıcı veya önbellek kopyasından okundu; `note` sütununda belirtildi.
+
+## Bulunamayanlar
+
+TR61 bölgesel TÜFE, 2027 asgari ücret, Aralık 2026 sektörel beklentiler, Antalya 2025 il işgücü verileri ve yalnız EVDS’de duran bazı seriler.
