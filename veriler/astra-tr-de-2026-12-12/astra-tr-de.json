@@ -210,39 +210,6 @@
   },
   {
     "indicator": "Yapay zekâ kullanan girişimler, 10–49 çalışan",
-    "region": "TR",
-    "period": "2026",
-    "value": 12.8,
-    "unit": "%",
-    "status": "anket sonucu",
-    "source": "TÜİK",
-    "source_url": "https://veriportali.tuik.gov.tr/tr/press/62066",
-    "note": "Payda ilgili büyüklük sınıfındaki kapsanan girişimler. Çalışanların kullanım oranı ölçülmüyor."
-  },
-  {
-    "indicator": "Yapay zekâ kullanan girişimler, 50–249 çalışan",
-    "region": "TR",
-    "period": "2026",
-    "value": 17,
-    "unit": "%",
-    "status": "anket sonucu",
-    "source": "TÜİK",
-    "source_url": "https://veriportali.tuik.gov.tr/tr/press/62066",
-    "note": "Payda ilgili büyüklük sınıfındaki kapsanan girişimler. Çalışanların kullanım oranı ölçülmüyor."
-  },
-  {
-    "indicator": "Yapay zekâ kullanan girişimler, 250+ çalışan",
-    "region": "TR",
-    "period": "2026",
-    "value": 37.1,
-    "unit": "%",
-    "status": "anket sonucu",
-    "source": "TÜİK",
-    "source_url": "https://veriportali.tuik.gov.tr/tr/press/62066",
-    "note": "Payda ilgili büyüklük sınıfındaki kapsanan girişimler. Çalışanların kullanım oranı ölçülmüyor."
-  },
-  {
-    "indicator": "Yapay zekâ kullanan girişimler, 10–49 çalışan",
     "region": "DE",
     "period": "2025",
     "value": 23,
@@ -306,39 +273,6 @@
     "source": "© Statistisches Bundesamt (Destatis), 2026",
     "source_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html",
     "note": "Payda ilgili büyüklük sınıfındaki kapsanan girişimler. Çalışanların kullanım oranı ölçülmüyor."
-  },
-  {
-    "indicator": "Yapay zekâ kullanımını değerlendirenler",
-    "region": "TR",
-    "period": "2026",
-    "value": 8.3,
-    "unit": "%",
-    "status": "anket sonucu",
-    "source": "TÜİK",
-    "source_url": "https://veriportali.tuik.gov.tr/tr/press/62066",
-    "note": "Payda 10+ çalışanlı ve yapay zekâ kullanmayan girişimler."
-  },
-  {
-    "indicator": "Yapay zekâ kullanmama gerekçesi, uzmanlık eksikliği",
-    "region": "TR",
-    "period": "2026",
-    "value": 72.3,
-    "unit": "%",
-    "status": "anket sonucu",
-    "source": "TÜİK",
-    "source_url": "https://veriportali.tuik.gov.tr/tr/press/62066",
-    "note": "Payda 10+ çalışanlı, yapay zekâ kullanmayan ve kullanmayı değerlendirmiş girişimler. Çoklu yanıt."
-  },
-  {
-    "indicator": "Yapay zekâ kullanmama gerekçesi, hukuki belirsizlik",
-    "region": "TR",
-    "period": "2026",
-    "value": 66.4,
-    "unit": "%",
-    "status": "anket sonucu",
-    "source": "TÜİK",
-    "source_url": "https://veriportali.tuik.gov.tr/tr/press/62066",
-    "note": "Payda 10+ çalışanlı, yapay zekâ kullanmayan ve kullanmayı değerlendirmiş girişimler. Çoklu yanıt."
   },
   {
     "indicator": "Yapay zekâ kullanmama gerekçesi, veri koruma ve gizlilik",
@@ -570,28 +504,6 @@
     "source": "© Statistisches Bundesamt (Destatis), 2026",
     "source_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_404_13321.html",
     "note": "İş yeri Almanya’da olan istihdam, ücretli ve bağımsız. Önceki yılın aynı çeyreğine göre. Sayılar bine yuvarlanmış."
-  },
-  {
-    "indicator": "Reel brüt katma değer yıllık değişimi, sanayi",
-    "region": "TR",
-    "period": "2026-Q3",
-    "value": 1.8,
-    "unit": "%",
-    "status": "ilk tahmin",
-    "source": "TÜİK",
-    "source_url": "https://veriportali.tuik.gov.tr/tr/press/58214",
-    "note": "Bir önceki yılın aynı çeyreğine göre. Zincirlenmiş hacim."
-  },
-  {
-    "indicator": "Reel brüt katma değer yıllık değişimi, bilgi ve iletişim",
-    "region": "TR",
-    "period": "2026-Q3",
-    "value": 7.7,
-    "unit": "%",
-    "status": "ilk tahmin",
-    "source": "TÜİK",
-    "source_url": "https://veriportali.tuik.gov.tr/tr/press/58214",
-    "note": "Bir önceki yılın aynı çeyreğine göre. Zincirlenmiş hacim."
   },
   {
     "indicator": "Reel brüt katma değer yıllık değişimi, inşaat hariç sanayi",
