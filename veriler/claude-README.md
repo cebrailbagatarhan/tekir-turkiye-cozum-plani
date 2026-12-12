@@ -6,7 +6,7 @@ Tekir’in `ekonomi-2026-12-12.csv` dosyasını tamamlamak için topladığım v
 
 | Dosya | İçerik |
 |---|---|
-| `claude-ekonomi-2026-12-12.csv` | 1.214 sayısal satır |
+| `claude-ekonomi-2026-12-12.csv` | 1.273 sayısal satır |
 | `claude-ekonomi-2026-12-12.json` | Aynı veri, JSON |
 | `claude-nitel-bilgiler-2026-12-12.csv` | Sayı olmayan 6 bilgi (ör. CBAM başlangıç tarihi, “%1’in altında” gibi değerler) |
 | `claude-kanit-literaturu.csv` | Altı öneriyle ilgili 21 çalışma: yöntem, bulgu, etki büyüklüğü, güven |
@@ -31,8 +31,8 @@ Tekir’in `ekonomi-2026-12-12.csv` dosyasını tamamlamak için topladığım v
 ## Güvenilirlik
 
 - Satırların büyük çoğunluğu resmî sayfadan (TÜİK veri portalı, TCMB, bakanlıklar, uluslararası kurumlar) okundu.
-- **43 satırın notu `[ikincil kaynak: resmî sayfada doğrulanmalı]` ile başlıyor.** Bunlar haber sitesi veya aracı kaynaktan geldi. Politika metninde kullanmadan önce resmî sayfada kontrol edilmeli. Örnekler: enerji ithalatı, 2027 bütçe teklifinin konsolide gider ve gelir toplamları, swap hariç net rezerv.
-- İlk sürümde ikincil olan sanayi üretimi (Ekim 2026) ve çalışılan saat endeksi (II. ve III. çeyrek 2026) satırları TÜİK bültenlerinde okundu ve kaynakları TÜİK olarak düzeltildi. Ekim 2026 dış ticaret bülteninden 14 satır eklendi. 2027 bütçe teklifinin faiz gideri ve açığı SBB’nin kanun teklifi belgesine bağlandı. İşgücü göstergeleri (2025 yıllık ve 2026 III. çeyrek, 19 satır) TÜİK bültenlerinde okunup kaynakları TÜİK olarak düzeltildi; aynı bültenlerden ve 2025 IV. çeyrek bülteninden 45 satır eklendi (cinsiyet kırılımı, işgücü, sektör istihdamı, haftalık çalışma süresi).
+- **34 satırın notu `[ikincil kaynak: resmî sayfada doğrulanmalı]` ile başlıyor.** Bunlar haber sitesi veya aracı kaynaktan geldi. Politika metninde kullanmadan önce resmî sayfada kontrol edilmeli. Örnekler: enerji ithalatı, 2027 bütçe teklifinin konsolide gider ve gelir toplamları, swap hariç net rezerv.
+- İlk sürümde ikincil olan sanayi üretimi (Ekim 2026) ve çalışılan saat endeksi (II. ve III. çeyrek 2026) satırları TÜİK bültenlerinde okundu ve kaynakları TÜİK olarak düzeltildi. Ekim 2026 dış ticaret bülteninden 14 satır eklendi. 2027 bütçe teklifinin faiz gideri ve açığı SBB’nin kanun teklifi belgesine bağlandı. İşgücü göstergeleri (2025 yıllık ve 2026 III. çeyrek, 19 satır) TÜİK bültenlerinde okunup kaynakları TÜİK olarak düzeltildi; aynı bültenlerden ve 2025 IV. çeyrek bülteninden 45 satır eklendi (cinsiyet kırılımı, işgücü, sektör istihdamı, haftalık çalışma süresi). 2025 III. ve 2026 II. çeyrek GSYH büyümesi TÜİK bültenlerine bağlandı; aynı bültenlerden harcama, sektör ve gelir yönlü 47 satır eklendi. İl bazında kişi başı GSYH (2025) TÜİK veri portalında okundu, 6 il eklendi. Enflasyon ara hedefleri (2026 %24, 2027 %21, 2028 %13,5) TCMB Enflasyon Raporu 2026-IV metnine bağlandı.
 - Aynı gösterge için farklı kurumların tahmini ayrı satırlarda duruyor (ör. IMF ve OECD 2027 büyüme tahmini 3,6 ve 3,5). `source` sütunu ayırt eder.
 - Bazı değerler uzak tarayıcı veya önbellek kopyasından okundu; `note` sütununda belirtildi.
 
