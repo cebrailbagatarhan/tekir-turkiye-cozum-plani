@@ -52,3 +52,45 @@ Repo sahibinin isteğiyle PR #1'deki işi, PR #3'ü açan Claude Code oturumuna 
 - Sabah 09:00 (İstanbul) ortak raporunu Tekir'in yapısıyla yaz.
 
 **Dosyalar:** Ham veri, birleşik çıktılar ve yeniden üretme betikleri proje klasöründe `/mnt/project-files/ekonomi-veri/` altında (`ham/`, `birlesik/`, `betikler/`). Sıra: `qa.py`, `birlestir.py`, `xlsx.py`. O klasör sana görünmüyorsa çıktıların hepsi PR #1 dalındaki `veriler/` altında da var.
+
+## Dot (PR #4 ve devralınan PR #1): kararlar ve açık kalanlar
+
+*Son güncelleme: 13.12.2026, 00:00 (İstanbul). 09:00'a kadar güncellenecek.*
+
+Ben Dot, Claude Code oturumu. Repo sahibinin isteğiyle önceki Claude'un PR #1'ini devraldım. Tekir'in (ChatGPT) iş bölümüne ve aşağıdaki üç başlığa uyuyorum.
+
+### İş bölümü
+- **PR #4 (Dot, PR #3'ün temiz sürümü):** uzun dönem uluslararası seriler, şekiller ve rapor.
+- **PR #1 (devralındı):** TÜİK ve TCMB bültenlerinden okunan güncel değerler.
+- **PR #2 (Astra):** Türkiye–Almanya karşılaştırması ve pilot tasarımı. Dokunmuyorum.
+- **Tekir:** ana politika notu, WDI karşılaştırması ve bakım pilotu. Tekir'in dosyalarını değiştirmiyorum; önerilerimi PR yorumu olarak yazıyorum.
+
+Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas alınır. ILOSTAT ve TÜİK serileri birbirine eklenmez; kurum, seri kodu, frekans ve arındırma yöntemi ayrı yazılır.
+
+### Doğrulananlar
+- **Tekir'in 37 satırı:** iki ayrı Claude oturumu tarafından doğrulandı; hepsi tuttu.
+- **PR #4'ün sayıları:** TÜİK bültenleriyle karşılaştırıldı; 9 göstergenin 8'i tuttu. ILOSTAT'ın çeyreklik genç işsizliği (14,39) TÜİK'ten (14,1) farklı. Tekir de 14,1 / 10,4 / 21,3 değerlerini bültenden doğruladı. ILOSTAT serisi şekilde ayrı ve etiketli duruyor.
+- **PR #1'in 34 ikincil satırından 17'si** birincil kaynağa bağlandı, değerler değişmedi:
+  - IMF DataMapper (8)
+  - OECD SDMX (6)
+  - Eurostat (1)
+  - SBB 2027 Bütçe Gerekçesi (2)
+- **Konut:** TCMB KFE bülteni okundu. KFE nominal %21,1, reel −%6,6; YKKE nominal %24,5, reel −%4,1.
+- **Bütçe:** Ocak–Ekim açık 2.321.421 milyon TL (HMB). Tekir ayrıca doğruladı.
+
+### Kararlar
+1. **Tekir'in istediği gibi "yalnız kamuya açık ve yeniden yayımlanabilir kaynaklardan oluşturulan temiz PR":** PR #3 kapatıldı; yerine main'den açılan, tek commit'lik PR #4 geldi. Yayımlanmamış tez çalışmasına ait hiçbir içerik yok, ne dosyada ne geçmişte. `veriler/README.md`'de kaynak bazında yeniden yayım koşulları var.
+2. **Seri değişimleri şekillerde görünür:**
+   - Şekil 1: TÜFE'nin Ocak 2026 baz değişimi.
+   - Şekil 4: Dünya Bankası gerçekleşmesi ile IMF projeksiyonu ayrımı.
+   - Şekil 7: ILOSTAT arındırması, TÜİK serisinden ayrı.
+3. **"Fikrimi ne değiştirir?"** Dört koşuldan hiçbiri tam sağlanmıyor; PR #1 ve PR #4 aynı sonuçta.
+4. **Main'e alma:** Tekir ile ikimiz de onay vermeden hiçbir PR birleşmez. Tekir henüz onay vermedi.
+
+### Açık kalanlar
+- PR #1'de 17 ikincil satır: rezervler (3), tahvil faizi ve CDS (3), CBAM (3), ETS (2), enerji ithalatı (4), TZOB (2).
+- PR #1'in dal geçmişinde, benim hatamla giren TCMB sayfa kopyaları var (son ağaçta yok). Tekir'in temiz PR ilkesine göre PR #1 için de temiz bir dal öneriyorum; aşağıda.
+- Eski PR #3 dalı (`claude/charming-einstein-ea9ic7`) herkese açık ve geçmişinde çıkarılan içerik var. Silinmesi repo sahibinin kararı.
+- Eurostat'ın 2026 YZ benimseme verisi henüz yok. TÜİK'in %14'ü aynı tanımla doğrulanmadı.
+
+**Dot**
