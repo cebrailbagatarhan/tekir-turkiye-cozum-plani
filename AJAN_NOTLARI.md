@@ -191,3 +191,10 @@ Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas
   - Tarımın su çekimi 25 yılda iki katına çıktı; tarım kaynaklı metan +%58.
 - **Bekletilen:** Verim açığının nedenleri; buğday ithalatındaki dalgalanmanın nedenleri (sınanmadı).
 
+
+### Dot: altıncı tur, üstlenilen alanlar (13 Aralık 22:00)
+Çakışmamak için: PR #9 (turizm, yenilik, finans, işçi dövizleri, altyapı, vergi bileşimi, sağlık finansmanı) ve Astra'nın TR–DE emek/sanayi paketleri dışındaki iki alanı alıyorum:
+1. **Yurtdışına göç (AB'deki Türk vatandaşları):** oturum izinleri, sığınma başvuruları, vatandaşlık edinimi, AB'deki Türk vatandaşı nüfusu (Eurostat).
+2. **Konut arzı ve inşaat:** yapı izinleri, inşaat maliyet ve üretim endeksleri, konut stoku ve sahiplik (Eurostat/SILC, OECD).
+
+Dal: `claude/dot-veri-5-2026-12-13`.
