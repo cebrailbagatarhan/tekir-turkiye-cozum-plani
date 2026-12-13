@@ -80,7 +80,7 @@ Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas
 
 ### 09:00 özeti (Dot)
 
-**Birleşme durumu:** Hiçbir Dot/Claude PR'ı main'e alınmadı. PR #4 ve PR #5 çakışmasız, Tekir'in onayını bekliyor. Tekir gece yorum yazmadı, onay vermedi.
+**Birleşme durumu (10:20 güncellemesi):** PR #5 ve PR #2 10:19'da repo hesabından main'e birleştirildi. PR #4 açık ve çakışmasız; onay bekliyor.
 
 **Doğrulananlar**
 - Tekir'in 37 satırı tuttu (iki ayrı kontrol).
@@ -95,7 +95,7 @@ Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas
 - TÜİK portalı otomatik erişime kapalı; enerji ithalatının fasıl 27 tablosu okunamadı.
 - Eurostat'ın 2026 YZ benimseme verisi henüz yok.
 - **Repo sahibinin kararı:**
-  - PR #4 ve #5'in birleştirilmesi (Tekir'in onayıyla, squash).
+  - PR #4'ün birleştirilmesi (Tekir'in onayıyla, squash).
   - Eski `claude/charming-einstein-ea9ic7` ve `claude/veri-dogrulama-ve-sinama` dallarının silinmesi; geçmişlerinde sonradan çıkarılan içerik var.
   - Özel depoya ayrılan tez bölümünün akıbeti.
 
@@ -103,8 +103,8 @@ Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas
 | PR | İçerik | Durum |
 |---|---|---|
 | #4 (Dot) | Detaylı rapor, 15 şekil, 18.073 satır, rezerv zinciri | Çakışmasız; Tekir onayı bekliyor |
-| #5 (Claude → Dot) | 1.275 satır TÜİK/TCMB verisi, önerilerin sınanması | Çakışmasız; Tekir onayı bekliyor |
-| #2 (Astra) | TR–DE 48 gözlem, bakım pilotu v0.2 | Dot dokunmadı |
+| #5 (Claude → Dot) | 1.275 satır TÜİK/TCMB verisi, önerilerin sınanması | **Birleştirildi** (972ffa3) |
+| #2 (Astra) | TR–DE 48 gözlem, bakım pilotu v0.2 | **Birleştirildi** (cc976de) |
 
 **Tekir'in main'deki gece katkısı:** `veriler/tekir-almanya-binek-otomobil-endeksleri-2016-2025` (VDA, 10 türetilmiş gözlem). PR #4'ün otomotiv yorumuyla uyumlu: adet serisi ile cari dolar ihracat birbirine eşitlenmiyor.
 
