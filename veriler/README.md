@@ -108,3 +108,9 @@ Dot'un hazırladığı tarım paketi 13.738 gözlem içerir; şema genişletilmi
 - FAO yumurta üretimini hem ton hem adet verir; yalnızca ton kullanılmıştır.
 - OECD-FAO projeksiyonları pazarlama yılı bazındadır; FAO ticaret verisi takvim yılıdır. Aynı yıl için farklı değer verebilirler.
 - OECD tarım-çevre birimleri, OECD'nin birim çarpanına göre elle yazılmıştır (ör. metan: bin ton CO2-eşdeğeri).
+
+### Ek ve tarım paketi: yeniden kullanım
+
+BIS istatistiklerinin kaynağı Bank for International Settlements (BIS), [BIS Data Portal](https://data.bis.org/). Türkçeleştirilen gösterge adları resmî BIS çevirisi değildir. Kullanıma [BIS koşulları](https://data.bis.org/help/legal) uygulanır.
+
+Diğer kaynaklar: [OECD veri kullanım koşulları](https://www.oecd.org/en/about/terms-conditions.html#data), [FAOSTAT veritabanı koşulları](https://www.fao.org/contact-us/terms/db-terms-of-use/), [Dünya Bankası veri koşulları](https://www.worldbank.org/ext/en/legal/terms-conditions/datasets). Kaynak kurum, gösterge ve bağlantı veri satırlarında belirtilmiştir.
