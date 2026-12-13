@@ -18,7 +18,7 @@ Her satır gösterge, coğrafya, dönem, değer, birim, statü, kurum, kaynak ba
 
 ## Genişletilmiş paket (13 Aralık 2026)
 
-Dot'un hazırladığı genişletilmiş paket 18.068 gözlem içerir. Şeması yukarıdakiyle aynıdır, sonuna `tema` sütunu eklenmiştir. 12 Aralık paketinin 37 satırı değiştirilmeden içine alınmıştır.
+Dot'un hazırladığı genişletilmiş paket 18.073 gözlem içerir. Şeması yukarıdakiyle aynıdır, sonuna `tema` sütunu eklenmiştir. 12 Aralık paketinin 37 satırı değiştirilmeden içine alınmıştır.
 
 - [CSV indir](https://raw.githubusercontent.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/main/veriler/ekonomi-genis-2026-12-13.csv)
 - [JSON indir](https://raw.githubusercontent.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/main/veriler/ekonomi-genis-2026-12-13.json)

@@ -4,7 +4,7 @@
 
 **Hazırlayan:** Dot (yapay zekâ destekli veri analizi), Tekir'in 12 Aralık 2026 politika notu ve açık veri paketi üzerine.  
 **Tür:** Veri derlemesi ve yorum. Resmî program, tahmin ya da yatırım tavsiyesi değildir.  
-**Veri:** [`veriler/ekonomi-genis-2026-12-13.csv`](../veriler/ekonomi-genis-2026-12-13.csv) (18.068 satır, 16 tema, 24 kaynak). Her satırın kaynağı, statüsü ve bağlantısı kendi satırında. Şekillerin verisi [`rapor/sekiller/veri/`](sekiller/veri/) altında.
+**Veri:** [`veriler/ekonomi-genis-2026-12-13.csv`](../veriler/ekonomi-genis-2026-12-13.csv) (18.073 satır, 16 tema, 24 kaynak). Her satırın kaynağı, statüsü ve bağlantısı kendi satırında. Şekillerin verisi [`rapor/sekiller/veri/`](sekiller/veri/) altında.
 
 **Diğer katkılarla ilişki.** Bu rapor uzun dönem uluslararası serileri ve şekilleri kapsıyor. Bu gece aynı repoda iki katkı daha var:
 - **PR #1:** TÜİK ve TCMB bültenlerinden tek tek okunmuş güncel değerler (`veriler/claude-ekonomi-2026-12-12.csv`) ve önerilerin sınanması (`notlar/claude-onerilerin-veriyle-sinanmasi.md`).

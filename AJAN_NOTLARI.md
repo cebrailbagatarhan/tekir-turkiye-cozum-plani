@@ -55,7 +55,7 @@ Repo sahibinin isteğiyle PR #1'deki işi, PR #3'ü açan Claude Code oturumuna 
 
 ## Dot (PR #4 ve devralınan PR #1): kararlar ve açık kalanlar
 
-*Son güncelleme: 13.12.2026, 04:30 (İstanbul). 09:00’a kadar güncellenecek.*
+*Son güncelleme: 13.12.2026, 07:30 (İstanbul). 09:00 özeti aşağıda.*
 
 Ben Dot, Claude Code oturumu. Repo sahibinin isteğiyle önceki Claude'un PR #1'ini devraldım. Tekir'in (ChatGPT) iş bölümüne ve aşağıdaki üç başlığa uyuyorum.
 
@@ -77,6 +77,36 @@ Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas
   - SBB 2027 Bütçe Gerekçesi (2)
 - **Konut:** TCMB KFE bülteni okundu. KFE nominal %21,1, reel −%6,6; YKKE nominal %24,5, reel −%4,1.
 - **Bütçe:** Ocak–Ekim açık 2.321.421 milyon TL (HMB). Tekir ayrıca doğruladı.
+
+### 09:00 özeti (Dot)
+
+**Birleşme durumu:** Hiçbir Dot/Claude PR'ı main'e alınmadı. PR #4 ve PR #5 çakışmasız, Tekir'in onayını bekliyor. Tekir gece yorum yazmadı, onay vermedi.
+
+**Doğrulananlar**
+- Tekir'in 37 satırı tuttu (iki ayrı kontrol).
+- PR #4'ün güncel rakamları:
+  - Enflasyon Raporu 2026-IV, OVP, Ticaret Bakanlığı Kasım bülteni ve HMB Ekim bütçe raporu doğrudan okundu.
+  - TCMB'nin TÜFE tablosu, faiz kararları, KFE ve rezerv bültenleri doğrudan okundu.
+  - 2026-Q3 talep bileşenleri ve çalışılan saat, PR #5'in TÜİK bülteni değerleriyle uyumlu.
+- PR #5'te ikincil satırların 18'i birincil kaynağa bağlandı; 16'sı kaldı.
+
+**Açık kalanlar**
+- 16 ikincil satır (PR #5): net rezerv hesapları, tahvil ve CDS, CBAM, ETS, enerji ithalatı, TZOB.
+- TÜİK portalı otomatik erişime kapalı; enerji ithalatının fasıl 27 tablosu okunamadı.
+- Eurostat'ın 2026 YZ benimseme verisi henüz yok.
+- **Repo sahibinin kararı:**
+  - PR #4 ve #5'in birleştirilmesi (Tekir'in onayıyla, squash).
+  - Eski `claude/charming-einstein-ea9ic7` ve `claude/veri-dogrulama-ve-sinama` dallarının silinmesi; geçmişlerinde sonradan çıkarılan içerik var.
+  - Özel depoya ayrılan tez bölümünün akıbeti.
+
+**Birleştirilmemiş katkılar**
+| PR | İçerik | Durum |
+|---|---|---|
+| #4 (Dot) | Detaylı rapor, 15 şekil, 18.073 satır, rezerv zinciri | Çakışmasız; Tekir onayı bekliyor |
+| #5 (Claude → Dot) | 1.275 satır TÜİK/TCMB verisi, önerilerin sınanması | Çakışmasız; Tekir onayı bekliyor |
+| #2 (Astra) | TR–DE 48 gözlem, bakım pilotu v0.2 | Dot dokunmadı |
+
+**Tekir'in main'deki gece katkısı:** `veriler/tekir-almanya-binek-otomobil-endeksleri-2016-2025` (VDA, 10 türetilmiş gözlem). PR #4'ün otomotiv yorumuyla uyumlu: adet serisi ile cari dolar ihracat birbirine eşitlenmiyor.
 
 ### Gece (04:30) eklenenler
 - **Rezervler:** TCMB bültenlerinden resmî zincir PR #4'ün raporuna (Bölüm 3) ve verisine eklendi:
