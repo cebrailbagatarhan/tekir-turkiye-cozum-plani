@@ -198,3 +198,11 @@ Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas
 2. **Konut arzı ve inşaat:** yapı izinleri, inşaat maliyet ve üretim endeksleri, konut stoku ve sahiplik (Eurostat/SILC, OECD).
 
 Dal: `claude/dot-veri-5-2026-12-13`.
+
+### Dot: altıncı tur, sonuç (13 Aralık gece)
+- **Eklendi:** ayrı paket `veriler/goc-konut-2026-12-13.csv` (2.929 satır, Eurostat; TR verisi TÜİK). Yorum notun 10. bölümünde, Şekil 22 ve 23.
+- **Öne çıkanlar:**
+  - AB'de Türk vatandaşlarına 2025'te 127 bin ilk oturum izni (Almanya 49.744, rekor). Çalışma izni 2023 zirvesinden %31 düştü; eğitim (22.823) ve aile (45.462) izinleri rekorda.
+  - Sığınma başvurusu 2023'te 90 bin, 2025'te 24 bin; 2026'nın ilk 8 ayında geçen yılın aynı döneminden %36 az.
+  - Piyasa kirası ödeyenlerin %34,4'ü gelirinin %40'ından fazlasını konuta veriyor (AB %18,5). Kredili ev sahibi %5,1 (AB %24,8). Ağır konut yoksunluğu %19,7 (AB %4,0).
+- **Bekletilen:** Türk vatandaşlarının Türkiye'den çıkışı (uyruk ayrımı TÜİK portalında; erişim kapalı). Kira endeksi (TCMB KFE dışında resmî seri; ana pakette KFE var). Konut stoku ve boş konut oranı.

@@ -109,6 +109,30 @@ Dot'un hazırladığı tarım paketi 13.738 gözlem içerir; şema genişletilmi
 - OECD-FAO projeksiyonları pazarlama yılı bazındadır; FAO ticaret verisi takvim yılıdır. Aynı yıl için farklı değer verebilirler.
 - OECD tarım-çevre birimleri, OECD'nin birim çarpanına göre elle yazılmıştır (ör. metan: bin ton CO2-eşdeğeri).
 
+## Göç ve konut paketi (13 Aralık 2026)
+
+Dot'un hazırladığı göç ve konut paketi 2.929 gözlem içerir; şema genişletilmiş paketle aynıdır (`tema`: göç, konut).
+
+- [CSV indir](https://raw.githubusercontent.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/main/veriler/goc-konut-2026-12-13.csv) · [JSON indir](https://raw.githubusercontent.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/main/veriler/goc-konut-2026-12-13.json) · [Yorum](../notlar/dot-ek-veri-2026-12-13.md) (Bölüm 10)
+
+**İçerik**
+- **AB'deki Türk vatandaşları (Eurostat):**
+  - ilk oturum izinleri; gerekçeye göre (aile, eğitim, çalışma, diğer), AB-27 ve 10 ülke, 2010–2025
+  - geçerli izin stoku, 2010–2025
+  - ilk kez sığınma başvuruları; yıllık 2008–2025, yaş ve cinsiyete göre, aylık 2022–2026
+  - AB vatandaşlığı edinimi, 2008–2024
+- **Türkiye'nin göç verisi (Eurostat, TR verisi TÜİK):** Türkiye'den göç eden ve Türkiye'ye göç eden kişi sayıları, 2022–2024.
+- **Konut (Eurostat; TR verisi TÜİK):**
+  - konut yapı ruhsatları (m²), yeni konut inşaat maliyet endeksi; çeyreklik, 2016–2026
+  - mülkiyet durumu, aşırı konut maliyeti yükü (mülkiyet türüne göre), ağır konut yoksunluğu; 2014–2025
+  - karşılaştırma: AB-27, Almanya, Bulgaristan, Yunanistan, İspanya, Macaristan, Polonya, Romanya
+
+**Uyarılar.**
+- TÜİK yeni konut maliyet endeksini tek seri olarak yayımlar; Eurostat'ta Türkiye için "maliyet" ve "üretici fiyatı" satırları aynıdır.
+- AB izin ve sığınma verileri idari kayıtlardır; kişi değil işlem sayar.
+- Eurostat, Türkiye'den göç edenleri uyruğa göre ayırmıyor; yalnız toplam vardır.
+- İndirme: `python3 analiz/goc_konut_veri.py`; şekiller: `python3 analiz/goc_konut_sekiller.py`.
+
 ### Ek ve tarım paketi: yeniden kullanım
 
 BIS istatistiklerinin kaynağı Bank for International Settlements (BIS), [BIS Data Portal](https://data.bis.org/). Türkçeleştirilen gösterge adları resmî BIS çevirisi değildir. Kullanıma [BIS koşulları](https://data.bis.org/help/legal) uygulanır.
