@@ -171,3 +171,14 @@ Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas
   - WGI'nin altı göstergesinin beşi 2012 düzeyinin altında.
 - **Bekletilen:** Cinsiyete göre ücret farkı (Eurostat'ta TR için yalnız 2014); enerji sübvansiyonunun bütçe maliyeti ölçülmedi.
 
+### Dot: dördüncü tur, tarım ve gıda (13 Aralık gece)
+- **Eklendi:** ayrı paket `veriler/tarim-2026-12-13.csv` (8.599 satır).
+  - Kaynaklar: FAOSTAT (üretim, dünya sırası, gıda enflasyonu, üretici fiyatları), Eurostat/TÜİK (bitkisel ve hayvansal üretim), OECD (tarımsal destek), Dünya Bankası.
+  - Yorum notun 8. bölümünde, Şekil 20.
+- **Öne çıkanlar:**
+  - Fındık (%59), kayısı, incir ve kirazda dünya birincisi. Buğday üretimi 25 yılda yerinde saydı, verim dünya ortalamasının altında.
+  - Gıda enflasyonu %35,5 (Haziran 2026), dünya medyanı %2,6.
+  - Taze ürünlerde çiftlik kapısı fiyatları dolar cinsinden Akdeniz AB ülkelerinin altında. Bu, Antalya pilotunun zincir ölçümü önerisini destekliyor.
+  - %PSE 2010'da %38, 2025'te %11,6; ama toplam destek GSYH'nin %1'i (OECD %0,55).
+- **Bekletilen:** Buğday ithalatı ve un ihracatının ürün düzeyinde ayrıştırılması; verim açığının nedenleri (sulama, ölçek, tohum) sınanmadı.
+

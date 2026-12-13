@@ -134,3 +134,35 @@ ax.grid(axis="y", visible=False)
 ax.legend(frameon=False, loc="upper right", fontsize=8.5)
 ax.set_title("Yaşam koşulları ve dijital erişim: Türkiye ve AB-27, 2025")
 bitir(fig, "s19_yasam_kosullari", "Eurostat SILC (ilc_peps01n, ilc_mdsd11, ilc_lvho05a, ilc_lvho07a) ve BT kullanım araştırması (TR verisi TÜİK)", q)
+
+# 20. Tarım: dünya payı ve gıda enflasyonu ------------------------------------------------------
+T = pd.read_csv(KOK / "veriler" / "tarim-2026-12-13.csv")
+pay = T[T.indicator.str.startswith("Dünya üretimindeki pay, ")].copy()
+pay["urun"] = pay.indicator.str.replace("Dünya üretimindeki pay, ", "")
+sira = T[T.indicator.str.startswith("Dünya üretim sıralaması, ")].copy()
+sira["urun"] = sira.indicator.str.replace("Dünya üretim sıralaması, ", "")
+q = pay.merge(sira[["urun", "value"]].rename(columns={"value": "sira"}), on="urun").sort_values("value").tail(14)
+fig, axes = plt.subplots(1, 2, figsize=(11, 4.6), gridspec_kw={"width_ratios": [1, 1.15]})
+ax = axes[0]
+ax.barh(q.urun, q.value, color=[S2 if s == 1 else S1 for s in q.sira], height=0.62)
+for i, (v, s) in enumerate(zip(q.value, q.sira)):
+    ax.text(v + 0.8, i, f"%{v:.0f} (#{int(s)})".replace(".", ","), va="center", fontsize=7.8)
+ax.set_title("Dünya üretimindeki pay ve sıra, 2024 (turuncu: 1.)", fontsize=9.5)
+ax.grid(axis="y", visible=False)
+ax.tick_params(axis="y", labelsize=8)
+ax.set_xlim(0, 70)
+ax = axes[1]
+vv = []
+for reg, renk_, ad in [("TR", S1, "Türkiye"), ("Dünya", GRAY, "Dünya medyanı")]:
+    ind = "Gıda fiyat enflasyonu, yıllık (FAO)" if reg == "TR" else "Gıda fiyat enflasyonu, yıllık, dünya medyanı (FAO)"
+    s = T[(T.indicator == ind) & (T.region == reg)].sort_values("period")
+    t = pd.to_datetime(s.period)
+    ax.plot(t, s.value, color=renk_, lw=2.2 if reg == "TR" else 1.6)
+    ax.annotate(f"{ad} %{s.value.iloc[-1]:.1f}".replace(".", ","), (t.iloc[-1], s.value.iloc[-1]), xytext=(4, 0),
+                textcoords="offset points", va="center", fontsize=8.5)
+    vv.append(s[["period", "value"]].rename(columns={"value": ad}).set_index("period"))
+ax.set_title("Gıda fiyat enflasyonu, yıllık %", fontsize=9.5)
+ax.set_xlim(right=ax.get_xlim()[1] + 500)
+fig.suptitle("Tarım: birkaç üründe dünya lideri, gıda enflasyonunda dünyadan çok uzak", x=0.01, ha="left", fontweight="bold")
+bitir(fig, "s20_tarim", "FAOSTAT üretim (2024) ve tüketici fiyat endeksleri (TR verisi TÜİK); sıra ve pay Dot hesabı",
+      pd.concat([q[["urun", "value", "sira"]].rename(columns={"value": "dunya_payi"}).set_index("urun"), pd.concat(vv, axis=1)]).reset_index())

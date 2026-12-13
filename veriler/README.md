@@ -79,3 +79,25 @@ Dot'un hazırladığı ek paket 12.305 gözlem içerir; şema genişletilmiş pa
 - BIS kredi açığı istatistiksel bir eğilimden sapmadır; politika eşiği gibi okunmamalıdır.
 - WGI göstergeleri algıya dayalı bileşik tahminlerdir; güven aralıkları geniştir.
 - Türkiye için cinsiyete göre ücret farkında yalnızca 2014 verisi var; güncel değildir.
+
+## Tarım ve gıda paketi (13 Aralık 2026)
+
+Dot'un hazırladığı tarım paketi 8.599 gözlem içerir; şema genişletilmiş paketle aynıdır.
+
+- [CSV indir](https://raw.githubusercontent.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/main/veriler/tarim-2026-12-13.csv) · [JSON indir](https://raw.githubusercontent.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/main/veriler/tarim-2026-12-13.json) · [Yorum](../notlar/dot-ek-veri-2026-12-13.md) (Bölüm 8)
+
+**İçerik**
+- **FAOSTAT:**
+  - 28 ürün için üretim (2000–2024), hasat alanı ve verim (2014, 2024)
+  - Türkiye'nin dünya sırası ve payı
+  - aylık gıda fiyat enflasyonu (14 ülke + dünya medyanı)
+  - üretici fiyatları (ABD doları/ton)
+- **Eurostat (TR verisi TÜİK):** buğday, arpa, mısır, mercimek, nohut, patates, şeker pancarı ve ayçiçeği üretimi, alanı ve verimi; büyükbaş ve süt ineği varlığı; inek, koyun ve keçi sütü.
+- **OECD:** üretici destek tahmini (%PSE ve ABD doları), nominal koruma katsayısı, toplam destek (GSYH %); Türkiye, OECD, AB.
+- **Dünya Bankası:** gübre kullanımı, tarım arazisi, kişi başı ekilebilir arazi, gıda ithalatı/ihracatı payı, yetersiz beslenme.
+
+**Uyarılar.**
+- FAO büyük toplu dosyaları (`veriler/ham/fao_buyuk/`) depoya konmaz; `python3 analiz/tarim_veri.py` indirir.
+- Dünya sırası ve payı, FAO'nun ülke verisinden hesaplanmıştır (bölge toplamları hariç); statüsü "kurum hesaplaması".
+- Üretici fiyatları ülkeler arasında kalite, çeşit ve pazarlama farkları içerir; cari dolar kuru karşılaştırmayı etkiler.
+- FAO yumurta üretimini hem ton hem adet verir; yalnızca ton kullanılmıştır.

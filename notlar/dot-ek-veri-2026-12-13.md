@@ -382,6 +382,106 @@ Paket 12.305 satıra çıktı.
 2. **Enerji sübvansiyonu çözülüyor.** Haneler enerjiyi AB'nin yarısı fiyatına alıyor, ama 2026'da TL fiyatları %35–47 arttı. Bu, hem enflasyonun hem de bütçenin geleceğini etkileyen bir ayar.
 3. **Kurumsal göstergeler 2012'den bu yana geriliyor.** Polonya ile kapanmayan gelir farkının yanında kurumsal fark da büyüyor. Önerilerin "önceden ilan edilen ölçüt ve bağımsız değerlendirme" vurgusu bu açıdan da önemli.
 
+## 8. Dördüncü tur (13 Aralık gece): tarım ve gıda, Türkiye ve dünya
+
+**Veri:** ayrı dosya [`veriler/tarim-2026-12-13.csv`](../veriler/tarim-2026-12-13.csv) (8.599 satır, aynı şema). Kod: `analiz/tarim_veri.py`.
+
+**Kaynaklar:**
+- **FAOSTAT toplu dosyaları (CC BY 4.0):**
+  - 28 ürün için üretim, alan ve verim; 2024 dünya sıralaması ve payı Dot'un hesabı
+  - 14 ülke ve dünya için aylık gıda fiyat enflasyonu
+  - üretici fiyatları (ABD doları/ton)
+- **Eurostat (TR verisi TÜİK):** bitkisel üretim, büyükbaş hayvan varlığı, süt.
+- **OECD:** üretici ve toplam tarımsal destek (PSE, TSE).
+- **Dünya Bankası:** gübre, arazi, gıda ticareti, beslenme.
+
+**Karşılaştırma ülkeleri:** İspanya, İtalya, Yunanistan, Polonya, Romanya, Macaristan, Bulgaristan, Almanya, Meksika, Brezilya, Mısır, İran ve dünya.
+
+FAO'nun büyük ham dosyaları depoya konmadı; betik onları yeniden indiriyor.
+
+![Tarım](../rapor/sekiller/s20_tarim.png)
+
+### 8.1 Türkiye birkaç üründe dünya lideri
+
+| Ürün (2024) | Dünya sırası | Dünya payı | Üretim (bin ton) | 2000'deki üretim |
+|---|---|---|---|---|
+| Fındık (kabuklu) | 1 | %59,2 | 717 | 470 |
+| Kayısı | 1 | %27,6 | 1.269 | 530 |
+| İncir | 1 | %28,1 | 375 | — |
+| Kiraz | 1 | %23,4 | 727 | 230 |
+| Antep fıstığı | 2 | %27,7 | 383 | 75 |
+| Zeytin | 2 | %14,7 | 3.750 | 1.800 |
+| Domates | 4 | %7,8 | 14.617 | 8.890 |
+| Buğday | 11 | %2,6 | 20.800 | 21.000 |
+| İnek sütü | 11 | %2,6 | 21.040 | 8.732 |
+| Mısır | 20 | %0,7 | — | — |
+
+*Kaynak: FAOSTAT (TR verisi TÜİK); sıra ve pay, FAO ülke verisinden Dot hesabı.*
+
+- **Güçlü alanlar:** Türkiye sert kabuklu ve yaş meyvede dünya lideri. Dünya fındığının yaklaşık %60'ı Türkiye'den geliyor.
+- **Hızlı büyüyenler:** Antep fıstığı, inek sütü ve tavuk eti üretimi 2000'den bu yana 2,5–5 kat arttı.
+- **Durgun kalan:** Buğday üretimi 25 yılda neredeyse hiç artmadı (21,0 → 20,8 milyon ton); aynı dönemde nüfus yaklaşık %31 büyüdü (Dünya Bankası). Türkiye'nin buğday ithal edip un ihraç ettiği bilinen bir yapı; bu notta ticaret tarafı ürün düzeyinde ayrıştırılmadı.
+- **Verim açığı:** Buğday verimi hektar başına 3,0 ton. Dünya ortalaması 3,6, Macaristan 5,7, Almanya 7,1. Raporun tarımda düşük verimlilik ve %85 kayıt dışılık bulgusunu ürün düzeyinde doğruluyor.
+
+### 8.2 Gıda enflasyonu dünyadan kopuk
+
+- FAO derlemesine göre Haziran 2026'da Türkiye'de gıda fiyat enflasyonu **%35,5**, dünya medyanı **%2,6**.
+- Karşılaştırılan 14 ülke arasında yalnızca İran (%130) daha yüksek. Avrupa ülkeleri −%2,4 ile +%5,8 arasında.
+- 2025 sonunda %28'e inmişti; savaş ve enerji şokuyla 2026'da yeniden yükseldi. TCMB'nin 2026 gıda enflasyonu varsayımı (yıl sonu %31,3) bu seyirle uyumlu.
+- **Raporla bağlantı:** Dünya gıda fiyatları sakin iken Türkiye'deki gıda enflasyonu büyük ölçüde iç kaynaklı: kur geçişi, enerji ve girdi maliyeti, beklentiler. Bu, gıda fiyatlarını yalnızca küresel şoklarla açıklamanın yetersiz olduğunu gösteriyor.
+
+### 8.3 Çiftlik kapısında ucuz, rafta pahalı mı?
+
+| Üretici fiyatı, ABD doları/ton (2024) | Türkiye | İspanya | İtalya | Yunanistan |
+|---|---|---|---|---|
+| Domates | 395 | 364 | 944 | 1.089 |
+| Hıyar | 563 | 936 | — | 868 |
+| Kiraz | 1.522 | 2.481 | — | 2.132 |
+| Patates | 281 | 522 | 782 | 776 |
+| Tavuk yumurtası | 1.281 | 2.825 | 1.650 | 4.155 |
+| Buğday | 280 | 243 | 334 | 274 |
+| Fındık | 3.440 | 3.120 | 3.680 | 3.456 |
+
+*Kaynak: FAOSTAT üretici fiyatları; yıllık ortalama, cari ABD doları. Kalite, çeşit ve pazarlama farkları var; kur dönüşümü karşılaştırmayı etkiler.*
+
+**Desen:**
+- Türkiye'de taze sebze, meyve ve yumurtada çiftlik kapısı fiyatları dolar cinsinden Akdeniz AB ülkelerinin belirgin biçimde altında.
+- Buğday ve fındık gibi dünya piyasasında işlem gören ürünlerde fiyatlar AB ile benzer.
+
+**Tekir'in 4. önerisiyle (Antalya gıda zinciri pilotu) bağlantı:**
+- Çiftlik kapısı fiyatı düşük, tüketici gıda enflasyonu yüksek. Bu tablo, Tekir'in "aynı gün ve kalitedeki ürünü üretici, hal ve perakendede izle" önerisinin neden önemli olduğunu gösteriyor.
+- Tekir'in uyarısı geçerli: aradaki fark tek başına aracı kârı sayılmamalı. Fire, lojistik, soğuk zincir ve komisyon da dahil.
+- PR #5'te Antalya hal fiyatları günlük olarak kayıtlı. Pilotun hal ayağı için bu veri hazır; üretici ve perakende ayağı için aynı gün ve aynı kalite eşleştirmesi gerekiyor.
+
+### 8.4 Tarımsal destek: OECD ortalamasının altında ama GSYH'ye oranla yüksek
+
+| | Türkiye | OECD | AB |
+|---|---|---|---|
+| Üretici destek tahmini (%PSE), 2025 | %11,6 | %15,4 | %18,2 |
+| Toplam tarımsal destek, GSYH %, 2025 | %1,00 | %0,55 | %0,65 |
+| Üretici nominal koruma katsayısı, 2025 | 1,11 | 1,08 | 1,07 |
+| %PSE, 2010 | %38,2 | — | — |
+
+*Kaynak: OECD Agricultural Policy Monitoring (SDMX `DF_PSE`, `DF_TSE`).*
+
+- **Çiftçinin gelirine göre destek azaldı:** Türkiye'de üreticilere aktarılan destek brüt çiftlik gelirinin %11,6'sı; 2010'da %38'di.
+- **Ekonomiye göre yük yüksek:** Toplam tarımsal destek GSYH'nin %1'i, OECD ortalamasının yaklaşık iki katı. Bunun nedeni tarımın ekonomideki payının büyüklüğü.
+- **Destek fiyat üzerinden veriliyor:** Nominal koruma katsayısı 1,11, yani üreticinin aldığı fiyat dünya fiyatının ortalama %11 üzerinde. Bu korumanın bir kısmı tüketiciye yüksek fiyat olarak geçiyor.
+- **Tekir'in 6. önerisiyle bağlantı:** Üreticiye destek (PSE) 2025'te 11,1 milyar dolar. Bu büyüklükte bir harcamada "düşük etkili destekleri kanıtla, sonra bütçeyi aktar" ilkesi tarım için de uygulanabilir.
+
+### 8.5 Hayvancılık, girdi ve gıda güvenliği
+
+- **Hayvan varlığı:** Büyükbaş 17,7 milyon, süt ineği 6,35 milyon baş (2025, Kasım–Aralık sayımı). İnek sütü üretimi 21,0 milyon ton (2024). Koyun ve keçi sütü azalıyor (2022–2024'te sırasıyla −%15 ve −%11).
+- **Gübre kullanımı:** Ekilebilir hektar başına 139 kg (2024). İspanya ve Polonya ile benzer, Mısır'ın (598) çok altında. Verim açığı yalnızca gübreyle açıklanamıyor; sulama (alanın %12,7'si), tohum, işletme ölçeği ve mekanizasyon da etkili olabilir. Bunlar bu notta sınanmadı.
+- **Gıda ticareti:** Gıda ihracatı mal ihracatının %11,8'i, gıda ithalatı mal ithalatının %7,0'si (2025). Dünya ortalamaları %9,0 ve %8,9. Türkiye net gıda ihracatçısı konumunda.
+- **Beslenme:** Yetersiz beslenme yaygınlığı %2,5'in altında (FAO'nun alt sınırı). Gıda güvenliği sorunu miktar değil, fiyat ve erişilebilirlik; bu, Bölüm 7.1'deki çocuk yoksulluğu bulgusuyla birlikte okunmalı.
+
+### 8.6 Kısa sonuç
+
+1. **Üretimde iki farklı Türkiye var.** Meyve ve sert kabukluda dünya lideri, tahılda verimi düşük ve durgun. Verimlilik politikası ürün bazında farklılaşmalı.
+2. **Fiyat zincirinde kopukluk var.** Çiftlik kapısı fiyatları dolar cinsinden AB'nin altında, ama tüketici gıda enflasyonu dünya medyanının 14 katı. Bu, Tekir'in Antalya'da üretici–hal–perakende zincirini aynı ürün ve günde ölçme önerisini doğrudan destekliyor.
+3. **Destek çiftçi gelirine göre geriledi, ekonomiye göre yüksek.** Destek büyük ölçüde fiyat koruması yoluyla veriliyor ve bir kısmı tüketiciye yansıyor. Desteğin hedeflenmesi ve etkisinin ölçülmesi, gıda enflasyonuyla mücadelenin de parçası.
+
 ## Sınırlar
 
 - Bölgesel veriler NUTS2 düzeyinde; il düzeyinde değil. Antalya bölgesi Isparta ve Burdur'u da içeriyor.
