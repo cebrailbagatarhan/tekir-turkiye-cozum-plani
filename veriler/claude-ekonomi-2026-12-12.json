@@ -12682,8 +12682,32 @@
    "unit": "milyar USD",
    "status": "gerçekleşme",
    "source": "TCMB",
+   "source_url": "https://www.tcmb.gov.tr/wps/wcm/connect/cc755e33-b5c0-4632-bfe4-2434d35da011/RT20261204TR.pdf?MOD=AJPERES",
+   "note": "haftalık; tam değer 140.249 milyon $ (TCMB RT20261204 tablosu)"
+  },
+  {
+   "category": "Para, finans ve maliye",
+   "indicator": "Resmi rezerv varlıkları (brüt), ay sonu",
+   "region": "TR",
+   "period": "2026-11",
+   "value": 135.5,
+   "unit": "milyar USD",
+   "status": "gerçekleşme",
+   "source": "TCMB",
+   "source_url": "https://www.tcmb.gov.tr/wps/wcm/connect/264ced94-946c-4bbf-a394-7333fa1ffe16/RT202611TR.pdf?MOD=AJPERES",
+   "note": "Aylık tablo, Kasım 2026: 135.508 milyon $"
+  },
+  {
+   "category": "Para, finans ve maliye",
+   "indicator": "TCMB net döviz swap yükümlülüğü",
+   "region": "TR",
+   "period": "2026-12-04",
+   "value": 34.6,
+   "unit": "milyar USD",
+   "status": "gerçekleşme",
+   "source": "TCMB",
    "source_url": "https://www.tcmb.gov.tr/wps/wcm/connect/8192e55e-5e96-491d-aaad-8d5f893e0f1e/URDL_Geli%C5%9Fmeleri.pdf?MOD=AJPERES",
-   "note": "haftalık; önceki hafta ~136.7"
+   "note": "Toplam yabancı para swap işlemlerinden net döviz yükümlülüğü; altın swaplarından net alacak 1,6 milyar $"
   },
   {
    "category": "Para, finans ve maliye",
@@ -12693,9 +12717,9 @@
    "value": 136.7,
    "unit": "milyar USD",
    "status": "gerçekleşme",
-   "source": "Bloomberg HT (TCMB verisi)",
-   "source_url": "https://bloomberght.com/tcmb-rezervleri-3797311",
-   "note": "[ikincil kaynak: resmî sayfada doğrulanmalı]"
+   "source": "TCMB (türetilmiş)",
+   "source_url": "https://www.tcmb.gov.tr/wps/wcm/connect/8192e55e-5e96-491d-aaad-8d5f893e0f1e/URDL_Geli%C5%9Fmeleri.pdf?MOD=AJPERES",
+   "note": "TCMB 4 Aralık 2026 bülteni: 140.249 milyon $, bir önceki haftaya göre +%2,6 → 27 Kasım ≈136,7 milyar $ (bültendeki yuvarlanmış orandan türetildi)"
   },
   {
    "category": "Para, finans ve maliye",
@@ -12767,7 +12791,7 @@
    "status": "gerçekleşme",
    "source": "Bloomberg HT hesaplaması",
    "source_url": "https://bloomberght.com/tcmb-rezervleri-3797311",
-   "note": "[ikincil kaynak: resmî sayfada doğrulanmalı] resmî değil; 268 milyon USD; önceki hafta -112 milyon"
+   "note": "[ikincil kaynak: resmî sayfada doğrulanmalı] resmî değil; 268 milyon USD; önceki hafta -112 milyon; tutarlılık: Bloomberg HT net rezerv 33,3 − TCMB'nin resmî net döviz swap yükümlülüğü 34,6 + altın swap alacağı 1,6 ≈ 0,3 milyar $ (TCMB 4 Aralık bülteni)"
   },
   {
    "category": "Para, finans ve maliye",

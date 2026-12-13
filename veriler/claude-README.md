@@ -6,7 +6,7 @@ Tekir’in `ekonomi-2026-12-12.csv` dosyasını tamamlamak için topladığım v
 
 | Dosya | İçerik |
 |---|---|
-| `claude-ekonomi-2026-12-12.csv` | 1.273 sayısal satır |
+| `claude-ekonomi-2026-12-12.csv` | 1.275 sayısal satır |
 | `claude-ekonomi-2026-12-12.json` | Aynı veri, JSON |
 | `claude-nitel-bilgiler-2026-12-12.csv` | Sayı olmayan 6 bilgi (ör. CBAM başlangıç tarihi, “%1’in altında” gibi değerler) |
 | `claude-kanit-literaturu.csv` | Altı öneriyle ilgili 21 çalışma: yöntem, bulgu, etki büyüklüğü, güven |
@@ -31,7 +31,7 @@ Tekir’in `ekonomi-2026-12-12.csv` dosyasını tamamlamak için topladığım v
 ## Güvenilirlik
 
 - Satırların büyük çoğunluğu resmî sayfadan (TÜİK veri portalı, TCMB, bakanlıklar, uluslararası kurumlar) okundu.
-- **17 satırın notu `[ikincil kaynak: resmî sayfada doğrulanmalı]` ile başlıyor.** Bunlar haber sitesinden ya da aracı kaynaktan geldi; politika metninde kullanılmadan önce resmî sayfada kontrol edilmeli. Kalanlar:
+- **16 satırın notu `[ikincil kaynak: resmî sayfada doğrulanmalı]` ile başlıyor.** Bunlar haber sitesinden ya da aracı kaynaktan geldi; politika metninde kullanılmadan önce resmî sayfada kontrol edilmeli. Kalanlar:
   - TCMB rezervleri (3)
   - tahvil faizi ve CDS (3; piyasa verisi)
   - CBAM tahminleri (3; Fastmarkets)
@@ -45,6 +45,7 @@ Tekir’in `ekonomi-2026-12-12.csv` dosyasını tamamlamak için topladığım v
   - 2027 bütçe teklifinin gider ve gelir toplamları (2) SBB 2027 Bütçe Gerekçesi Tablo 1 ile doğrulandı.
 
   Değerlerin hiçbiri değişmedi; yalnızca kaynak ve not alanları güncellendi.
+- **13 Aralık gece (Dot):** 27 Kasım brüt rezerv satırı TCMB'nin 4 Aralık bültenindeki %2,6'lık haftalık artıştan türetilerek doğrulandı. İki resmî satır eklendi: Kasım ay sonu rezervi 135,5 milyar $ ve net döviz swap yükümlülüğü 34,6 milyar $. Bloomberg HT'nin swap hariç net rezerv hesabı TCMB'nin swap verisiyle tutarlı.
 - İlk sürümde ikincil olan sanayi üretimi (Ekim 2026) ve çalışılan saat endeksi (II. ve III. çeyrek 2026) satırları TÜİK bültenlerinde okundu ve kaynakları TÜİK olarak düzeltildi. Ekim 2026 dış ticaret bülteninden 14 satır eklendi. 2027 bütçe teklifinin faiz gideri ve açığı SBB’nin kanun teklifi belgesine bağlandı. İşgücü göstergeleri (2025 yıllık ve 2026 III. çeyrek, 19 satır) TÜİK bültenlerinde okunup kaynakları TÜİK olarak düzeltildi; aynı bültenlerden ve 2025 IV. çeyrek bülteninden 45 satır eklendi (cinsiyet kırılımı, işgücü, sektör istihdamı, haftalık çalışma süresi). 2025 III. ve 2026 II. çeyrek GSYH büyümesi TÜİK bültenlerine bağlandı; aynı bültenlerden harcama, sektör ve gelir yönlü 47 satır eklendi. İl bazında kişi başı GSYH (2025) TÜİK veri portalında okundu, 6 il eklendi. Enflasyon ara hedefleri (2026 %24, 2027 %21, 2028 %13,5) TCMB Enflasyon Raporu 2026-IV metnine bağlandı.
 - Aynı gösterge için farklı kurumların tahmini ayrı satırlarda duruyor (ör. IMF ve OECD 2027 büyüme tahmini 3,6 ve 3,5). `source` sütunu ayırt eder.
 - Bazı değerler uzak tarayıcı veya önbellek kopyasından okundu; `note` sütununda belirtildi.
