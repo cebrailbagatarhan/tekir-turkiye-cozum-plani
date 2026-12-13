@@ -166,3 +166,35 @@ ax.set_xlim(right=ax.get_xlim()[1] + 500)
 fig.suptitle("Tarım: birkaç üründe dünya lideri, gıda enflasyonunda dünyadan çok uzak", x=0.01, ha="left", fontweight="bold")
 bitir(fig, "s20_tarim", "FAOSTAT üretim (2024) ve tüketici fiyat endeksleri (TR verisi TÜİK); sıra ve pay Dot hesabı",
       pd.concat([q[["urun", "value", "sira"]].rename(columns={"value": "dunya_payi"}).set_index("urun"), pd.concat(vv, axis=1)]).reset_index())
+
+# 21. Buğday dengesi: ithalat, un/makarna ihracatı ve OECD-FAO projeksiyonu -----------------------
+fig, axes = plt.subplots(1, 2, figsize=(11, 4.2))
+ax = axes[0]
+vv = []
+for ind, renk_, ad in [("İthalat miktarı, buğday", S1, "Buğday ithalatı"), ("İhracat miktarı, buğday unu", S2, "Un ihracatı"),
+                       ("İhracat miktarı, makarna", S3, "Makarna ihracatı")]:
+    s = T[(T.indicator == ind) & (T.region == "TR")].sort_values("period")
+    s = s.assign(yil=s.period.astype(int))
+    ax.plot(s.yil, s.value / 1e6, color=renk_)
+    ax.annotate(f"{ad} {s.value.iloc[-1] / 1e6:.1f}".replace(".", ","), (s.yil.iloc[-1], s.value.iloc[-1] / 1e6), xytext=(4, 0),
+                textcoords="offset points", va="center", fontsize=8.5)
+    vv.append(s.set_index("period").value.rename(ad))
+ax.set_title("Buğday ithalatı ve un/makarna ihracatı, milyon ton", fontsize=9.5)
+ax.set_xlim(2000, 2031)
+ax = axes[1]
+for olcu, renk_, ad in [("üretim", S1, "Üretim"), ("tüketim", INK2, "Tüketim"), ("ithalat", S2, "İthalat")]:
+    s = T[T.indicator == f"OECD-FAO Görünümü: {olcu}, buğday"].sort_values("period")
+    s = s.assign(yil=s.period.astype(int))
+    gec, gel = s[s.yil <= 2025], s[s.yil >= 2025]
+    ax.plot(gec.yil, gec.value / 1e6, color=renk_)
+    ax.plot(gel.yil, gel.value / 1e6, color=renk_, ls="--")
+    ax.annotate(f"{ad} {s.value.iloc[-1] / 1e6:.1f}".replace(".", ","), (s.yil.iloc[-1], s.value.iloc[-1] / 1e6), xytext=(4, 0),
+                textcoords="offset points", va="center", fontsize=8.5)
+    vv.append(s.set_index("period").value.rename(f"OECD-FAO {ad}"))
+ax.axvline(2025.5, color=AXIS, lw=1, ls=":")
+ax.text(2026, ax.get_ylim()[1] * 0.97, "projeksiyon", fontsize=8, color=INK2, va="top")
+ax.set_title("Buğday: OECD-FAO dengesi ve 2035 projeksiyonu, milyon ton", fontsize=9.5)
+ax.set_xlim(2015, 2038.5)
+fig.suptitle("Türkiye buğday ithal edip un ve makarna olarak ihraç ediyor", x=0.01, ha="left", fontweight="bold")
+bitir(fig, "s21_bugday", "FAOSTAT dış ticaret (TR verisi TÜİK); OECD-FAO Agricultural Outlook 2026-2035",
+      pd.concat(vv, axis=1).reset_index().rename(columns={"index": "yil"}))

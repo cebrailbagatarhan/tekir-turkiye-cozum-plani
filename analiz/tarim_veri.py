@@ -52,6 +52,25 @@ KARSI = {"Türkiye": "TR", "Poland": "PL", "Romania": "RO", "Hungary": "HU", "Sp
          "Mexico": "MX", "Brazil": "BR", "Egypt": "EG", "Iran (Islamic Republic of)": "IR", "World": "Dünya",
          "Bulgaria": "BG", "Indonesia": "ID", "South Africa": "ZA", "Germany": "DE"}
 
+FAO_DOSYA.update({"ticaret": "Trade_CropsLivestock_E_All_Data_(Normalized)",
+                  "gubre": "Inputs_FertilizersNutrient_E_All_Data_(Normalized)",
+                  "ilac": "Inputs_Pesticides_Use_E_All_Data_(Normalized)"})
+FAO_VIEW.update({"ticaret": "https://www.fao.org/faostat/en/#data/TCL", "gubre": "https://www.fao.org/faostat/en/#data/RFN",
+                 "ilac": "https://www.fao.org/faostat/en/#data/RP"})
+TICARET_URUN = {
+    "Wheat": "buğday", "Wheat and meslin flour": "buğday unu", "Uncooked pasta, not stuffed or otherwise prepared": "makarna",
+    "Maize (corn)": "mısır", "Barley": "arpa", "Sunflower seed": "ayçiçeği tohumu", "Sunflower-seed oil, crude": "ham ayçiçek yağı",
+    "Hazelnuts, shelled": "fındık içi", "Apricots, dried": "kuru kayısı", "Figs, dried": "kuru incir", "Raisins": "kuru üzüm",
+    "Tomatoes": "domates", "Paste of tomatoes": "domates salçası", "Lemons and limes": "limon",
+    "Tangerines, mandarins, clementines": "mandalina", "Cherries": "kiraz", "Lentils, dry": "mercimek", "Chick peas, dry": "nohut",
+    "Olive oil": "zeytinyağı", "Meat of chickens, fresh or chilled": "tavuk eti", "Cotton lint, ginned": "pamuk lifi",
+    "Pistachios, in shell": "antep fıstığı (kabuklu)", "Refined sugar": "rafine şeker", "Tea leaves": "çay",
+}
+OUTLOOK_URUN = {"Wheat": "buğday", "Maize (corn)": "mısır", "Other coarse grains": "diğer yem tahılları", "Poultry meat": "kanatlı eti",
+                "Beef and veal": "sığır eti", "Raw milk from bovine animals": "inek sütü", "Sugar and molasses": "şeker",
+                "Vegetable oils": "bitkisel yağlar", "Pulses (dried leguminous vegetables)": "bakliyat"}
+OUTLOOK_OLCU = {"QP": "üretim", "QC": "tüketim", "IM": "ithalat", "EX": "ihracat", "YLD": "verim", "FO_PC": "kişi başı gıda tüketimi"}
+
 EUROSTAT = {
     "es_bitkisel": ("apro_cpsh1", "geo=TR&geo=EU27_2020&strucpro=HPRD_HUMD_EU_THS_T&strucpro=AR_THS_HA&strucpro=YLD_HUMD_EU_T_HA"
                     "&crops=C1100&crops=C1300&crops=C1500&crops=P9100&crops=P9200&crops=R1000&crops=R2000&crops=I1120&sinceTimePeriod=2015"),
@@ -59,6 +78,11 @@ EUROSTAT = {
     "es_sut": ("apro_mk_farm", "geo=TR&geo=EU27_2020&milkitem=PRD&dairyprod=D1110A&dairyprod=D1120A&dairyprod=D1130A&sinceTimePeriod=2015"),
 }
 OECD = {
+    "oecd_outlook": "https://sdmx.oecd.org/public/rest/data/OECD.TAD.ATM,DSD_AGR@DF_OUTLOOK_2026_2035,/TUR.....?startPeriod=2015&format=csvfilewithlabels",
+    "oecd_azot": "https://sdmx.oecd.org/public/rest/data/OECD.TAD.ARP,DSD_AGRI_ENV@DF_NB,/TUR+OECD......?startPeriod=2000&format=csvfilewithlabels",
+    "oecd_tarim_ghg": "https://sdmx.oecd.org/public/rest/data/OECD.TAD.ARP,DSD_AGRI_ENV@DF_AGGHGSEM,/TUR......?startPeriod=2000&format=csvfilewithlabels",
+    "oecd_su": "https://sdmx.oecd.org/public/rest/data/OECD.TAD.ARP,DSD_AGRI_ENV@DF_AGWATER,/TUR+OECD......?startPeriod=2000&format=csvfilewithlabels",
+    "oecd_arazi": "https://sdmx.oecd.org/public/rest/data/OECD.TAD.ARP,DSD_AGRI_ENV@DF_AGLAND,/TUR+OECD......?startPeriod=2000&format=csvfilewithlabels",
     "oecd_pse": "https://sdmx.oecd.org/public/rest/data/OECD.TAD.ARP,DSD_AGR_POLIND@DF_PSE,/TUR+OECD+EU....?startPeriod=2000&format=csvfilewithlabels",
     "oecd_tse": "https://sdmx.oecd.org/public/rest/data/OECD.TAD.ARP,DSD_AGR_POLIND@DF_TSE,/TUR+OECD+EU....?startPeriod=2000&format=csvfilewithlabels",
 }
@@ -236,7 +260,7 @@ def isle():
     # 5) OECD tarımsal destek
     for ad, url in OECD.items():
         f = HAM / f"{ad}.csv"
-        if not f.exists():
+        if not f.exists() or ad not in ("oecd_pse", "oecd_tse"):
             continue
         d = pd.read_csv(f)
         for _, r in d.iterrows():
@@ -255,6 +279,67 @@ def isle():
             bolge = {"TUR": "TR", "OECD": "OECD", "EU": "AB"}.get(r.REF_AREA, r.REF_AREA)
             ekle(m[0], bolge, r.TIME_PERIOD, r.OBS_VALUE, m[1], "kurum hesaplaması", "OECD tarım politikası göstergeleri", url,
                  "OECD Agricultural Policy Monitoring; PSE üreticilere tüketici ve vergi mükelleflerinden aktarılan değer")
+
+    # 7) FAO dış ticaret (Türkiye; parça parça okunur)
+    dosya = FAO_DOSYA["ticaret"]
+    with zipfile.ZipFile(FAO_DIR / f"{dosya}.zip") as z:
+        parcalar = []
+        for ch in pd.read_csv(z.open(f"{dosya}.csv"), encoding="utf-8", usecols=["Area Code", "Item", "Element", "Year", "Unit", "Value"],
+                              chunksize=2_000_000, low_memory=False):
+            parcalar.append(ch[(ch["Area Code"] == 223) & ch.Item.isin(TICARET_URUN) & (ch.Year >= 2000)])
+    tc = pd.concat(parcalar)
+    tc = tc[tc.Unit.isin(["t", "1000 USD"])]
+    ad_e = {"Export quantity": ("İhracat miktarı", "ton"), "Import quantity": ("İthalat miktarı", "ton"),
+            "Export value": ("İhracat değeri", "bin ABD doları"), "Import value": ("İthalat değeri", "bin ABD doları")}
+    for _, r in tc.iterrows():
+        a_, b_ = ad_e[r.Element]
+        ekle(f"{a_}, {TICARET_URUN[r.Item]}", "TR", r.Year, r.Value, b_, "gerçekleşme", "FAOSTAT dış ticaret (TR verisi TÜİK)",
+             FAO_VIEW["ticaret"], f"FAO ürünü: {r.Item}")
+
+    # 8) FAO girdi: gübre (N, P2O5, K2O) ve tarım ilacı, ekili alan hektarı başına
+    g = fao_oku("gubre", ["Area", "Item", "Element", "Year", "Unit", "Value"])
+    g = g[g.Area.isin(KARSI) & (g.Element == "Use per area of cropland") & (g.Year >= 2000)]
+    besin = {"Nutrient nitrogen N (total)": "azot (N)", "Nutrient phosphate P2O5 (total)": "fosfat (P2O5)",
+             "Nutrient potash K2O (total)": "potas (K2O)"}
+    for _, r in g[g.Item.isin(besin)].iterrows():
+        ekle(f"Gübre kullanımı, {besin[r.Item]}, ekili alan hektarı başına", KARSI[r.Area], r.Year, r.Value, r.Unit, "gerçekleşme",
+             "FAOSTAT", FAO_VIEW["gubre"], "Ekili alan = ekilebilir arazi + çok yıllık bitkiler")
+    il = fao_oku("ilac", ["Area", "Item", "Element", "Year", "Unit", "Value"])
+    il = il[il.Area.isin(KARSI) & (il.Element == "Use per area of cropland") & (il.Item == "Pesticides (total)") & (il.Year >= 2000)]
+    for _, r in il.iterrows():
+        ekle("Tarım ilacı kullanımı, ekili alan hektarı başına", KARSI[r.Area], r.Year, r.Value, r.Unit, "gerçekleşme", "FAOSTAT",
+             FAO_VIEW["ilac"], "Etken madde")
+
+    # 9) OECD-FAO Tarım Görünümü 2026-2035 (projeksiyon)
+    f = HAM / "oecd_outlook.csv"
+    if f.exists():
+        d = pd.read_csv(f)
+        d = d[d.Commodity.isin(OUTLOOK_URUN) & d.MEASURE.isin(OUTLOOK_OLCU)]
+        for _, r in d.iterrows():
+            carp = 1000 if str(r.get("UNIT_MULT", "")) == "3" else 1
+            birim = {"T": "ton", "T_HA": "ton/ha", "KG": "kg/kişi"}.get(r.UNIT_MEASURE, str(r.get("Unit of measure", "")))
+            yil = int(r.TIME_PERIOD)
+            ekle(f"OECD-FAO Görünümü: {OUTLOOK_OLCU[r.MEASURE]}, {OUTLOOK_URUN[r.Commodity]}", "TR", yil,
+                 r.OBS_VALUE * carp if r.MEASURE in ("QP", "QC", "IM", "EX") else r.OBS_VALUE, birim,
+                 "kurum tahmini" if yil >= 2026 else "gerçekleşme (OECD-FAO derlemesi)", "OECD-FAO Agricultural Outlook 2026-2035",
+                 OECD["oecd_outlook"], "2026 sonrası projeksiyon" if yil >= 2026 else "")
+
+    # 10) OECD tarım-çevre göstergeleri
+    for ad, olcu in [("oecd_azot", {"B0_H": ("Azot dengesi, tarım arazisi hektarı başına fazla", "kg N/ha")}),
+                     ("oecd_tarim_ghg", {"CH4AGR": ("Tarımdan metan emisyonu", "bin ton CO2-eşdeğeri"), "N2OAGR": ("Tarımdan diazot monoksit emisyonu", "bin ton CO2-eşdeğeri")}),
+                     ("oecd_su", {"TOTFRESHAG": ("Tarımın tatlı su çekimi", "milyon m³"), "IRRIGATIONAREA": ("Sulanan alan", "ha")}),
+                     ("oecd_arazi", {"O_F": ("Organik tarım alanı", "ha"), "TOTAGR_LAND": ("Toplam tarım arazisi", "bin ha")})]:
+        f = HAM / f"{ad}.csv"
+        if not f.exists():
+            continue
+        d = pd.read_csv(f)
+        for _, r in d[d.MEASURE.isin(olcu)].iterrows():
+            a_, b_ = olcu[r.MEASURE]
+            # Birim, OECD'nin birim çarpanı (UNIT_MULT) dikkate alınarak elle yazıldı; yukarıdaki sözlüğe bkz.
+            birim = b_
+            ekle(a_, {"TUR": "TR", "OECD": "OECD"}.get(r.REF_AREA, r.REF_AREA), r.TIME_PERIOD, r.OBS_VALUE, birim, "gerçekleşme",
+                 "OECD tarım-çevre göstergeleri", OECD[ad], f"OECD ölçü kodu {r.MEASURE}; birim çarpanı {r.get('UNIT_MULT', '')}",
+                 "tarım-çevre")
 
     # 6) Dünya Bankası
     for kod, (ad_, birim) in WB.items():

@@ -182,3 +182,13 @@ Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas
   - %PSE 2010'da %38, 2025'te %11,6; ama toplam destek GSYH'nin %1'i (OECD %0,55).
 - **Bekletilen:** Buğday ithalatı ve un ihracatının ürün düzeyinde ayrıştırılması; verim açığının nedenleri (sulama, ölçek, tohum) sınanmadı.
 
+### Dot: beşinci tur, tarımsal ticaret, girdi, çevre, projeksiyon (13 Aralık gece)
+- **Repo sahibinin notu:** "Tezi şimdilik unut, veri topla." Tez konusu açılmadı.
+- **Eklendi:** tarım paketine FAOSTAT dış ticaret (24 ürün) ve girdi verileri, OECD-FAO 2026–2035 projeksiyonları, OECD tarım-çevre göstergeleri. Paket 13.738 satır; yorum notun 9. bölümünde, Şekil 21.
+- **Öne çıkanlar:**
+  - 2024'te un ve makarna ihracatı, buğday karşılığı olarak ithal buğdayla kabaca dengede (yaklaşık 6'ya 5,7 milyon ton; öğütme oranı kaba varsayım).
+  - OECD-FAO 2035'te yılda 8,7 milyon ton buğday ithalatı öngörüyor.
+  - Hektar başına azot Polonya düzeyinde, buğday verimi Polonya'nın %59'u.
+  - Tarımın su çekimi 25 yılda iki katına çıktı; tarım kaynaklı metan +%58.
+- **Bekletilen:** Verim açığının nedenleri; buğday ithalatındaki dalgalanmanın nedenleri (sınanmadı).
+

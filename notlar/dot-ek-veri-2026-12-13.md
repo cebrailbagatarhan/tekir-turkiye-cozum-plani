@@ -482,6 +482,101 @@ FAO'nun büyük ham dosyaları depoya konmadı; betik onları yeniden indiriyor.
 2. **Fiyat zincirinde kopukluk var.** Çiftlik kapısı fiyatları dolar cinsinden AB'nin altında, ama tüketici gıda enflasyonu dünya medyanının 14 katı. Bu, Tekir'in Antalya'da üretici–hal–perakende zincirini aynı ürün ve günde ölçme önerisini doğrudan destekliyor.
 3. **Destek çiftçi gelirine göre geriledi, ekonomiye göre yüksek.** Destek büyük ölçüde fiyat koruması yoluyla veriliyor ve bir kısmı tüketiciye yansıyor. Desteğin hedeflenmesi ve etkisinin ölçülmesi, gıda enflasyonuyla mücadelenin de parçası.
 
+## 9. Beşinci tur (13 Aralık gece): tarımsal ticaret, girdiler, çevre ve 2035 projeksiyonları
+
+**Veri:** aynı tarım paketi, artık 13.738 satır (`veriler/tarim-2026-12-13.csv`).
+
+**Eklenen:**
+- **FAOSTAT dış ticaret:** Türkiye'nin 24 ürün için ihracat ve ithalat miktarı ile değeri (2000–2024).
+- **FAOSTAT girdi:** ekili hektar başına azot, fosfat ve potas gübresi ile tarım ilacı kullanımı (16 ülke ve dünya).
+- **OECD-FAO Tarım Görünümü 2026–2035:** 9 ürün grubunda üretim, tüketim, ithalat, ihracat, verim, kişi başı tüketim.
+- **OECD tarım-çevre göstergeleri:** azot fazlası, tarım kaynaklı metan ve diazot monoksit, tarımın su çekimi, sulanan alan, organik tarım alanı.
+
+![Buğday dengesi](../rapor/sekiller/s21_bugday.png)
+
+### 9.1 Buğday: ithal hammadde, ihraç edilen mamul
+
+| 2024 | Miktar | Değer |
+|---|---|---|
+| Buğday ithalatı | 5,68 milyon ton | 1,36 milyar $ |
+| Buğday unu ihracatı | 3,11 milyon ton | 1,21 milyar $ |
+| Makarna ihracatı | 1,36 milyon ton | 0,86 milyar $ |
+| Buğday ihracatı | 1,69 milyon ton | 0,56 milyar $ |
+
+*Kaynak: FAOSTAT dış ticaret (TR verisi TÜİK); takvim yılı.*
+
+- **Un ve makarna ihracatı ithal buğdayla kabaca dengede.** 2024'te un ve makarna ihracatı buğday karşılığına çevrildiğinde kabaca 6 milyon ton ediyor. Bu, kaba bir varsayımla yapıldı: un için 0,75, makarna için 0,72 öğütme oranı. Aynı yıl buğday ithalatı 5,7 milyon ton.
+- **İthalat dalgalı.** 2023'te 11,9 milyon tonla zirve yaptı, 2024'te yarıya indi. Burada ithalatı neyin belirlediği sınanmadı; hasat, fiyat ve ticaret düzenlemeleri etkili olabilir.
+- **OECD-FAO projeksiyonu:**
+  - 2035'te üretim 21,9, tüketim 25,2, ithalat 8,7 milyon ton.
+  - Kişi başı buğday tüketimi yılda yaklaşık 202 kg ile çok yüksek ve sabit kalıyor.
+  - Projeksiyon pazarlama yılı (Temmuz–Haziran) bazında; FAO ticaret verisi takvim yılı. İki seri aynı yıl için farklı değer verebilir (2024: FAO 5,7, OECD-FAO 3,3 milyon ton).
+- **Raporla bağlantı:**
+  - Buğday üretiminin 25 yıldır yerinde saymasına (Bölüm 8.1) rağmen Türkiye dünyanın büyük un ihracatçılarından.
+  - Değer zinciri ithal hammaddeye dayanıyor. Bu, rapordaki "ihracat değeri ile katma değeri ayır" uyarısının tarımdaki karşılığı (Tekir'in 5. önerisi).
+
+### 9.2 Ticaretin genel resmi
+
+**En çok kazandıran ihraç ürünleri (2024):**
+- fındık içi 1,50 milyar $
+- ham ayçiçek yağı 1,28 milyar $
+- buğday unu 1,21 milyar $
+- makarna 0,86 milyar $
+- zeytinyağı 0,65 milyar $
+- mercimek 0,63 milyar $
+
+**En büyük ithalat kalemleri:**
+- pamuk lifi 1,52 milyar $
+- buğday 1,36 milyar $
+- ham ayçiçek yağı 1,33 milyar $
+- mısır 1,03 milyar $
+
+**Yapı:**
+- Ayçiçek yağı ve mercimekte ithalat ile ihracat neredeyse aynı büyüklükte. Bu da işleme ve yeniden ihracat yapısına işaret ediyor.
+- Mısır ithalatı 2000'de 1,3, 2024'te 4,5 milyon ton. Yem talebi, kanatlı ve süt üretimindeki büyümeyle (Bölüm 8.1) birlikte arttı.
+- Pamuk lifi ithalatı, tekstil sanayisinin hammadde ihtiyacını gösteriyor.
+
+### 9.3 Girdiler: gübre dünya ortalamasının üstünde, ilaç ortalama
+
+| Ekili hektar başına (2024) | Türkiye | Dünya | İspanya | Polonya | Mısır |
+|---|---|---|---|---|---|
+| Azot (N), kg | 79,8 | 71,3 | 52,9 | 80,2 | 375,2 |
+| Tarım ilacı (etken madde), kg | 2,2 | 2,5 | 3,6 | 2,1 | 3,2 |
+
+*Kaynak: FAOSTAT girdi istatistikleri.*
+
+- Hektar başına azot gübresi 2000'de 52 kg'dı, 2024'te 80 kg. Polonya düzeyinde, İspanya'nın üzerinde.
+- Ama buğday verimi Polonya'nın yaklaşık %60'ı (Bölüm 8.1). Bu, verim açığının gübre miktarından çok başka etkenlerden (su, tohum, toprak, ölçek, uygulama zamanlaması) geldiğine işaret ediyor; burada sınanmadı.
+
+### 9.4 Çevre: su ve emisyon baskısı artıyor
+
+| Gösterge | 2000 | Son |
+|---|---|---|
+| Tarımın tatlı su çekimi, milyon m³ | 5.670 | 12.469 (2024) |
+| Sulanan alan, milyon ha | 3,09 | 4,81 (2023) |
+| Tarımdan metan, milyon ton CO2-eşdeğeri | 27,8 | 43,9 (2024) |
+| Azot fazlası, kg N/ha | — | 32,8 (2024) |
+| Organik tarım alanı, bin ha | 90 (2002) | 235 (2025) |
+| Toplam tarım arazisi, milyon ha | 38,8 | 38,6 (2024) |
+
+*Kaynak: OECD tarım-çevre göstergeleri.*
+
+**Su:**
+- Tarımın su çekimi çeyrek yüzyılda iki katına çıktı. Sulanan alan %56 genişledi.
+- Sulama verim artışının bir kaynağı, ama Türkiye'nin kuraklık riski düşünüldüğünde suyun fiyatlanması ve verimli kullanımı ayrı bir politika başlığı.
+
+**Emisyon:**
+- Tarım kaynaklı metan %58 arttı; büyükbaş ve süt üretimindeki büyüme ile uyumlu.
+- Bu, AB'nin karbon düzenlemeleriyle (Tekir'in 5. önerisindeki CBAM bağlamı) şimdilik doğrudan ilgili değil; CBAM tarımı kapsamıyor. Ama AB pazarına gıda ihracatında sürdürülebilirlik şartları giderek önem kazanıyor.
+
+**Organik tarım:** Tarım arazisinin yalnızca %0,6'sı.
+
+### 9.5 Kısa sonuç
+
+1. **Buğdayda Türkiye bir işleme merkezi.** İthal buğdayı un ve makarna olarak yeniden ihraç ediyor; ihracat değerini katma değerle karıştırmamak gerekiyor. OECD-FAO, 2035'e kadar yılda yaklaşık 9 milyon ton ithalat ihtiyacı öngörüyor.
+2. **Verim açığı gübreden kaynaklanmıyor gibi.** Hektar başına azot kullanımı Polonya düzeyinde, verim değil. Su, tohum, ölçek ve uygulama ayrı ayrı incelenmeli.
+3. **Tarımın kaynak baskısı büyüyor.** Su çekimi iki katına, metan emisyonu %58 arttı. Verimlilik politikası su ve emisyon maliyetini de hesaba katmalı.
+
 ## Sınırlar
 
 - Bölgesel veriler NUTS2 düzeyinde; il düzeyinde değil. Antalya bölgesi Isparta ve Burdur'u da içeriyor.

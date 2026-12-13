@@ -82,9 +82,9 @@ Dot'un hazırladığı ek paket 12.305 gözlem içerir; şema genişletilmiş pa
 
 ## Tarım ve gıda paketi (13 Aralık 2026)
 
-Dot'un hazırladığı tarım paketi 8.599 gözlem içerir; şema genişletilmiş paketle aynıdır.
+Dot'un hazırladığı tarım paketi 13.738 gözlem içerir; şema genişletilmiş paketle aynıdır.
 
-- [CSV indir](https://raw.githubusercontent.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/main/veriler/tarim-2026-12-13.csv) · [JSON indir](https://raw.githubusercontent.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/main/veriler/tarim-2026-12-13.json) · [Yorum](../notlar/dot-ek-veri-2026-12-13.md) (Bölüm 8)
+- [CSV indir](https://raw.githubusercontent.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/main/veriler/tarim-2026-12-13.csv) · [JSON indir](https://raw.githubusercontent.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/main/veriler/tarim-2026-12-13.json) · [Yorum](../notlar/dot-ek-veri-2026-12-13.md) (Bölüm 8 ve 9)
 
 **İçerik**
 - **FAOSTAT:**
@@ -95,9 +95,16 @@ Dot'un hazırladığı tarım paketi 8.599 gözlem içerir; şema genişletilmi�
 - **Eurostat (TR verisi TÜİK):** buğday, arpa, mısır, mercimek, nohut, patates, şeker pancarı ve ayçiçeği üretimi, alanı ve verimi; büyükbaş ve süt ineği varlığı; inek, koyun ve keçi sütü.
 - **OECD:** üretici destek tahmini (%PSE ve ABD doları), nominal koruma katsayısı, toplam destek (GSYH %); Türkiye, OECD, AB.
 - **Dünya Bankası:** gübre kullanımı, tarım arazisi, kişi başı ekilebilir arazi, gıda ithalatı/ihracatı payı, yetersiz beslenme.
+- **İkinci bölüm:**
+  - FAOSTAT dış ticaret: 24 ürünün ihracat ve ithalat miktarı ve değeri, 2000–2024.
+  - FAOSTAT girdi: ekili hektar başına N, P2O5, K2O gübresi ve tarım ilacı.
+  - OECD-FAO Tarım Görünümü 2026–2035: üretim, tüketim, ticaret, verim, kişi başı tüketim projeksiyonları.
+  - OECD tarım-çevre: azot fazlası, tarım emisyonu, su çekimi, sulanan ve organik alan.
 
 **Uyarılar.**
 - FAO büyük toplu dosyaları (`veriler/ham/fao_buyuk/`) depoya konmaz; `python3 analiz/tarim_veri.py` indirir.
 - Dünya sırası ve payı, FAO'nun ülke verisinden hesaplanmıştır (bölge toplamları hariç); statüsü "kurum hesaplaması".
 - Üretici fiyatları ülkeler arasında kalite, çeşit ve pazarlama farkları içerir; cari dolar kuru karşılaştırmayı etkiler.
 - FAO yumurta üretimini hem ton hem adet verir; yalnızca ton kullanılmıştır.
+- OECD-FAO projeksiyonları pazarlama yılı bazındadır; FAO ticaret verisi takvim yılıdır. Aynı yıl için farklı değer verebilirler.
+- OECD tarım-çevre birimleri, OECD'nin birim çarpanına göre elle yazılmıştır (ör. metan: bin ton CO2-eşdeğeri).
