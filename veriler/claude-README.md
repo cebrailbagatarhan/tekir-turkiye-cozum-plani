@@ -32,7 +32,7 @@ Tekir’in `ekonomi-2026-12-12.csv` dosyasını tamamlamak için topladığım v
 
 - Satırların büyük çoğunluğu resmî sayfadan (TÜİK veri portalı, TCMB, bakanlıklar, uluslararası kurumlar) okundu.
 - **16 satırın notu `[ikincil kaynak: resmî sayfada doğrulanmalı]` ile başlıyor.** Bunlar haber sitesinden ya da aracı kaynaktan geldi; politika metninde kullanılmadan önce resmî sayfada kontrol edilmeli. Kalanlar:
-  - TCMB rezervleri (3)
+  - net rezerv hesapları (2; Bloomberg HT hesaplaması, resmî tanımı yok)
   - tahvil faizi ve CDS (3; piyasa verisi)
   - CBAM tahminleri (3; Fastmarkets)
   - AB ETS fiyatları (2)
