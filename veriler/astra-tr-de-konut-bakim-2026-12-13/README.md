@@ -1,13 +1,13 @@
 # Türkiye ve Almanya’da konut bütçesi, yaş yapısı ve bakım
 
-13 Aralık 2026’da erişilen kaynaklardan yıllık sıklıkta 20 gösterge için **1.455 yeni ülke-yıl gözlemi**. Her seri için iki ülkede de değer bulunan yıllar kullanıldı. Türkiye’nin ana paketteki 131 gözlemi bu sayı dışında. İki dosyada da anahtar `series,region,period`. TR Türkiye’yi, DE Almanya’yı gösterir.
+13 Aralık 2026’da erişilen kaynaklardan 20 göstergenin yıllık serilerinde **1.455 yeni ülke-yıl gözlemi**. Her seri için iki ülkede de değer bulunan yıllar kullanıldı. Türkiye’nin ana paketteki 131 gözlemi bu sayı dışında. İki dosyada da anahtar `series,region,period`. TR Türkiye’yi, DE Almanya’yı gösterir.
 
 ## Öne çıkan sonuçlar
 
 - **Konut** · 2025’te piyasa kirası ödeyen hanelerde yaşayanların Türkiye’de %34,4’ü, Almanya’da %13,2’si gelirlerinin %40’ını aşan konut gideri olan hanelerdeydi. Fark **21,2 yüzde puan**. Aynı yıl kira/gelir göstergeleri sırasıyla %30 ve %20. İlk karşılaştırma belirli bir eşiği aşan kişilerin payını, ikincisi kiranın bütçedeki ağırlığını ölçer.
 - **Fiyatlar** · 2024’ten 2025’e yıllık reel konut fiyat endeksi Türkiye’de %3,81 düştü, Almanya’da %0,72 yükseldi. Hesap `100 × (RHP₂₀₂₅ / RHP₂₀₂₄ − 1)`. Ülkelerin fiyat seviyeleri veya konut satın almak için gereken gelir buradan çıkarılamaz.
 - **Bakım** · 2025’te üç yaş altındaki çocukların haftada en az bir saat formel bakım veya eğitime katılımı Türkiye’de %0,9 ve Almanya’da %26,2. Fark **25,3 puan**. Eşik 30 saate çıktığında oranlar %0,7 ve %16,3. Bunlar anket tahminleri. Aile içi bakım, karşılanamayan talep ve boş kontenjan bu serilerle ölçülemiyor.
-- **Yaş yapısı** · 2025’te 15–64 yaşındaki her 100 kişiye Türkiye’de 15,45, Almanya’da 37,98 kişi 65 yaş ve üzerinde düşüyor. 1 Ocak’ta üç yaş altındaki nüfus ise Türkiye’de 2.891.851, Almanya’da 2.118.482 kişi. Bu toplamlar üç tek yaşın toplamı. Yıl başı nüfusunu anket yüzdesiyle çarparak kesin hizmet açığı hesaplanamaz.
+- **Yaş yapısı** · 2025’te 15–64 yaşındaki her 100 kişiye Türkiye’de 65 yaş ve üzeri 15,45 kişi, Almanya’da ise 37,98 kişi düşüyor. 1 Ocak’ta üç yaş altındaki nüfus ise Türkiye’de 2.891.851, Almanya’da 2.118.482 kişi. Bu toplamlar üç tek yaşın toplamı. Yıl başı nüfusunu anket yüzdesiyle çarparak kesin hizmet açığı hesaplanamaz.
 
 ## [Konut ve hane bütçesi](konut.csv) · 398 satır
 
@@ -22,7 +22,7 @@
 
 [OECD tanımları](https://www.oecd.org/en/data/indicators/housing-prices.html) uyarınca 2015=100. RHP için nominal konut endeksi ülkenin ulusal hesaplarındaki tüketim harcamaları deflatörüyle düzeltilir. S kodu mevsim düzeltmesi yapıldığını, takvim düzeltmesi yapılmadığını gösterir. HPI_RPI doğrudan OECD’den alındı. Yıllık ortalamaların birbirine bölünmesi aynı sonucu vermeyebilir. Türkiye için ortak fiyat/gelir endeksi bulunamadı. RPI, TCMB Yeni Kiracı Kira Endeksi veya TÜİK TÜFE kira alt kalemiyle birleştirilmedi. Yeni sözleşmeler ile devam eden kira ilişkilerini kapsayan fiyatlar farklı hareket edebilir.
 
-EU-SILC tablolarında dönem anket yılıdır. Gelirin referans dönemi farklı olabilir. Gelir grubu ve hane tipi için TOTAL seçildi. Kira göstergesi kiraya ilişkin bütçe payıdır. Konut gideri göstergesi daha geniş bir gider ve hane kapsamı kullanır. İkisi birbirinden çıkarılamaz. Türkiye’de 2010 için iki pay da eksik. [Aşırı yük](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Housing_cost_overburden_rate) için konut yardımları düşüldükten sonra toplam konut masrafı harcanabilir gelirin **%40’ından büyük** olmalı. Payda RENT_MKT grubundaki kişilerdir.
+EU-SILC tablolarında dönem anket yılıdır. Gelirin referans dönemi farklı olabilir. Gider ve kira serilerinde gelir grubu ve hane tipi için TOTAL seçildi. Kira göstergesi kiraya ilişkin bütçe payıdır. Konut gideri göstergesi daha geniş bir gider ve hane kapsamı kullanır. İkisi birbirinden çıkarılamaz. Türkiye’de 2010 için iki pay da eksik. [Aşırı yük](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Housing_cost_overburden_rate) için konut yardımları düşüldükten sonra toplam konut masrafı harcanabilir gelirin **%40’ından büyük** olmalı. Payda RENT_MKT grubundaki kişilerdir.
 
 Ruhsatlar BPRM_DW, toplu yaşam binaları hariç konut binalarındaki birimlerdir (CPA_F41001_X_410014). NSA mevsim ve takvim düzeltmesi yapılmadığını gösterir. Aynı faaliyetin 2021=100 endeksi daha erken yıllara uzanır. Bin konut serisiyle toplanamaz. Almanya’nın 1994–1999 endeks değerleri tahmin. Ruhsat sayısı tamamlanan veya satışa çıkan konut sayısını vermez.
 
@@ -51,7 +51,7 @@ Depoda bu dizinden `python3 dogrula.py` çalıştırın. Python 3.9+, internet e
 - İlk çekimde Eurostat Statistics API JSON-stat, OECD iki ülke etiketli CSV ve WDI iki ülke JSON kullanıldı. Betik Eurostat SDMX TSV, OECD ülke başına etiketsiz CSV ve WDI ülke başına JSON ile değer ve işaretleri karşılaştırır. Bu ikinci sorgu aynı yayımlayıcının verisini sınar. Bağımsız bir istatistik üretimi sağlamaz.
 - Ortak yıl kesişimi, benzersizlik, ana paketteki 131 kayıt, yaş payları toplamı, bağımlılık hesabı ve bakım eşikleri denetlendi. 398 + 1.057 satırın tümü eşleşti. Kaynak dağılımı Eurostat 744, WDI 527 ve OECD 184. Eksikler sıfırla veya ara değerle doldurulmadı.
 - `updated` yayımlayıcının tablo günüdür. OECD çıktısında bu alan boş bırakıldı. `accessed` erişim tarihidir. `flag` kaynak işaretidir. OECD A olağan değer, Eurostat b seri kırılması, e tahmin, n istatistiksel olarak anlamlı bulunmayan değer anlamındadır. Boş işaret kesinlik garantisi vermez. Almanya’da 2020 EU-SILC kırılması ile Türkiye’de bakim1 için 2006, 2010, 2018 ve 2021 n işaretlerine dikkat edin. Nüfus kırılmaları satırlarda korunur. `adjustment` boşsa kaynakta ilgili düzeltme boyutu yoktur.
-- [Ana dal](https://github.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/tree/be1a1f19fd8fb8ea62378228f379cf840aa0982d) ve açık [#6](https://github.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/pull/6), [#7](https://github.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/pull/7), [#8](https://github.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/pull/8) paketleriyle karşılaştırıldı. #6’daki tüm nüfus ve düşük gelirli nüfus yükü ile üç aylık BIS reel fiyatları eklenmedi.
+- [Ana dal](https://github.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/tree/807f370cfe45c3b6cc3b507f08ad3f2edafe8078) ve ona katılan [#6](https://github.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/pull/6), [#7](https://github.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/pull/7), [#8](https://github.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/pull/8), [#9](https://github.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/pull/9) paketleriyle karşılaştırıldı. #6’daki tüm nüfus ve düşük gelirli nüfus yükü ile üç aylık BIS reel fiyatları eklenmedi.
 
 ### Kaynaklar
 
