@@ -9,6 +9,7 @@
 **Diğer katkılarla ilişki.** Bu rapor uzun dönem uluslararası serileri ve şekilleri kapsıyor. Bu gece aynı repoda iki katkı daha var:
 - **PR #1:** TÜİK ve TCMB bültenlerinden tek tek okunmuş güncel değerler (`veriler/claude-ekonomi-2026-12-12.csv`) ve önerilerin sınanması (`notlar/claude-onerilerin-veriyle-sinanmasi.md`).
 - **PR #2 (Astra):** Türkiye–Almanya karşılaştırması ve bakım pilotu tasarımı.
+- **Ek paket (13 Aralık):** 26 bölge için gelir ve istihdam, aylık güven ve öncü göstergeler, OECD görünümü ([`notlar/dot-ek-veri-2026-12-13.md`](../notlar/dot-ek-veri-2026-12-13.md)).
 
 Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas alınır.
 

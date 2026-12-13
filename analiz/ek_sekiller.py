@@ -1,0 +1,80 @@
+#!/usr/bin/env python3
+"""Ek veri paketi şekilleri: rapor/sekiller/s16_bolgeler.png, s17_guven_oncu.png (+ veri CSV)."""
+import pathlib
+
+import matplotlib
+
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt  # noqa: E402
+import pandas as pd  # noqa: E402
+
+KOK = pathlib.Path(__file__).resolve().parent.parent
+D = pd.read_csv(KOK / "veriler" / "ekonomi-ek-2026-12-13.csv")
+OUT = KOK / "rapor" / "sekiller"
+(OUT / "veri").mkdir(parents=True, exist_ok=True)
+S1, S2, S3 = "#257de0", "#f47230", "#00b894"
+INK, INK2, GRID, AXIS, GRAY = "#191919", "#666666", "#e7e7e7", "#c2c2c2", "#a8a8a8"
+plt.rcParams.update({
+    "font.family": "DejaVu Sans", "font.size": 10, "text.color": INK, "axes.labelcolor": INK2, "axes.edgecolor": AXIS,
+    "xtick.color": INK2, "ytick.color": INK2, "axes.grid": True, "grid.color": GRID, "grid.linewidth": 0.8,
+    "axes.axisbelow": True, "axes.spines.top": False, "axes.spines.right": False, "axes.spines.left": False,
+    "lines.linewidth": 2, "savefig.dpi": 200, "axes.titlesize": 11, "axes.titleweight": "bold", "axes.titlelocation": "left",
+})
+
+
+def bitir(fig, ad, kaynak, veri):
+    fig.text(0.01, 0.005, "Kaynak: " + kaynak, fontsize=7.5, color=INK2)
+    fig.tight_layout(rect=(0, 0.03, 1, 1))
+    fig.savefig(OUT / f"{ad}.png")
+    plt.close(fig)
+    veri.to_csv(OUT / "veri" / f"{ad}.csv", index=False)
+    print("✓", ad)
+
+
+# 16. Bölgeler: kişi başı gelir ve kadın istihdamı ---------------------------------------------
+def yil_degeri(ind, per):
+    x = D[(D.indicator == ind) & (D.period == per) & (D.region.str.match(r"^TR[0-9A-C]{2} "))][["region", "value"]]
+    return x.set_index("region").value
+
+
+g = yil_degeri("Kişi başı GSYH, SAGP, AB-27=100", "2024")
+k = yil_degeri("İstihdam oranı, kadın, 20-64", "2025")
+q = pd.DataFrame({"gsyh_ab100_2024": g, "kadin_istihdam_2025": k}).dropna().sort_values("gsyh_ab100_2024")
+q.index = [r.split(" ", 1)[1] if len(r.split(" ", 1)[1]) < 34 else r.split(" ", 1)[1][:32] + "…" for r in q.index]
+tr_g = D[(D.indicator == "Kişi başı GSYH, SAGP, AB-27=100") & (D.region == "TR") & (D.period == "2024")].value.iloc[0]
+tr_k = D[(D.indicator == "İstihdam oranı, kadın, 20-64") & (D.region == "TR") & (D.period == "2025")].value.iloc[0]
+fig, axes = plt.subplots(1, 2, figsize=(11, 7.2), sharey=True)
+renk = [S2 if i.startswith("Antalya") else S1 for i in q.index]
+for ax, col, ttl, ref, lab in [(axes[0], "gsyh_ab100_2024", "Kişi başı GSYH, SAGP, AB-27=100 (2024)", tr_g, "Türkiye"),
+                               (axes[1], "kadin_istihdam_2025", "Kadın istihdam oranı, 20–64 yaş, % (2025)", tr_k, "Türkiye")]:
+    ax.barh(q.index, q[col], color=renk, height=0.62)
+    ax.axvline(ref, color=INK2, lw=1, ls="--")
+    ax.text(ref, len(q) - 0.2, f" {lab} {ref:.0f}".replace(".", ","), color=INK2, fontsize=8, va="bottom")
+    for i, v in enumerate(q[col]):
+        ax.text(v + 1, i, f"{v:.0f}", va="center", fontsize=7.5)
+    ax.set_title(ttl, fontsize=10)
+    ax.grid(axis="y", visible=False)
+    ax.tick_params(axis="y", labelsize=8)
+fig.suptitle("Bölgeler arası fark büyük; Antalya bölgesi (turuncu) ortalamanın üstünde", x=0.01, ha="left", fontweight="bold")
+bitir(fig, "s16_bolgeler", "Eurostat nama_10r_2gdp, lfst_r_lfe2emprt (TR verisi TÜİK; NUTS2)", q.reset_index(names="bolge"))
+
+# 17. Güven ve öncü göstergeler --------------------------------------------------------------------
+fig, ax = plt.subplots(figsize=(9, 4))
+vv = []
+for ind, reg, renk_, ad in [("Ekonomik güven endeksi (ESI)", "TR", S1, "ESI, Türkiye"),
+                            ("Ekonomik güven endeksi (ESI)", "AB-27", GRAY, "ESI, AB-27"),
+                            ("OECD öncü göstergesi (CLI), genlik ayarlı", "TR", S2, "OECD CLI, Türkiye")]:
+    s = D[(D.indicator == ind) & (D.region == reg) & (D.period >= "2022-01")].sort_values("period")
+    t = pd.to_datetime(s.period)
+    ax.plot(t, s.value, color=renk_, lw=2.2 if reg == "TR" else 1.4)
+    dy = {"ESI, Türkiye": 6, "ESI, AB-27": -6}.get(ad, 0)
+    ax.annotate(f"{ad} {s.value.iloc[-1]:.1f}".replace(".", ","), (t.iloc[-1], s.value.iloc[-1]), xytext=(4, dy),
+                textcoords="offset points", va="center", fontsize=8.5)
+    vv.append(s[["period", "value"]].rename(columns={"value": ad}).set_index("period"))
+ax.axhline(100, color=AXIS, lw=1)
+ax.axvline(pd.Timestamp("2026-02-28"), color=INK2, lw=1, ls=":")
+ax.text(pd.Timestamp("2026-03-10"), ax.get_ylim()[0] + 0.5, "Savaş başlangıcı", fontsize=8, color=INK2)
+ax.set_title("Güven ve öncü göstergeler (uzun dönem ortalaması = 100)")
+ax.set_xlim(right=ax.get_xlim()[1] + 330)
+bitir(fig, "s17_guven_oncu", "Avrupa Komisyonu iş ve tüketici anketleri (Eurostat ei_bssi_m_r2); OECD CLI",
+      pd.concat(vv, axis=1).reset_index())

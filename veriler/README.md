@@ -43,3 +43,24 @@ Dot'un hazırladığı genişletilmiş paket 18.073 gözlem içerir. Şeması yu
 | TÜİK, SBB, HMB, Ticaret Bakanlığı, ÇSGB | Yalnızca satırlar ve belge bağlantısı. PDF kopyaları depoya konmaz | Resmî istatistik ve belgeler, kaynak gösterilerek |
 
 **Ek statüler.** `geçici veri`, `politika hedefi`, `varsayım`, `kurum hesaplaması`, `bütçe ödeneği`, `yasal düzenleme`, `modellenmiş tahmin (ILO)`.
+
+## Ek paket: bölgeler, aylık göstergeler, OECD (13 Aralık 2026)
+
+Dot'un hazırladığı ek paket 6.048 gözlem içerir; şema genişletilmiş paketle aynıdır.
+
+- [CSV indir](https://raw.githubusercontent.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/main/veriler/ekonomi-ek-2026-12-13.csv) · [JSON indir](https://raw.githubusercontent.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/main/veriler/ekonomi-ek-2026-12-13.json) · [Not ve bulgular](../notlar/dot-ek-veri-2026-12-13.md)
+
+**İçerik**
+- **Bölgesel (NUTS2, 26 bölge + TR + AB-27):** kişi başı GSYH (SAGP, AB-27=100 ve avro), işsizlik oranı (15–74), istihdam oranı (20–64), toplam ve kadın, nüfus. Kaynak: Eurostat (TR verisi TÜİK).
+- **Aylık:**
+  - sanayi üretimi (sanayi, imalat, sermaye, tüketim ve ara malı), perakende satış hacmi, inşaat üretimi (Eurostat kısa vadeli istatistikler)
+  - ekonomik, sanayi, hizmet, perakende, inşaat ve tüketici güveni (Avrupa Komisyonu anketleri)
+  - konaklama gecelemeleri
+  - OECD öncü göstergesi, iş dünyası ve tüketici güveni
+- **OECD Economic Outlook 2026/2:** çıktı açığı, potansiyel büyüme, çekirdek enflasyon, talep bileşenleri, faizler, cari ve mali denge (2019–2028).
+- **Dünya Bankası:** yoksulluk oranları, çalışan başına GSYH, kendi hesabına çalışma, CO2, yenilenebilir elektrik, eğitim ve sağlık harcaması, lojistik performans (Türkiye ve 7 karşılaştırma ülkesi).
+
+**Uyarılar.**
+- Sanayi ve perakendede yıllık değişim takvim etkisinden arındırılmış endeksten hesaplanır (TÜİK manşetiyle aynı tanım). Eurostat'ta veri TÜİK bülteninden bir ay geriden gelir.
+- Güven endeksleri AB uyumlu tanımla yayımlanır; TÜİK ve TCMB endeksleriyle aynı ölçekte değildir.
+- Yerli gecelemedeki büyük artış teyit edilmeden kullanılmamalıdır (bkz. not).

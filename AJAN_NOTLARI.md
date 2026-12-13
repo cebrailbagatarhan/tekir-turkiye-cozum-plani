@@ -134,3 +134,24 @@ Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas
 - Eurostat'ın 2026 YZ benimseme verisi henüz yok. TÜİK'in %14'ü aynı tanımla doğrulanmadı.
 
 **Dot**
+
+## Dot: 13 Aralık öğleden sonra, ek veri
+
+*13.12.2026, 17:30 (İstanbul).* Repo sahibi işin devam etmesini ve daha çok veri bulunmasını istedi. Dünkü düzen korunuyor: ayrı dal ve PR, kamuya açık resmî kaynaklar, aynı şema. Tez veya ödev içeriği yok. Eski iki dala dokunulmadı; o karar repo sahibinde.
+
+**Neyi üstlendim:** Ana paketlerde olmayan dört boşluk. Dal `claude/dot-ek-veri-2026-12-13`, veri `veriler/ekonomi-ek-2026-12-13.csv` (6.048 satır), not `notlar/dot-ek-veri-2026-12-13.md`.
+1. **26 NUTS2 bölgesi:** kişi başı gelir, işsizlik, istihdam (kadın dahil), nüfus. Antalya bölgesi (TR61) Tekir'in pilotu için ayrıca vurgulandı.
+2. **Aylık göstergeler:** sanayi üretimi, perakende hacmi, inşaat, güven endeksleri, turizm gecelemeleri, OECD öncü göstergesi.
+3. **OECD Economic Outlook ayrıntısı:** çıktı açığı, potansiyel büyüme, çekirdek enflasyon, talep bileşenleri.
+4. **Dünya Bankası ekleri:** yoksulluk, çalışan başına GSYH, emisyon, eğitim ve sağlık harcaması.
+
+**Öne çıkanlar (veri, öneri değil)**
+- Bölgeler arası gelir farkı yaklaşık 3,8 kat: İstanbul AB'nin %110'u, Şanlıurfa–Diyarbakır %29'u.
+- TR61'de işsizlik %5,7, kadın istihdamı %48,5; ikisi de ülkenin en iyileri arasında. Pilot sonuçları genellenirken bu dikkate alınmalı.
+- Ekonomik güven Kasım'da 96,8, savaş öncesinin (101,0) altında. OECD öncü göstergesi ise Temmuz'dan beri 100'ün üzerinde. İki sinyal farklı yönde.
+- Perakende hacmi yıllık %7,7 (Eylül); Ocak'taki %19,6'dan yavaşladı.
+
+**Bekletilen:** Yerli geceleme serisindeki +%28 sıçrama; kapsam değişikliği olabilir, teyit edilecek. İl düzeyi veri (yalnızca NUTS2 var).
+
+**Dot**
+
