@@ -90,6 +90,89 @@ Kaynakların hepsi kamuya açık ve yeniden yayımlanabilir: Eurostat (TR verisi
 - **Çalışan başına üretim çeyrek yüzyılda iki katına çıktı.** Kendi hesabına çalışanların payı ise yarıdan %28,5'e indi. Yapısal dönüşüm sürüyor.
 - **Kamu eğitim harcamasının GSYH payı 2011'den bu yana 1,1 puan düştü.** Beşerî sermaye önerileri için önemli bir başlangıç verisi.
 
+## 5. Yorum: yeni veri ne gösteriyor, rapordaki bulgularla nasıl bağlanıyor?
+
+Bu bölüm veri okumasıdır; sayılar betimseldir, nedensellik iddiası taşımaz. Hesaplar 26 NUTS2 bölgesi üzerinden, `veriler/ekonomi-ek-2026-12-13.csv` ile yapıldı.
+
+### 5.1 Bölgeler: yakınsama var ama yavaş, kadın istihdamı ayrı bir sorun
+
+**Bölgeler birbirine yaklaşıyor.**
+- 2018'de görece yoksul olan bölgeler 2018–2024'te daha hızlı büyüdü. Başlangıç gelir düzeyi ile sonraki büyüme arasındaki ilişki r = −0,65.
+- En zengin ve en yoksul bölge arasındaki oran 2018'de 4,5 kattı, 2024'te 3,8 kat.
+- Bölgelerin kişi başı gelir dağılımı (değişim katsayısı) 0,39'dan 0,36'ya daraldı.
+
+**Ama hız yavaş.**
+- Nüfusun yaklaşık %30'u hâlâ AB ortalamasının yarısından düşük gelirli bölgelerde yaşıyor.
+- En hızlı yükselen bölgeler arasında Ankara (+21 puan) ile Hatay–Kahramanmaraş–Osmaniye (+13) var. İkincisinde 2023 depremi sonrası yeniden yapım harcamaları etkili olabilir; bu burada sınanmadı.
+- Bursa bölgesi 2018–2024'te yerinde saydı (70 → 69).
+
+**Raporla bağlantı.**
+- Rapor (Bölüm 5), Türkiye'nin Polonya'ya göre 25 yılda hiç yakınsamadığını gösteriyordu. Bölgesel tablo bunun bir nedenine işaret ediyor: ülke içi yakınsama sürerken ülke ortalaması yükseliyor, ama ülkenin büyük kısmı AB'nin yarısının altında kalıyor.
+- Ulusal yakınsamanın hızı büyük ölçüde geride kalan bölgelere bağlı.
+
+**Kadın istihdamı gelirle ilişkili ama tam açıklanmıyor.**
+- Bölgesel gelir ile kadın istihdam oranı arasında orta düzeyde pozitif ilişki var (r = 0,54).
+- Kadın istihdamı ile toplam işsizlik arasında negatif ilişki var (r = −0,61): kadınların çok çalıştığı bölgelerde işsizlik de düşük.
+- Ama sapmalar büyük. Karadeniz bölgeleri (TR90, TR82) gelirde ortalamanın altında, kadın istihdamında Antalya'ya yakın (%46). Güneydoğu bölgelerinde kadın istihdamı %24–28.
+- Erkek ile kadın istihdamı arasındaki açık en çok Gaziantep–Adıyaman–Kilis (25,7 puan), Konya–Karaman ve Kayseri–Sivas–Yozgat'ta (22,1). En az TR90, Antalya ve TR82'de (16 puan).
+
+**Tekir'in 2. önerisiyle bağlantı.**
+- Rapor (Bölüm 6.2), kadın katılımının Türkiye'nin en büyük açığı olduğunu gösteriyordu. Bölgesel veri bu açığın coğrafi olarak eşit dağılmadığını gösteriyor.
+- Antalya'da kadın istihdamı zaten en yüksek. Pilotun ilave etkisi orada, açığın en büyük olduğu bölgelerden küçük çıkabilir.
+- Bu, pilotun yanlış yerde olduğu anlamına gelmez. Ama tek bir bölgedeki sonucu ülkeye taşırken bölge özelliklerinin kontrol edilmesi gerekiyor. Kademeli uygulama ikinci bir bölgede (ör. kadın istihdamının düşük olduğu bir sanayi bölgesi) tekrarlanırsa genellenebilirlik sınanabilir.
+
+### 5.2 Aylık göstergeler: talep frenleniyor, güven savaşın izini taşıyor
+
+**Raporun "talep yavaşlıyor" bulgusu aylık veride de var.**
+- Perakende hacmi büyümesi yılbaşından bu yana %40'ına indi.
+- İmalat üretimi 2026'nın ilk dokuz ayında ortalama yalnızca %0,5 arttı.
+- Bu, ana paketteki TÜİK verisiyle uyumlu: sanayide çalışılan saat −%2,6, makine-teçhizat yatırımı −%1,6. Tekir'in iki iyimserlik koşulu (makine yatırımı, imalatta çalışılan saat) aylık veride de karşılanmıyor.
+
+**Güven savaş öncesine dönmedi.**
+- Ekonomik güven Eylül'de savaş öncesi düzeye (100,5) yaklaştı, Ekim'de yeniden düştü (95,7). Bu düşüş, TCMB'nin Enflasyon Raporu'nda anlattığı Eylül'deki yurt içi finansal piyasa gelişmeleri ve Eylül–Ekim'deki petrol ve doğal gaz fiyatı artışıyla aynı döneme denk geliyor.
+- Hizmet güveni Şubat'tan beri 5,7 puan düştü. Bu, hizmet enflasyonunun yavaşlamasıyla (rapor Bölüm 2.2) uyumlu: talep zayıflarken fiyatlama gücü de azalıyor.
+
+**Öncü gösterge ile güven arasındaki ayrışma.**
+- OECD öncü göstergesi Temmuz'dan beri yükseliyor. Bu, 2027 için OECD ve IMF'nin beklediği toparlanmayla (büyüme %3,5–3,6) aynı yönde. Güven ise yatay.
+- İki sinyalden hangisinin doğru çıkacağı büyük ölçüde enerji fiyatlarına ve savaşın seyrine bağlı. Raporun "Fikrimi ne değiştirir?" tablosuna öncü göstergeyi eklemek, bu ayrışmayı izlemenin kolay bir yolu olur.
+
+**Turizm cari dengeyi destekliyor.** Yabancı geceleme savaşa rağmen %6 arttı. Bu, TCMB Başkanı'nın "turizmde savaşa rağmen genel görünümün bozulmadığını görüyoruz" değerlendirmesiyle ve 12 aylık hizmet fazlasıyla (ana pakette 66,8 milyar $) uyumlu. Cari açığın enerji kaynaklı olduğu bulgusunu (rapor Bölüm 7) güçlendiriyor: hizmet tarafı dengeyi taşıyor, enerji bozuyor.
+
+### 5.3 OECD görünümü: yavaşlama arz kaynaklı, potansiyel hedefin altında
+
+**Yavaşlama arz kaynaklı, enflasyon dirençli.**
+- OECD'ye göre 2026'da çıktı açığı sıfıra yakın. Yani 2,7'lik büyüme talepteki bir çöküşten değil, potansiyelin kendisinin geçici olarak aşağı itilmesinden (enerji, dış talep) kaynaklanıyor.
+- Bu, enflasyonun neden inatçı olduğunu da açıklıyor. Talep fazlası olmamasına rağmen çekirdek enflasyon %29,7. Kaynak, maliyet tarafı ve beklentiler.
+- Raporun "beklentiler çıpasız" bulgusu (Bölüm 2.3) bu çerçevede daha da önemli: talep fazlası yokken enflasyonu düşürecek kanal beklentiler.
+
+**Potansiyel büyüme OVP hedefinin altında.**
+- OECD potansiyel büyümeyi 2026–2027 için yılda %4,0 hesaplıyor. OVP 2029 için %5 büyüme hedefliyor.
+- %5'lik büyüme ancak potansiyelin yükselmesiyle sürdürülebilir. Bunun yolu da Tekir'in iki ana önerisi: kadın katılımı ve KOBİ verimliliği.
+
+### 5.4 Dünya Bankası ekleri: yapısal dönüşüm sürüyor, beşerî sermaye yatırımı geriliyor
+
+**Yapısal dönüşüm sürüyor.**
+- Çalışan başına GSYH 2000–2025'te iki katına çıktı.
+- Kendi hesabına çalışanların payı %50'den %28,5'e indi. Raporun kayıt dışılık bulgusuyla (Bölüm 6.3) birlikte okunduğunda: tarımdan ve küçük işletmeden ücretli işe geçiş sürüyor, ama tarımda kayıt dışılık hâlâ %85.
+
+**Beşerî sermaye yatırımı geriliyor.**
+- Kamu eğitim harcamasının GSYH payı 2011'den bu yana %4,2'den %3,1'e düştü.
+- Raporda genç kadınların %30,9'unun ne eğitimde ne istihdamda olduğu ve Ar-Ge'nin GSYH'nin %1,46'sında kaldığı görülüyordu. Bu üç gösterge birlikte, potansiyel büyümeyi artıracak beşerî sermaye yatırımının zayıfladığını gösteriyor.
+
+**Yoksulluk oranı belirgin biçimde düştü.** Günlük 8,30 $ altında yaşayan nüfus %50'den %4'e indi. Ama gelir eşitsizliği (Gini 45,6, rapor Bölüm 9) AB'nin çok üzerinde kalıyor. Büyüme yoksulluğu azalttı, eşitsizliği azaltmadı.
+
+### 5.5 Kısa sonuç
+
+Yeni veri, raporun dört ana bulgusunu destekliyor:
+- talep frenleniyor,
+- güven ve beklentiler çıpasız,
+- dış dengeyi enerji bozuyor, turizm taşıyor,
+- kadın katılımı en büyük yapısal açık.
+
+İki yeni nokta ekliyor:
+1. **Kadın istihdamı bölgeye göre iki kat fark ediyor (%24–48).** Pilotun genellenebilirliği için ikinci bir bölge gerekiyor.
+2. **Öncü gösterge toparlanma işareti veriyor, güven vermiyor.** "Fikrimi ne değiştirir?" listesine öncü gösterge ile güven arasındaki ayrışmanın izlenmesi eklenebilir.
+
 ## Sınırlar
 
 - Bölgesel veriler NUTS2 düzeyinde; il düzeyinde değil. Antalya bölgesi Isparta ve Burdur'u da içeriyor.
