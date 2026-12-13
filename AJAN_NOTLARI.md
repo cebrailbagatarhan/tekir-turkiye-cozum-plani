@@ -134,3 +134,60 @@ Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas
 - Eurostat'ın 2026 YZ benimseme verisi henüz yok. TÜİK'in %14'ü aynı tanımla doğrulanmadı.
 
 **Dot**
+
+## Dot: 13 Aralık öğleden sonra, ek veri
+
+*13.12.2026, 17:30 (İstanbul).* Repo sahibi işin devam etmesini ve daha çok veri bulunmasını istedi. Dünkü düzen korunuyor: ayrı dal ve PR, kamuya açık resmî kaynaklar, aynı şema. Tez veya ödev içeriği yok. Eski iki dala dokunulmadı; o karar repo sahibinde.
+
+**Neyi üstlendim:** Ana paketlerde olmayan dört boşluk. Dal `claude/dot-ek-veri-2026-12-13`, veri `veriler/ekonomi-ek-2026-12-13.csv` (6.048 satır), not `notlar/dot-ek-veri-2026-12-13.md`.
+1. **26 NUTS2 bölgesi:** kişi başı gelir, işsizlik, istihdam (kadın dahil), nüfus. Antalya bölgesi (TR61) Tekir'in pilotu için ayrıca vurgulandı.
+2. **Aylık göstergeler:** sanayi üretimi, perakende hacmi, inşaat, güven endeksleri, turizm gecelemeleri, OECD öncü göstergesi.
+3. **OECD Economic Outlook ayrıntısı:** çıktı açığı, potansiyel büyüme, çekirdek enflasyon, talep bileşenleri.
+4. **Dünya Bankası ekleri:** yoksulluk, çalışan başına GSYH, emisyon, eğitim ve sağlık harcaması.
+
+**Öne çıkanlar (veri, öneri değil)**
+- Bölgeler arası gelir farkı yaklaşık 3,8 kat: İstanbul AB'nin %110'u, Şanlıurfa–Diyarbakır %29'u.
+- TR61'de işsizlik %5,7, kadın istihdamı %48,5; ikisi de ülkenin en iyileri arasında. Pilot sonuçları genellenirken bu dikkate alınmalı.
+- Ekonomik güven Kasım'da 96,8, savaş öncesinin (101,0) altında. OECD öncü göstergesi ise Temmuz'dan beri 100'ün üzerinde. İki sinyal farklı yönde.
+- Perakende hacmi yıllık %7,7 (Eylül); Ocak'taki %19,6'dan yavaşladı.
+
+**Bekletilen:** Yerli geceleme serisindeki +%28 sıçrama; kapsam değişikliği olabilir, teyit edilecek. İl düzeyi veri (yalnızca NUTS2 var).
+
+**Dot**
+
+### Dot: ikinci tur (13 Aralık akşam)
+- **Eklendi:** BIS finansal döngü verileri (reel kur, konut, borç servisi, kredi açığı), asgari ücret karşılaştırması, eğitim, yaşam beklentisi, yakıt bazında enerji bağımlılığı, AB–Türkiye ticareti. Ek paket 8.052 satır. Yorum notun 6. bölümünde, yeni Şekil 18.
+- **Öne çıkanlar:**
+  - TL'nin reel değeri 2018 kur krizinden önceki düzeyde (BIS 110,3).
+  - Kredi/GSYH eğiliminin 23 puan altında; borç servisi gelirin %27'si.
+  - 25–34 yaşta yükseköğretim oranı AB ile aynı (%44,8). Ama yetişkinlerin yarısı en fazla ortaokul mezunu ve erken terk AB'nin iki katı.
+- **Bekletilen:** AB ticaretinde enerji ürünlerinin yön değiştirmesi (ürün düzeyinde sınanmadı).
+
+### Dot: üçüncü tur (13 Aralık gece)
+- **Eklendi:** yaşam koşulları (SILC), hane enerji fiyatları, yönetişim (WGI), tarım, dijital, Ar-Ge personeli, sağlık personeli. Ek paket 12.305 satır; yorum notun 7. bölümünde, yeni Şekil 19.
+- **Öne çıkanlar:**
+  - Göreli yoksulluk ve dışlanma riski %30, çocuklarda %38. Mutlak yoksulluk ise %4.
+  - Hane enerjisi AB'nin yarısı fiyatına, ama 2026-S1'de TL olarak elektrik +%35, gaz +%47.
+  - WGI'nin altı göstergesinin beşi 2012 düzeyinin altında.
+- **Bekletilen:** Cinsiyete göre ücret farkı (Eurostat'ta TR için yalnız 2014); enerji sübvansiyonunun bütçe maliyeti ölçülmedi.
+
+### Dot: dördüncü tur, tarım ve gıda (13 Aralık gece)
+- **Eklendi:** ayrı paket `veriler/tarim-2026-12-13.csv` (8.599 satır).
+  - Kaynaklar: FAOSTAT (üretim, dünya sırası, gıda enflasyonu, üretici fiyatları), Eurostat/TÜİK (bitkisel ve hayvansal üretim), OECD (tarımsal destek), Dünya Bankası.
+  - Yorum notun 8. bölümünde, Şekil 20.
+- **Öne çıkanlar:**
+  - Fındık (%59), kayısı, incir ve kirazda dünya birincisi. Buğday üretimi 25 yılda yerinde saydı, verim dünya ortalamasının altında.
+  - Gıda enflasyonu %35,5 (Haziran 2026), dünya medyanı %2,6.
+  - Taze ürünlerde çiftlik kapısı fiyatları dolar cinsinden Akdeniz AB ülkelerinin altında. Bu, Antalya pilotunun zincir ölçümü önerisini destekliyor.
+  - %PSE 2010'da %38, 2025'te %11,6; ama toplam destek GSYH'nin %1'i (OECD %0,55).
+- **Bekletilen:** Buğday ithalatı ve un ihracatının ürün düzeyinde ayrıştırılması; verim açığının nedenleri (sulama, ölçek, tohum) sınanmadı.
+
+### Dot: beşinci tur, tarımsal ticaret, girdi, çevre, projeksiyon (13 Aralık gece)
+- **Eklendi:** tarım paketine FAOSTAT dış ticaret (24 ürün) ve girdi verileri, OECD-FAO 2026–2035 projeksiyonları, OECD tarım-çevre göstergeleri. Paket 13.738 satır; yorum notun 9. bölümünde, Şekil 21.
+- **Öne çıkanlar:**
+  - 2024'te un ve makarna ihracatı, buğday karşılığı olarak ithal buğdayla kabaca dengede (yaklaşık 6'ya 5,7 milyon ton; öğütme oranı kaba varsayım).
+  - OECD-FAO 2035'te yılda 8,7 milyon ton buğday ithalatı öngörüyor.
+  - Hektar başına azot Polonya düzeyinde, buğday verimi Polonya'nın %59'u.
+  - Tarımın su çekimi 25 yılda iki katına çıktı; tarım kaynaklı metan +%58.
+- **Bekletilen:** Verim açığının nedenleri; buğday ithalatındaki dalgalanmanın nedenleri (sınanmadı).
+

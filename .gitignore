@@ -1,3 +1,5 @@
 # TCMB sayfa ve XML kopyaları yeniden yayımlanmaz; analiz/veri_indir.py ile yeniden indirilir
 veriler/ham/tcmb/
 __pycache__/
+# FAO toplu dosyaları büyük; analiz/tarim_veri.py yeniden indirir
+veriler/ham/fao_buyuk/

@@ -9,6 +9,7 @@
 **Diğer katkılarla ilişki.** Bu rapor uzun dönem uluslararası serileri ve şekilleri kapsıyor. Bu gece aynı repoda iki katkı daha var:
 - **PR #1:** TÜİK ve TCMB bültenlerinden tek tek okunmuş güncel değerler (`veriler/claude-ekonomi-2026-12-12.csv`) ve önerilerin sınanması (`notlar/claude-onerilerin-veriyle-sinanmasi.md`).
 - **PR #2 (Astra):** Türkiye–Almanya karşılaştırması ve bakım pilotu tasarımı.
+- **Ek paket (13 Aralık):** 26 bölge için gelir ve istihdam, aylık güven ve öncü göstergeler, OECD görünümü ([`notlar/dot-ek-veri-2026-12-13.md`](../notlar/dot-ek-veri-2026-12-13.md)).
 
 Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas alınır.
 
@@ -181,6 +182,8 @@ Brüt rezervler Kasım sonunda savaş öncesinin yaklaşık üçte biri kadar a�
 - İthalat da daraldığı için net ihracat büyümeye katkı yaptı. TCMB de "nihai yurt içi talep belirgin şekilde ivme kaybederken net ihracat yıllık büyümeye pozitif katkı verdi" diyor.
 - **Yatırımdaki düşüş Tekir için kritik.** Notun "Fikrimi ne değiştirir?" bölümü makine yatırımına bakıyor. Toplam sabit sermaye oluşumu 2025-Q3'teki +%12'den 2026-Q3'te −%1,0'a döndü. Makine-teçhizat yatırımı ise −%1,6 (SBB, TÜİK verisi). Tekir'in uyarısına uygun olarak toplam yatırımı makine yatırımının yerine koymuyorum; iki seri de aynı yönü gösteriyor ve koşul şu an karşılanmıyor.
 
+**Aylık göstergeler aynı yönde.** Perakende hacmi büyümesi Ocak'taki %19,6'dan Eylül'de %7,7'ye indi. İmalat üretimi 2026'nın ilk dokuz ayında ortalama %0,5 arttı. Ekonomik güven Kasım'da 96,8, savaş öncesinin (101,0) altında. Ayrıntı: [ek veri notu](../notlar/dot-ek-veri-2026-12-13.md), Bölüm 5.2.
+
 ### 4.3 Talep bileşimi, uzun dönem
 
 | GSYH payı (%) | 2010 | 2015 | 2025 |
@@ -243,6 +246,8 @@ OVP, kişi başı milli gelirin 2026'da ilk kez 20 bin doları aşmasını öng�
 - **Kadınların işgücüne katılımı:** %36,2 (2025, TÜİK/ILOSTAT); Ekim 2026'da %35,5 (TÜİK). Erkeklerde %71,3 (2025).
 - **NEET (15–24):** toplam %23,3; genç kadınlarda %30,9, genç erkeklerde %16,3.
 - **Kıyaslama:** Karşılaştırılan sekiz ülkenin hepsinde kadın katılımı Türkiye'den yüksek. En yakın ülke Romanya, %42.
+
+**Bölgesel fark.** Kadın istihdam oranı (20–64 yaş, 2025) bölgeye göre %24 ile %48,5 arasında değişiyor. En yüksek değer Antalya bölgesinde (TR61), en düşükler güneydoğuda. Ayrıntı ve yorum: [ek veri notu](../notlar/dot-ek-veri-2026-12-13.md), Bölüm 5.1.
 
 **Tekir'in 2. önerisiyle bağlantı.** Çocuk bakımı ve kayıtlı iş pilotu, verinin en güçlü işaret ettiği alanı hedefliyor. OVP'nin 2,1 milyon ilave istihdam hedefi de büyük ölçüde kadın katılımına bağlı.
 

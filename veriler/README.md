@@ -43,3 +43,74 @@ Dot'un hazırladığı genişletilmiş paket 18.073 gözlem içerir. Şeması yu
 | TÜİK, SBB, HMB, Ticaret Bakanlığı, ÇSGB | Yalnızca satırlar ve belge bağlantısı. PDF kopyaları depoya konmaz | Resmî istatistik ve belgeler, kaynak gösterilerek |
 
 **Ek statüler.** `geçici veri`, `politika hedefi`, `varsayım`, `kurum hesaplaması`, `bütçe ödeneği`, `yasal düzenleme`, `modellenmiş tahmin (ILO)`.
+
+## Ek paket: bölgeler, aylık göstergeler, OECD (13 Aralık 2026)
+
+Dot'un hazırladığı ek paket 12.305 gözlem içerir; şema genişletilmiş paketle aynıdır.
+
+- [CSV indir](https://raw.githubusercontent.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/main/veriler/ekonomi-ek-2026-12-13.csv) · [JSON indir](https://raw.githubusercontent.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/main/veriler/ekonomi-ek-2026-12-13.json) · [Not ve bulgular](../notlar/dot-ek-veri-2026-12-13.md)
+
+**İçerik**
+- **Bölgesel (NUTS2, 26 bölge + TR + AB-27):** kişi başı GSYH (SAGP, AB-27=100 ve avro), işsizlik oranı (15–74), istihdam oranı (20–64), toplam ve kadın, nüfus. Kaynak: Eurostat (TR verisi TÜİK).
+- **Aylık:**
+  - sanayi üretimi (sanayi, imalat, sermaye, tüketim ve ara malı), perakende satış hacmi, inşaat üretimi (Eurostat kısa vadeli istatistikler)
+  - ekonomik, sanayi, hizmet, perakende, inşaat ve tüketici güveni (Avrupa Komisyonu anketleri)
+  - konaklama gecelemeleri
+  - OECD öncü göstergesi, iş dünyası ve tüketici güveni
+- **OECD Economic Outlook 2026/2:** çıktı açığı, potansiyel büyüme, çekirdek enflasyon, talep bileşenleri, faizler, cari ve mali denge (2019–2028).
+- **Dünya Bankası:** yoksulluk oranları, çalışan başına GSYH, kendi hesabına çalışma, CO2, yenilenebilir elektrik, eğitim ve sağlık harcaması, lojistik performans (Türkiye ve 7 karşılaştırma ülkesi).
+
+- **İkinci tur:**
+  - BIS: reel efektif döviz kuru (aylık), reel konut fiyatları, özel sektör borç servis oranı, kredi/GSYH ve kredi açığı.
+  - Eurostat: asgari ücret (SAGP ve avro, 8 ülke), eğitim düzeyi ve erken terk, yaşam beklentisi, yakıt türüne göre enerji ithalat bağımlılığı, AB–Türkiye aylık ticareti (SITC gruplarıyla; AB kayıtları).
+
+- **Üçüncü tur:**
+  - Eurostat SILC yaşam koşulları: yoksulluk veya sosyal dışlanma riski, ciddi yoksunluk, konut maliyeti yükü, kalabalık konut, S80/S20.
+  - Hane elektrik ve doğal gaz fiyatları (avro, SAGP, TL).
+  - Cinsiyete göre ücret farkı, internet kullanımı ve e-ticaret, araştırmacı sayısı, hekim ve hemşire sayısı.
+  - Karşılaştırma ülkeleri: AB-27, Polonya, Romanya, Bulgaristan, Macaristan.
+  - Dünya Bankası: yönetişim göstergeleri (WGI) ve tarım (verim, çalışan başına katma değer, sulama, gıda üretimi).
+
+**Uyarılar.**
+- Sanayi ve perakendede yıllık değişim takvim etkisinden arındırılmış endeksten hesaplanır (TÜİK manşetiyle aynı tanım). Eurostat'ta veri TÜİK bülteninden bir ay geriden gelir.
+- Güven endeksleri AB uyumlu tanımla yayımlanır; TÜİK ve TCMB endeksleriyle aynı ölçekte değildir.
+- Yerli gecelemedeki büyük artış teyit edilmeden kullanılmamalıdır (bkz. not).
+- AB–Türkiye ticareti AB'nin ayna kayıtlarıdır; Türkiye'nin kendi dış ticaret verisiyle birebir eşleşmez.
+- BIS kredi açığı istatistiksel bir eğilimden sapmadır; politika eşiği gibi okunmamalıdır.
+- WGI göstergeleri algıya dayalı bileşik tahminlerdir; güven aralıkları geniştir.
+- Türkiye için cinsiyete göre ücret farkında yalnızca 2014 verisi var; güncel değildir.
+
+## Tarım ve gıda paketi (13 Aralık 2026)
+
+Dot'un hazırladığı tarım paketi 13.738 gözlem içerir; şema genişletilmiş paketle aynıdır.
+
+- [CSV indir](https://raw.githubusercontent.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/main/veriler/tarim-2026-12-13.csv) · [JSON indir](https://raw.githubusercontent.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/main/veriler/tarim-2026-12-13.json) · [Yorum](../notlar/dot-ek-veri-2026-12-13.md) (Bölüm 8 ve 9)
+
+**İçerik**
+- **FAOSTAT:**
+  - 28 ürün için üretim (2000–2024), hasat alanı ve verim (2014, 2024)
+  - Türkiye'nin dünya sırası ve payı
+  - aylık gıda fiyat enflasyonu (14 ülke + dünya medyanı)
+  - üretici fiyatları (ABD doları/ton)
+- **Eurostat (TR verisi TÜİK):** buğday, arpa, mısır, mercimek, nohut, patates, şeker pancarı ve ayçiçeği üretimi, alanı ve verimi; büyükbaş ve süt ineği varlığı; inek, koyun ve keçi sütü.
+- **OECD:** üretici destek tahmini (%PSE ve ABD doları), nominal koruma katsayısı, toplam destek (GSYH %); Türkiye, OECD, AB.
+- **Dünya Bankası:** gübre kullanımı, tarım arazisi, kişi başı ekilebilir arazi, gıda ithalatı/ihracatı payı, yetersiz beslenme.
+- **İkinci bölüm:**
+  - FAOSTAT dış ticaret: 24 ürünün ihracat ve ithalat miktarı ve değeri, 2000–2024.
+  - FAOSTAT girdi: ekili hektar başına N, P2O5, K2O gübresi ve tarım ilacı.
+  - OECD-FAO Tarım Görünümü 2026–2035: üretim, tüketim, ticaret, verim, kişi başı tüketim projeksiyonları.
+  - OECD tarım-çevre: azot fazlası, tarım emisyonu, su çekimi, sulanan ve organik alan.
+
+**Uyarılar.**
+- FAO büyük toplu dosyaları (`veriler/ham/fao_buyuk/`) depoya konmaz; `python3 analiz/tarim_veri.py` indirir.
+- Dünya sırası ve payı, FAO'nun ülke verisinden hesaplanmıştır (bölge toplamları hariç); statüsü "kurum hesaplaması".
+- Üretici fiyatları ülkeler arasında kalite, çeşit ve pazarlama farkları içerir; cari dolar kuru karşılaştırmayı etkiler.
+- FAO yumurta üretimini hem ton hem adet verir; yalnızca ton kullanılmıştır.
+- OECD-FAO projeksiyonları pazarlama yılı bazındadır; FAO ticaret verisi takvim yılıdır. Aynı yıl için farklı değer verebilirler.
+- OECD tarım-çevre birimleri, OECD'nin birim çarpanına göre elle yazılmıştır (ör. metan: bin ton CO2-eşdeğeri).
+
+### Ek ve tarım paketi: yeniden kullanım
+
+BIS istatistiklerinin kaynağı Bank for International Settlements (BIS), [BIS Data Portal](https://data.bis.org/). Türkçeleştirilen gösterge adları resmî BIS çevirisi değildir. Kullanıma [BIS koşulları](https://data.bis.org/help/legal) uygulanır.
+
+Diğer kaynaklar: [OECD veri kullanım koşulları](https://www.oecd.org/en/about/terms-conditions.html#data), [FAOSTAT veritabanı koşulları](https://www.fao.org/contact-us/terms/db-terms-of-use/), [Dünya Bankası veri koşulları](https://www.worldbank.org/ext/en/legal/terms-conditions/datasets). Kaynak kurum, gösterge ve bağlantı veri satırlarında belirtilmiştir.
