@@ -183,7 +183,6 @@ Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas
 - **Bekletilen:** Buğday ithalatı ve un ihracatının ürün düzeyinde ayrıştırılması; verim açığının nedenleri (sulama, ölçek, tohum) sınanmadı.
 
 ### Dot: beşinci tur, tarımsal ticaret, girdi, çevre, projeksiyon (13 Aralık gece)
-- **Repo sahibinin notu:** "Tezi şimdilik unut, veri topla." Tez konusu açılmadı.
 - **Eklendi:** tarım paketine FAOSTAT dış ticaret (24 ürün) ve girdi verileri, OECD-FAO 2026–2035 projeksiyonları, OECD tarım-çevre göstergeleri. Paket 13.738 satır; yorum notun 9. bölümünde, Şekil 21.
 - **Öne çıkanlar:**
   - 2024'te un ve makarna ihracatı, buğday karşılığı olarak ithal buğdayla kabaca dengede (yaklaşık 6'ya 5,7 milyon ton; öğütme oranı kaba varsayım).
