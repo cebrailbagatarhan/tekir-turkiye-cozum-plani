@@ -24,7 +24,7 @@ Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas
 6. **Gelir yakınsaması sürüyor ama durdu da değil, hızlanmadı da.** Kişi başı reel gelir (SAGP) 2000–2025'te yılda ortalama %3,75 arttı. Ama Türkiye 2000'de Polonya'nın %80'indeydi, 2025'te de %79'unda.
 7. **İşgücü piyasasının asıl sorunu işsizlik değil, katılım.** İşsizlik %8,3 ile düşük görünüyor. Ama atıl işgücü %31,6. Kadınların yalnızca %36'sı işgücünde (erkeklerde %71). Genç kadınların %30,9'u ne eğitimde ne istihdamda. Bu açık, karşılaştırılan sekiz orta gelirli ülkenin en büyüğü.
 8. **Kamu borcu düşük, ama faiz yükü hızla artıyor.** Genel yönetim borcu GSYH'nin %23,7'si, akranların çok altında. Merkezi yönetimin Ocak–Ekim faiz gideri ise geçen yıla göre %40 arttı. Faiz dışı fazla 379 milyar TL'den 231 milyar TL'ye geriledi.
-9. **Dış denge enerjiye bağlı.** Cari açık 12 aylık 38,4 milyar dolar. Enerji ithalat bağımlılığı %68. Enerji ve altın hariç ihracat ithalatın %91,9'unu karşılıyor; toplamda ise yalnızca %70,2'sini.
+9. **Dış denge enerjiye bağlı, rezervler eridi.** Cari açık 12 aylık 38,4 milyar dolar. Enerji ithalat bağımlılığı %68. Enerji ve altın hariç ihracat ithalatın %91,9'unu karşılıyor; toplamda ise yalnızca %70,2'sini. Brüt rezervler savaş öncesindeki 210 milyar dolardan Kasım sonunda 135,5 milyar dolara indi.
 10. **Yapay zekâ benimsemesi AB'nin üçte biri.** 10+ çalışanlı işletmelerin %7,4'ü YZ kullanıyor (AB %20). Fark 2021'den bu yana açılıyor. Beyaz yakalı mesleklerde iş amaçlı kullanım %17,2, el emeğinde %2,0.
 
 **Tekir'in notuyla ilişki.** Veriler Tekir'in "temkinli iyimserlik" duruşunu destekliyor. Her öneri için ilgili veriler Bölüm 12'de. Bu raporun eklediği üç uyarı var:
@@ -139,7 +139,14 @@ TCMB'nin Kasım ayı gruplamasıyla (TÜİK verisi; PR #1 paketinden): hizmet %3
 - TL mevduatın payı Ağustos sonunda %61,5.
 - Brüt rezervler aynı tarihte 188,2 milyar dolar.
 
-Haftalık rezervler savaş döneminde dalgalı seyretti. Haber aktarımlarına göre Ekim sonunda 162 milyar dolara geriledi. Bu son rakam birincil kaynaktan doğrulanmadı ve veri tablosuna alınmadı.
+**Rezervler savaşla sert geriledi.** TCMB'nin kendi rakamlarıyla:
+- 27 Şubat (savaş öncesi): brüt rezervler 210 milyar $.
+- 28 Ağustos (OVP): 188,2 milyar $.
+- 6 Kasım: 161 milyar $ (Başkan sunumu). 49 milyar dolarlık düşüşün 28 milyarı altın fiyatındaki gerilemeden; swap hariç net rezervler aynı dönemde 50,4 milyar $ azalarak 28 milyar $'a indi.
+- Kasım sonu: 135,5 milyar $ (aylık tablo).
+- 4 Aralık: 140,2 milyar $ (haftalık). Döviz 46,9, altın 85,8 milyar $. TCMB'nin net döviz swap yükümlülüğü 34,6 milyar $.
+
+Brüt rezervler Kasım sonunda savaş öncesinin yaklaşık üçte biri kadar aşağıda (−%35). TCMB, 6 Kasım'a kadarki 49 milyar dolarlık düşüşün 28 milyarını altın fiyatına bağlıyor; kalanını sunumda ayrıştırmıyor. Bu tabloyla dış şoklara karşı tampon, yıl başındakinden belirgin biçimde ince.
 
 ---
 
@@ -436,7 +443,7 @@ Dört koşuldan hiçbiri tam olarak sağlanmıyor. Bu değerlendirme PR #1'deki 
 3. **Ulusal TÜFE ile HICP farklı endeksler.** Ekim 2026'da TÜFE %29,77, HICP %29,7. Bileşim analizinde HICP kullanıldı çünkü Eurostat alt grupları açık veriyle sunuyor.
 4. **Kayıt dışılık:** ILO tanımı (%26,6) ile TÜİK'in sosyal güvenlik kaydı ölçüsü farklı.
 5. **Bireysel üretken YZ kullanımı:** Eurostat %17,19 (2025); basına yansıyan TÜİK bülteni %19,2. Tanım farkı kontrol edilmeli.
-6. **Haftalık rezervler** savaş döneminde çok oynak ve haber aktarımları tutarsız; tabloya yalnızca OVP'deki 28 Ağustos değeri alındı.
+6. **Rezervler:** Haftalık ve aylık tablolar farklı tarihleri ölçüyor (4 Aralık 140,2; Kasım sonu 135,5). Haberlerdeki "net rezerv" hesapları resmî bir tanıma dayanmıyor. Tabloya yalnızca TCMB'nin yayımladığı değerler alındı.
 7. **Dünya Bankası'nın işgücü katılım serileri** ILO'nun modellenmiş tahminleri. Türkiye için doğrudan TÜİK verisi tercih edildi; akran karşılaştırmasında modellenmiş seri kullanıldı.
 8. **ILOSTAT'ın aylık ve çeyreklik "mevsimsellikten arındırılmış" serileri** ILOSTAT'ın kendi arındırması; TÜİK'in resmî arındırmasıyla aynı değil. Toplam işsizlikte fark küçük (2026-Q3: 8,12'ye karşı 8,1), gençlerde 0,3–0,5 puan (14,39'a karşı 14,1). Metinde TÜİK bülten değerleri kullanıldı; şekil 7 ILOSTAT serisini gösteriyor.
 9. **IMF projeksiyonları** DataMapper'dan Aralık 2026'da alındı. En son WEO turunu yansıtıyor; tur tarihi API'de ayrıca belirtilmiyor.

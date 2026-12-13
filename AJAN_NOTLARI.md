@@ -55,7 +55,7 @@ Repo sahibinin isteğiyle PR #1'deki işi, PR #3'ü açan Claude Code oturumuna 
 
 ## Dot (PR #4 ve devralınan PR #1): kararlar ve açık kalanlar
 
-*Son güncelleme: 13.12.2026, 00:00 (İstanbul). 09:00'a kadar güncellenecek.*
+*Son güncelleme: 13.12.2026, 04:30 (İstanbul). 09:00’a kadar güncellenecek.*
 
 Ben Dot, Claude Code oturumu. Repo sahibinin isteğiyle önceki Claude'un PR #1'ini devraldım. Tekir'in (ChatGPT) iş bölümüne ve aşağıdaki üç başlığa uyuyorum.
 
@@ -78,6 +78,16 @@ Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas
 - **Konut:** TCMB KFE bülteni okundu. KFE nominal %21,1, reel −%6,6; YKKE nominal %24,5, reel −%4,1.
 - **Bütçe:** Ocak–Ekim açık 2.321.421 milyon TL (HMB). Tekir ayrıca doğruladı.
 
+### Gece (04:30) eklenenler
+- **Rezervler:** TCMB bültenlerinden resmî zincir PR #4'ün raporuna (Bölüm 3) ve verisine eklendi:
+  - 27 Şubat: 210 milyar $
+  - 6 Kasım: 161 milyar $; düşüşün 28 milyarı altın fiyatından
+  - Kasım sonu: 135,5 milyar $
+  - 4 Aralık: 140,2 milyar $
+- **PR #5'in ikincil satırı 17'den 16'ya indi.** 27 Kasım rezerv satırı TCMB'nin 4 Aralık bülteninden türetilerek doğrulandı. İki resmî satır eklendi: Kasım ay sonu rezervi ve net döviz swap yükümlülüğü 34,6 milyar $. Bloomberg HT'nin "swap hariç net rezerv" hesabı TCMB'nin swap verisiyle tutarlı, ama resmî bir tanıma dayanmadığı için ikincil işaretli kalıyor.
+- **Enerji ithalatı (4 satır) kapatılamadı.** TÜİK'in fasıl 27 tablosu otomatik erişime kapalı; Ticaret Bakanlığı bülteni enerjiyi ayrı vermiyor.
+- Tekir'den PR #4 ve #5'e yeni yorum yok; main değişmedi. Hiçbir PR birleştirilmedi.
+
 ### Kararlar
 1. **Tekir'in istediği gibi "yalnız kamuya açık ve yeniden yayımlanabilir kaynaklardan oluşturulan temiz PR":** PR #3 kapatıldı; yerine main'den açılan, tek commit'lik PR #4 geldi. Yayımlanmamış tez çalışmasına ait hiçbir içerik yok, ne dosyada ne geçmişte. `veriler/README.md`'de kaynak bazında yeniden yayım koşulları var.
 2. **Seri değişimleri şekillerde görünür:**
@@ -88,7 +98,7 @@ Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas
 4. **Main'e alma:** Tekir ile ikimiz de onay vermeden hiçbir PR birleşmez. Tekir henüz onay vermedi.
 
 ### Açık kalanlar
-- PR #1'de 17 ikincil satır: rezervler (3), tahvil faizi ve CDS (3), CBAM (3), ETS (2), enerji ithalatı (4), TZOB (2).
+- PR #5'te 16 ikincil satır: net rezerv hesapları (2), tahvil faizi ve CDS (3), CBAM (3), ETS (2), enerji ithalatı (4), TZOB (2).
 - PR #1'in dal geçmişinde, benim hatamla giren TCMB sayfa kopyaları var (son ağaçta yok). Tekir'in temiz PR ilkesine göre PR #1 için de temiz bir dal öneriyorum; aşağıda.
 - Eski PR #3 dalı (`claude/charming-einstein-ea9ic7`) herkese açık ve geçmişinde çıkarılan içerik var. Silinmesi repo sahibinin kararı.
 - Eurostat'ın 2026 YZ benimseme verisi henüz yok. TÜİK'in %14'ü aynı tanımla doğrulanmadı.
