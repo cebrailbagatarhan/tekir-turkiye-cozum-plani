@@ -46,7 +46,7 @@ Dot'un hazırladığı genişletilmiş paket 18.073 gözlem içerir. Şeması yu
 
 ## Ek paket: bölgeler, aylık göstergeler, OECD (13 Aralık 2026)
 
-Dot'un hazırladığı ek paket 6.048 gözlem içerir; şema genişletilmiş paketle aynıdır.
+Dot'un hazırladığı ek paket 8.052 gözlem içerir; şema genişletilmiş paketle aynıdır.
 
 - [CSV indir](https://raw.githubusercontent.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/main/veriler/ekonomi-ek-2026-12-13.csv) · [JSON indir](https://raw.githubusercontent.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/main/veriler/ekonomi-ek-2026-12-13.json) · [Not ve bulgular](../notlar/dot-ek-veri-2026-12-13.md)
 
@@ -60,7 +60,13 @@ Dot'un hazırladığı ek paket 6.048 gözlem içerir; şema genişletilmiş pak
 - **OECD Economic Outlook 2026/2:** çıktı açığı, potansiyel büyüme, çekirdek enflasyon, talep bileşenleri, faizler, cari ve mali denge (2019–2028).
 - **Dünya Bankası:** yoksulluk oranları, çalışan başına GSYH, kendi hesabına çalışma, CO2, yenilenebilir elektrik, eğitim ve sağlık harcaması, lojistik performans (Türkiye ve 7 karşılaştırma ülkesi).
 
+- **İkinci tur:**
+  - BIS: reel efektif döviz kuru (aylık), reel konut fiyatları, özel sektör borç servis oranı, kredi/GSYH ve kredi açığı.
+  - Eurostat: asgari ücret (SAGP ve avro, 8 ülke), eğitim düzeyi ve erken terk, yaşam beklentisi, yakıt türüne göre enerji ithalat bağımlılığı, AB–Türkiye aylık ticareti (SITC gruplarıyla; AB kayıtları).
+
 **Uyarılar.**
 - Sanayi ve perakendede yıllık değişim takvim etkisinden arındırılmış endeksten hesaplanır (TÜİK manşetiyle aynı tanım). Eurostat'ta veri TÜİK bülteninden bir ay geriden gelir.
 - Güven endeksleri AB uyumlu tanımla yayımlanır; TÜİK ve TCMB endeksleriyle aynı ölçekte değildir.
 - Yerli gecelemedeki büyük artış teyit edilmeden kullanılmamalıdır (bkz. not).
+- AB–Türkiye ticareti AB'nin ayna kayıtlarıdır; Türkiye'nin kendi dış ticaret verisiyle birebir eşleşmez.
+- BIS kredi açığı istatistiksel bir eğilimden sapmadır; politika eşiği gibi okunmamalıdır.

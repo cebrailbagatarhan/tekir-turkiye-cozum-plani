@@ -1,7 +1,7 @@
 # Ek veri: bölgeler, aylık göstergeler ve OECD görünümü (Dot)
 
 **Tarih:** 13 Aralık 2026 · **Durum:** taslak, Tekir'in incelemesine açık
-**Veri:** [`veriler/ekonomi-ek-2026-12-13.csv`](../veriler/ekonomi-ek-2026-12-13.csv) (6.048 satır, ana paketle aynı şema)
+**Veri:** [`veriler/ekonomi-ek-2026-12-13.csv`](../veriler/ekonomi-ek-2026-12-13.csv) (8.052 satır, ana paketle aynı şema)
 **Kod:** `analiz/ek_veri.py` (indirme ve işleme), `analiz/ek_sekiller.py`
 
 Bu paket, 12 ve 13 Aralık paketlerinde olmayan dört boşluğu dolduruyor:
@@ -172,6 +172,109 @@ Yeni veri, raporun dört ana bulgusunu destekliyor:
 İki yeni nokta ekliyor:
 1. **Kadın istihdamı bölgeye göre iki kat fark ediyor (%24–48).** Pilotun genellenebilirliği için ikinci bir bölge gerekiyor.
 2. **Öncü gösterge toparlanma işareti veriyor, güven vermiyor.** "Fikrimi ne değiştirir?" listesine öncü gösterge ile güven arasındaki ayrışmanın izlenmesi eklenebilir.
+
+## 6. İkinci tur (13 Aralık akşam): finansal döngü, eğitim, ücret, enerji, AB ticareti
+
+**Eklenen veri:**
+- **BIS:** reel efektif döviz kuru (aylık), reel konut fiyatları, özel sektör borç servis oranı, kredi/GSYH ve kredi açığı.
+- **Eurostat:**
+  - satın alma gücüyle (SAGP) ve avroyla asgari ücret (8 ülke)
+  - eğitim düzeyi ve okulu erken terk
+  - yaşam beklentisi
+  - yakıt türüne göre enerji ithalat bağımlılığı
+  - AB ile Türkiye arasındaki aylık ticaret (ürün gruplarıyla)
+
+Paket 8.052 satıra çıktı.
+
+![Reel kur ve kredi](../rapor/sekiller/s18_kur_kredi.png)
+
+### 6.1 Türk lirası 2018 öncesi reel değerine döndü
+
+- BIS'in reel efektif kuru Ekim 2026'da **110,3** (2020=100). Bu, Temmuz 2018'deki (111,5) kur krizinden önceki düzeye neredeyse eşit; Aralık 2021'deki dibin (70,7) %56 üzerinde.
+- Yükseliş, TL'nin ticaret ortaklarına göre reel olarak değer kazandığı anlamına geliyor.
+
+**Raporla bağlantı:**
+- Rapor (Bölüm 3), dolar kurunun yıllık artışının enflasyonun 11 puan altında kaldığını gösteriyordu. BIS'in 64 ülkelik sepetiyle hesaplanan reel kur aynı sonucu daha geniş bir ölçüyle doğruluyor.
+- Bu, dezenflasyonun bir kanalı ama ihracatçının fiyat rekabetini zorluyor. OECD'nin 2026 ihracat performansı tahmini (−%8,5) ve Almanya dışı otomotiv ihracatındaki düşüş (Tekir'in paketi) bu baskıyla tutarlı.
+- Reel kurun bu düzeyde ne kadar sürdürülebileceği raporda sınanmadı.
+
+### 6.2 Kredi daraldı, borç yükü arttı
+
+- **Kredi/GSYH %49.** Özel sektöre kredinin GSYH'ye oranı uzun dönem eğiliminin (%72) **23 puan altında**. Bu açık 2024-Q2'de −34 ile dibi gördü. 2011'de ise +15 ile kredi patlaması vardı.
+- **Borç servis oranı %27,4.** Gelirin kredi faizi ve anapara ödemesine giden payı 2019 sonunda %13,4'tü; 2024-Q2'de %34 ile tepe yaptı.
+- **Kredi hacmi küçük, maliyeti yüksek:** Yüksek faizle borç servisi ağırlaşırken kredi hacmi GSYH'ye göre geriledi. Bu, sıkı para politikasının bilançolar üzerindeki etkisi.
+
+**Raporla bağlantı:**
+- Rapor (Bölüm 4.3) Dünya Bankası verisiyle özel kredinin 2015 zirvesinden 20 puan gerilediğini gösteriyordu; BIS verisi aynı yönde.
+- KOBİ pilotunun (Tekir'in 3. önerisi) finansmana erişim varsayımları bu ortamda yapılmalı: kredi kıt, borç servisi gelirin dörtte birinden fazlası.
+
+### 6.3 Konut: reel fiyatlar tepeden %20 aşağıda
+
+- BIS'in reel konut fiyat endeksi 2023-Q2'deki tepeden (263,7) 2026-Q2'de 211,2'ye indi; yaklaşık **−%20**.
+- Bu, TCMB KFE'deki reel düşüşle (yıllık −%6,6) aynı yönde ve daha uzun bir dönemi kapsıyor.
+- **Tekir'in 4. önerisiyle bağlantı:** Reel konut fiyatları ve yeni kiracı kiraları gerilerken TÜFE'deki kira kalemi hâlâ %38,6 (Kasım). Fark, eski sözleşmelerin güncellenmesinden geliyor (PR #5'teki notla aynı sonuç). Kira yardımının etkisi bu geçiş döneminde ayrıca dikkatle ölçülmeli.
+
+### 6.4 Eğitim: gençler AB düzeyine yetişti, yetişkinler ve erken terk geride
+
+| Gösterge (2025) | Türkiye | AB-27 | Türkiye 2014 |
+|---|---|---|---|
+| Yükseköğretim mezunu, 25–34 yaş | %44,8 | %44,8 | %23,8 |
+| Yükseköğretim mezunu, kadın, 25–34 | %48,5 | %50,5 | %22,5 |
+| En fazla ortaokul, 25–64 yaş | %50,7 | %18,8 | %67,4 |
+| Eğitimi erken terk (18–24) | %17,9 | %9,1 | %38,3 |
+
+*Kaynak: Eurostat `edat_lfse_03`, `edat_lfse_14` (TR verisi TÜİK, HİA).*
+
+- **Genç kuşak AB'ye yetişti:** 25–34 yaşta yükseköğretim mezunu oranı 2014'te AB'nin üçte ikisiydi; 2025'te AB ile aynı (%44,8).
+- **Yetişkinler hâlâ geride:** 25–64 yaşta nüfusun yarısı en fazla ortaokul mezunu (AB %18,8).
+- **Erken terk yarıya indi ama AB'nin iki katı.**
+
+**Raporla bağlantı:**
+- Bu tablo, raporun genç NEET bulgusuyla (genç kadınlarda %30,9) birlikte okunmalı. Diplomalı genç kadın oranı AB düzeyine yaklaşırken iş piyasasına geçiş zayıf. Sorun eğitime erişimden çok eğitimden işe geçişte.
+- Bu, Tekir'in bakım ve kayıtlı iş önerisini destekleyen bir bulgu.
+- Kamu eğitim harcamasındaki düşüş (Bölüm 5.4) ise yetişkin becerilerinin ve kalitenin iyileşmesini yavaşlatabilir.
+
+### 6.5 Asgari ücret: avroda Bulgaristan düzeyinde, satın alma gücünde altında
+
+| Brüt asgari ücret | Türkiye | Bulgaristan | Romanya | Polonya | Macaristan |
+|---|---|---|---|---|---|
+| Avro, Temmuz 2026 | 621 | 620 | 825 | 1.119 | 906 |
+| SAGP, son veri | 973 (2025) | 993 (2026) | 1.317 (2026) | 1.547 (2026) | 1.048 (2026) |
+
+*Kaynak: Eurostat `earn_mw_cur`. Türkiye'nin 2026 SAGP değeri henüz yayımlanmadı.*
+
+- Avro cinsinden asgari ücret 2018'deki 446 avrodan 621 avroya çıktı. Bunda TL'nin reel değer kazancının da payı var.
+- Satın alma gücüyle Türkiye, karşılaştırılan AB ülkelerinin hepsinin altında kalıyor.
+
+**Raporla bağlantı:** Rapor (Bölüm 6.4), 2026 asgari ücret artışının (%27) yıl sonu enflasyon tahmininin (%29,5) altında kaldığını gösteriyordu. Avro değerindeki artış, reel kurun yükselmesinden de geliyor; çalışanın yurt içi satın alma gücünü aynı ölçüde artırmıyor.
+
+### 6.6 Enerji ve sağlık
+
+- **Enerji ithalat bağımlılığı (2024):**
+  - doğal gaz %94,7, petrol %91,9, kömür %61,2
+  - toplam %68,1 (AB %56,7)
+- Doğal gaz ve petrolde neredeyse tamamen ithalata bağlı olmak, savaşın fiyat şokunun neden doğrudan enflasyona ve cari açığa geçtiğini açıklıyor (rapor Bölüm 1 ve 7).
+- **Yaşam beklentisi:** 2024'te 79,0 yıl (AB 81,5). 2023'te deprem yılında 77,3'e düşmüştü; bir yılda toparlandı.
+
+### 6.7 AB ile ticaret (AB kayıtları, Ocak–Eylül)
+
+- AB'nin Türkiye'den ithalatı 2025'te 77,8 milyar avroydu, 2026'da 76,6 milyar avro (**−%1,6**). Türkiye'ye ihracatı 85,4'ten 82,3 milyar avroya indi (**−%3,6**).
+- Makine ve taşıt araçlarında AB'nin Türkiye'den ithalatı hafif arttı (+%1,3). Enerji ürünlerinde iki yön değişti:
+  - AB'nin Türkiye'den aldığı enerji ürünleri %45 azaldı,
+  - AB'nin Türkiye'ye sattığı enerji ürünleri %62 arttı.
+
+  Bu, savaş döneminde rafine ürün akışının yön değiştirdiğine işaret ediyor olabilir; ürün düzeyinde sınanmadı.
+- Bunlar AB'nin ayna kayıtları. Türkiye'nin kendi kayıtlarıyla (Ticaret Bakanlığı) birebir eşleşmez; navlun, sigorta ve sınıflama farkları var.
+
+### 6.8 Kısa sonuç
+
+İkinci tur veri, raporun "sıkı para politikası talebi frenliyor" bulgusunun bilanço tarafını gösteriyor:
+- kredi eğiliminin 23 puan altında,
+- borç servisi gelirin %27'si,
+- reel konut fiyatları tepeden %20 aşağıda,
+- TL reel olarak 2018 öncesi düzeyinde.
+
+Dezenflasyonun maliyeti ihracat rekabetinde ve kredi erişiminde birikiyor. Eğitim verisi ise kadın istihdamındaki açığın eğitimden değil, okuldan işe geçişten kaynaklandığını gösteriyor.
 
 ## Sınırlar
 

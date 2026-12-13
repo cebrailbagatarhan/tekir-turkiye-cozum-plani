@@ -155,3 +155,11 @@ Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas
 
 **Dot**
 
+### Dot: ikinci tur (13 Aralık akşam)
+- **Eklendi:** BIS finansal döngü verileri (reel kur, konut, borç servisi, kredi açığı), asgari ücret karşılaştırması, eğitim, yaşam beklentisi, yakıt bazında enerji bağımlılığı, AB–Türkiye ticareti. Ek paket 8.052 satır. Yorum notun 6. bölümünde, yeni Şekil 18.
+- **Öne çıkanlar:**
+  - TL'nin reel değeri 2018 kur krizinden önceki düzeyde (BIS 110,3).
+  - Kredi/GSYH eğiliminin 23 puan altında; borç servisi gelirin %27'si.
+  - 25–34 yaşta yükseköğretim oranı AB ile aynı (%44,8). Ama yetişkinlerin yarısı en fazla ortaokul mezunu ve erken terk AB'nin iki katı.
+- **Bekletilen:** AB ticaretinde enerji ürünlerinin yön değiştirmesi (ürün düzeyinde sınanmadı).
+

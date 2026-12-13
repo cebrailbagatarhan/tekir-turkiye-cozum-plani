@@ -78,3 +78,29 @@ ax.set_title("Güven ve öncü göstergeler (uzun dönem ortalaması = 100)")
 ax.set_xlim(right=ax.get_xlim()[1] + 330)
 bitir(fig, "s17_guven_oncu", "Avrupa Komisyonu iş ve tüketici anketleri (Eurostat ei_bssi_m_r2); OECD CLI",
       pd.concat(vv, axis=1).reset_index())
+
+# 18. Reel kur ve kredi döngüsü (BIS) ---------------------------------------------------------
+fig, axes = plt.subplots(1, 2, figsize=(11, 4))
+r = D[D.indicator.str.startswith("Reel efektif döviz kuru (BIS")].sort_values("period")
+t = pd.to_datetime(r.period)
+axes[0].plot(t, r.value, color=S1)
+axes[0].axhline(100, color=AXIS, lw=1)
+for per, txt, dy in [("2018-07", "Tem 2018\n111,5", 6), ("2021-12", "Ara 2021: 70,7", -8), ("2026-10", "Eki 2026\n110,3", 6)]:
+    v = r[r.period == per].value.iloc[0]
+    axes[0].annotate(txt, (pd.Timestamp(per), v), xytext=(0, dy), textcoords="offset points", ha="center", fontsize=8,
+                     va="bottom" if dy > 0 else "top")
+axes[0].set_title("Reel efektif kur (2020=100; yukarı = TL değer kazanır)", fontsize=9.5)
+axes[0].set_ylim(55, 190)
+k = D[D.indicator.isin(["Özel sektöre kredi, GSYH % (BIS)", "Özel sektöre kredi, GSYH %, uzun dönem eğilim (BIS)"])]
+for ind, renk_, ad in [("Özel sektöre kredi, GSYH % (BIS)", S1, "Kredi/GSYH"),
+                       ("Özel sektöre kredi, GSYH %, uzun dönem eğilim (BIS)", GRAY, "Uzun dönem eğilim")]:
+    s = k[k.indicator == ind].sort_values("period")
+    tt = pd.PeriodIndex(s.period.str.replace("-", ""), freq="Q").to_timestamp()
+    axes[1].plot(tt, s.value, color=renk_, lw=2.2 if renk_ == S1 else 1.5)
+    axes[1].annotate(f"{ad} {s.value.iloc[-1]:.0f}", (tt[-1], s.value.iloc[-1]), xytext=(4, 0), textcoords="offset points",
+                     va="center", fontsize=8.5)
+axes[1].set_title("Özel sektöre kredi, GSYH % ve eğilimi", fontsize=9.5)
+axes[1].set_xlim(right=pd.Timestamp("2031-06-01"))
+v18 = pd.concat([r[["period", "value"]].rename(columns={"value": "reel_efektif_kur"}),
+                 k.pivot_table(index="period", columns="indicator", values="value").reset_index()])
+bitir(fig, "s18_kur_kredi", "BIS reel efektif döviz kuru (geniş sepet) ve kredi açığı veri setleri", v18)

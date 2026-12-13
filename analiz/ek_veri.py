@@ -41,6 +41,20 @@ EUROSTAT = {
     "insaat": ("sts_copr_m", "geo=TR&indic_bt=PRD&nace_r2=F&s_adj=CA&unit=PCH_SM&sinceTimePeriod=2022-01"),
     "guven": ("ei_bssi_m_r2", "geo=TR&geo=EU27_2020&s_adj=SA&sinceTimePeriod=2022-01"),
     "turizm": ("tour_occ_nim", "geo=TR&nace_r2=I551-I553&unit=NR&sinceTimePeriod=2019-01"),
+    # İkinci tur (13 Aralık akşam)
+    "asgari_ucret": ("earn_mw_cur", "geo=TR&geo=PL&geo=RO&geo=HU&geo=BG&geo=ES&geo=PT&geo=DE&currency=PPS&currency=EUR&sinceTimePeriod=2018-S1"),
+    "egitim_duzey": ("edat_lfse_03", "geo=TR&geo=EU27_2020&sex=T&sex=F&age=Y25-34&age=Y25-64&isced11=ED0-2&isced11=ED5-8&sinceTimePeriod=2014"),
+    "erken_terk": ("edat_lfse_14", "geo=TR&geo=EU27_2020&sex=T&sex=F&sex=M&wstatus=POP&sinceTimePeriod=2014"),
+    "yasam_beklentisi": ("demo_mlexpec", "geo=TR&geo=EU27_2020&sex=T&sex=M&sex=F&age=Y_LT1&sinceTimePeriod=2014"),
+    "enerji_yakit": ("nrg_ind_id", "geo=TR&geo=EU27_2020&siec=TOTAL&siec=C0000X0350-0370&siec=O4000XBIO&siec=G3000&sinceTimePeriod=2014"),
+    "ab_ticaret": ("ext_st_eu27_2020sitc", "geo=EU27_2020&partner=TR&stk_flow=IMP&stk_flow=EXP&indic_et=TRD_VAL&sitc06=TOTAL&sitc06=SITC0_1&sitc06=SITC2_4&sitc06=SITC3&sitc06=SITC5&sitc06=SITC6_8&sitc06=SITC7&sinceTimePeriod=2023-01"),
+}
+
+BIS = {
+    "bis_reer": ("WS_EER", "M.R.B.TR", "Reel efektif döviz kuru (BIS, geniş sepet)", "endeks (2020=100)", "fiyatlar"),
+    "bis_konut": ("WS_SPP", "Q.TR.R.628", "Reel konut fiyat endeksi (BIS)", "endeks (2010=100)", "konut"),
+    "bis_dsr": ("WS_DSR", "Q.TR.P", "Özel finans dışı sektör borç servis oranı (BIS)", "% gelir", "finans"),
+    "bis_kredi": ("WS_CREDIT_GAP", "Q.TR.P.A.A+B+C", "Özel sektöre kredi, GSYH % (BIS)", "% GSYH", "finans"),
 }
 
 OECD = {
@@ -88,6 +102,11 @@ def indir():
         if v:
             (HAM / f"{ad}.csv").write_bytes(v)
             print("OECD", ad, len(v))
+    for ad, (akis, anahtar, *_ ) in BIS.items():
+        v = getir(f"https://stats.bis.org/api/v2/data/dataflow/BIS/{akis}/1.0/{anahtar}?startPeriod=2005&format=csv")
+        if v and v.startswith(b"FREQ"):
+            (HAM / f"{ad}.csv").write_bytes(v)
+            print("BIS", ad, len(v))
     for kod in WB:
         url = f"https://api.worldbank.org/v2/country/{';'.join(ULKELER)}/indicator/{kod}?format=json&per_page=2000&date=2000:2026"
         v = getir(url)
@@ -202,6 +221,70 @@ def isle():
             kim = {"TOTAL": "toplam", "DOM": "yerli", "FOR": "yabancı"}[r["c_resid"]]
             ekle(f"Konaklama tesislerinde geceleme, {kim}", "TR", r["time"], r["value"], "geceleme", "gerçekleşme", src,
                  ES_VIEW.format("tour_occ_nim"), f"Oteller, tatil ve kamp yerleri (I551-I553); güncelleme {upd}", "kısa vadeli göstergeler")
+
+    f = HAM / "asgari_ucret.json"
+    if f.exists():
+        recs, upd = jsonstat(f)
+        for r in recs:
+            b = {"PPS": "SAGP (ayda)", "EUR": "avro (ayda)"}.get(r["currency"])
+            if b:
+                ekle(f"Aylık brüt asgari ücret, {'SAGP' if r['currency'] == 'PPS' else 'avro'}", r["geo"], r["time"], r["value"], b, "yasal düzenleme", "Eurostat (TR verisi ÇSGB/TÜİK)",
+                     ES_VIEW.format("earn_mw_cur"), f"Yarıyıl başı (S1: Ocak, S2: Temmuz); güncelleme {upd}", "işgücü")
+    f = HAM / "egitim_duzey.json"
+    if f.exists():
+        recs, upd = jsonstat(f)
+        for r in recs:
+            duzey = {"ED0-2": "en fazla ortaokul (ISCED 0-2)", "ED5-8": "yükseköğretim (ISCED 5-8)"}[r["isced11"]]
+            cins = {"T": "toplam", "F": "kadın"}[r["sex"]]
+            ekle(f"Nüfusun eğitim düzeyi: {duzey}, {cins}, {r['age'][1:].replace('-', '–')} yaş", "AB-27" if r["geo"] == "EU27_2020" else r["geo"],
+                 r["time"], r["value"], "%", "gerçekleşme", src, ES_VIEW.format("edat_lfse_03"), f"HİA; güncelleme {upd}", "teknoloji ve beceri")
+    f = HAM / "erken_terk.json"
+    if f.exists():
+        recs, upd = jsonstat(f)
+        for r in recs:
+            cins = {"T": "toplam", "F": "kadın", "M": "erkek"}[r["sex"]]
+            ekle(f"Eğitimi erken terk eden gençler (18–24), {cins}", "AB-27" if r["geo"] == "EU27_2020" else r["geo"], r["time"], r["value"], "%",
+                 "gerçekleşme", src, ES_VIEW.format("edat_lfse_14"), f"En fazla ortaokul mezunu ve eğitimde olmayan; güncelleme {upd}", "teknoloji ve beceri")
+    f = HAM / "yasam_beklentisi.json"
+    if f.exists():
+        recs, upd = jsonstat(f)
+        for r in recs:
+            cins = {"T": "toplam", "F": "kadın", "M": "erkek"}[r["sex"]]
+            ekle(f"Doğuşta yaşam beklentisi, {cins}", "AB-27" if r["geo"] == "EU27_2020" else r["geo"], r["time"], r["value"], "yıl",
+                 "gerçekleşme", src, ES_VIEW.format("demo_mlexpec"), f"güncelleme {upd}", "demografi")
+    f = HAM / "enerji_yakit.json"
+    if f.exists():
+        recs, upd = jsonstat(f)
+        yakit = {"TOTAL": "toplam", "C0000X0350-0370": "katı fosil (kömür)", "O4000XBIO": "petrol ürünleri", "G3000": "doğal gaz"}
+        for r in recs:
+            ekle(f"Enerji ithalat bağımlılığı, {yakit[r['siec']]}", "AB-27" if r["geo"] == "EU27_2020" else r["geo"], r["time"], r["value"], "%",
+                 "gerçekleşme", "Eurostat (TR verisi TÜİK/ETKB)", ES_VIEW.format("nrg_ind_id"), f"Net ithalat / brüt kullanılabilir; güncelleme {upd}", "enerji")
+    f = HAM / "ab_ticaret.json"
+    if f.exists():
+        recs, upd = jsonstat(f)
+        sitc = {"TOTAL": "toplam", "SITC0_1": "gıda, içecek, tütün", "SITC2_4": "hammadde", "SITC3": "enerji (mineral yakıtlar)",
+                "SITC5": "kimyasallar", "SITC6_8": "diğer mamul mallar", "SITC7": "makine ve taşıt araçları"}
+        for r in recs:
+            yon = {"IMP": "AB'nin Türkiye'den ithalatı", "EXP": "AB'nin Türkiye'ye ihracatı"}[r["stk_flow"]]
+            ekle(f"{yon}, {sitc[r['sitc06']]}", "AB-27", r["time"], r["value"], "milyon avro",
+                 "gerçekleşme", "Eurostat (AB dış ticaret istatistikleri)", ES_VIEW.format("ext_st_eu27_2020sitc"),
+                 f"AB tarafının kaydı (ayna veri); Türkiye kaydıyla birebir eşleşmez; güncelleme {upd}", "dış denge")
+    for ad, (akis, anahtar, gosterge, birim, tema) in BIS.items():
+        f = HAM / f"{ad}.csv"
+        if not f.exists():
+            continue
+        d = pd.read_csv(f)
+        for _, r in d.iterrows():
+            ind = gosterge
+            if ad == "bis_kredi":
+                ind = {"A": "Özel sektöre kredi, GSYH % (BIS)", "B": "Özel sektöre kredi, GSYH %, uzun dönem eğilim (BIS)",
+                       "C": "Kredi açığı: kredi/GSYH oranının eğilimden farkı (BIS)"}[r.CG_DTYPE]
+                birim_ = "puan" if r.CG_DTYPE == "C" else birim
+            else:
+                birim_ = birim
+            ekle(ind, "TR", str(r.TIME_PERIOD), r.OBS_VALUE, birim_, "kurum hesaplaması", "BIS",
+                 f"https://data.bis.org/topics/{ {'WS_EER':'EER','WS_SPP':'RPP','WS_DSR':'DSR','WS_CREDIT_GAP':'CREDIT_GAP'}[akis] }/BIS,{akis},1.0/{anahtar.split('+')[0]}",
+                 f"BIS veri akışı {akis}, anahtar {anahtar}", tema)
 
     f = HAM / "oecd_cli.csv"
     if f.exists():
