@@ -104,3 +104,33 @@ axes[1].set_xlim(right=pd.Timestamp("2031-06-01"))
 v18 = pd.concat([r[["period", "value"]].rename(columns={"value": "reel_efektif_kur"}),
                  k.pivot_table(index="period", columns="indicator", values="value").reset_index()])
 bitir(fig, "s18_kur_kredi", "BIS reel efektif döviz kuru (geniş sepet) ve kredi açığı veri setleri", v18)
+
+# 19. Yaşam koşulları ve dijital: Türkiye – AB-27 (2025, %) --------------------------------------
+gost = [("Yoksulluk veya sosyal dışlanma riski (AROPE), tüm nüfus", "Yoksulluk/sosyal dışlanma riski"),
+        ("Yoksulluk veya sosyal dışlanma riski (AROPE), 18 yaş altı", "  …18 yaş altı"),
+        ("Ciddi maddi ve sosyal yoksunluk, tüm nüfus", "Ciddi maddi ve sosyal yoksunluk"),
+        ("Aşırı kalabalık konutta yaşayanlar, tüm nüfus", "Aşırı kalabalık konut"),
+        ("Konut maliyeti aşırı yükü (harcanabilir gelirin %40'ından fazlası), tüm nüfus", "Konut maliyeti aşırı yükü"),
+        ("Son 12 ayda internetten alışveriş yapan bireyler, 16–74 yaş", "İnternetten alışveriş"),
+        ("Son 12 ayda internet kullanan bireyler, 16–74 yaş", "İnternet kullanımı")]
+rows = []
+for ind, ad in gost:
+    x = D[(D.indicator == ind) & (D.period == "2025")].set_index("region").value
+    rows.append((ad, x.get("TR"), x.get("AB-27")))
+q = pd.DataFrame(rows, columns=["gosterge", "TR", "AB27"]).iloc[::-1]
+fig, ax = plt.subplots(figsize=(9, 4.2))
+y = range(len(q))
+ax.hlines(y, q[["TR", "AB27"]].min(axis=1), q[["TR", "AB27"]].max(axis=1), color=GRID, lw=3)
+ax.scatter(q.AB27, y, color=GRAY, s=55, zorder=3, label="AB-27")
+ax.scatter(q.TR, y, color=S1, s=60, zorder=3, label="Türkiye")
+for i, (t_, a_) in enumerate(zip(q.TR, q.AB27)):
+    sag, sol = (t_, a_) if t_ >= a_ else (a_, t_)
+    ax.text(sag + 1.5, i, f"{(t_ if t_ >= a_ else a_):.0f}", va="center", fontsize=8, color=INK if t_ >= a_ else INK2)
+    ax.text(sol - 1.5, i, f"{(a_ if t_ >= a_ else t_):.0f}", va="center", ha="right", fontsize=8, color=INK2 if t_ >= a_ else INK)
+ax.set_yticks(list(y), q.gosterge)
+ax.set_xlim(0, 105)
+ax.set_xlabel("% (2025)")
+ax.grid(axis="y", visible=False)
+ax.legend(frameon=False, loc="upper right", fontsize=8.5)
+ax.set_title("Yaşam koşulları ve dijital erişim: Türkiye ve AB-27, 2025")
+bitir(fig, "s19_yasam_kosullari", "Eurostat SILC (ilc_peps01n, ilc_mdsd11, ilc_lvho05a, ilc_lvho07a) ve BT kullanım araştırması (TR verisi TÜİK)", q)

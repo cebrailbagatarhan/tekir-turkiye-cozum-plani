@@ -46,7 +46,7 @@ Dot'un hazırladığı genişletilmiş paket 18.073 gözlem içerir. Şeması yu
 
 ## Ek paket: bölgeler, aylık göstergeler, OECD (13 Aralık 2026)
 
-Dot'un hazırladığı ek paket 8.052 gözlem içerir; şema genişletilmiş paketle aynıdır.
+Dot'un hazırladığı ek paket 12.305 gözlem içerir; şema genişletilmiş paketle aynıdır.
 
 - [CSV indir](https://raw.githubusercontent.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/main/veriler/ekonomi-ek-2026-12-13.csv) · [JSON indir](https://raw.githubusercontent.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/main/veriler/ekonomi-ek-2026-12-13.json) · [Not ve bulgular](../notlar/dot-ek-veri-2026-12-13.md)
 
@@ -64,9 +64,18 @@ Dot'un hazırladığı ek paket 8.052 gözlem içerir; şema genişletilmiş pak
   - BIS: reel efektif döviz kuru (aylık), reel konut fiyatları, özel sektör borç servis oranı, kredi/GSYH ve kredi açığı.
   - Eurostat: asgari ücret (SAGP ve avro, 8 ülke), eğitim düzeyi ve erken terk, yaşam beklentisi, yakıt türüne göre enerji ithalat bağımlılığı, AB–Türkiye aylık ticareti (SITC gruplarıyla; AB kayıtları).
 
+- **Üçüncü tur:**
+  - Eurostat SILC yaşam koşulları: yoksulluk veya sosyal dışlanma riski, ciddi yoksunluk, konut maliyeti yükü, kalabalık konut, S80/S20.
+  - Hane elektrik ve doğal gaz fiyatları (avro, SAGP, TL).
+  - Cinsiyete göre ücret farkı, internet kullanımı ve e-ticaret, araştırmacı sayısı, hekim ve hemşire sayısı.
+  - Karşılaştırma ülkeleri: AB-27, Polonya, Romanya, Bulgaristan, Macaristan.
+  - Dünya Bankası: yönetişim göstergeleri (WGI) ve tarım (verim, çalışan başına katma değer, sulama, gıda üretimi).
+
 **Uyarılar.**
 - Sanayi ve perakendede yıllık değişim takvim etkisinden arındırılmış endeksten hesaplanır (TÜİK manşetiyle aynı tanım). Eurostat'ta veri TÜİK bülteninden bir ay geriden gelir.
 - Güven endeksleri AB uyumlu tanımla yayımlanır; TÜİK ve TCMB endeksleriyle aynı ölçekte değildir.
 - Yerli gecelemedeki büyük artış teyit edilmeden kullanılmamalıdır (bkz. not).
 - AB–Türkiye ticareti AB'nin ayna kayıtlarıdır; Türkiye'nin kendi dış ticaret verisiyle birebir eşleşmez.
 - BIS kredi açığı istatistiksel bir eğilimden sapmadır; politika eşiği gibi okunmamalıdır.
+- WGI göstergeleri algıya dayalı bileşik tahminlerdir; güven aralıkları geniştir.
+- Türkiye için cinsiyete göre ücret farkında yalnızca 2014 verisi var; güncel değildir.

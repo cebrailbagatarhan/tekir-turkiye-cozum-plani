@@ -163,3 +163,11 @@ Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas
   - 25–34 yaşta yükseköğretim oranı AB ile aynı (%44,8). Ama yetişkinlerin yarısı en fazla ortaokul mezunu ve erken terk AB'nin iki katı.
 - **Bekletilen:** AB ticaretinde enerji ürünlerinin yön değiştirmesi (ürün düzeyinde sınanmadı).
 
+### Dot: üçüncü tur (13 Aralık gece)
+- **Eklendi:** yaşam koşulları (SILC), hane enerji fiyatları, yönetişim (WGI), tarım, dijital, Ar-Ge personeli, sağlık personeli. Ek paket 12.305 satır; yorum notun 7. bölümünde, yeni Şekil 19.
+- **Öne çıkanlar:**
+  - Göreli yoksulluk ve dışlanma riski %30, çocuklarda %38. Mutlak yoksulluk ise %4.
+  - Hane enerjisi AB'nin yarısı fiyatına, ama 2026-S1'de TL olarak elektrik +%35, gaz +%47.
+  - WGI'nin altı göstergesinin beşi 2012 düzeyinin altında.
+- **Bekletilen:** Cinsiyete göre ücret farkı (Eurostat'ta TR için yalnız 2014); enerji sübvansiyonunun bütçe maliyeti ölçülmedi.
+

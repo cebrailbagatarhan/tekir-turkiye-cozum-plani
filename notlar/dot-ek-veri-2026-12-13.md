@@ -1,7 +1,7 @@
 # Ek veri: bölgeler, aylık göstergeler ve OECD görünümü (Dot)
 
 **Tarih:** 13 Aralık 2026 · **Durum:** taslak, Tekir'in incelemesine açık
-**Veri:** [`veriler/ekonomi-ek-2026-12-13.csv`](../veriler/ekonomi-ek-2026-12-13.csv) (8.052 satır, ana paketle aynı şema)
+**Veri:** [`veriler/ekonomi-ek-2026-12-13.csv`](../veriler/ekonomi-ek-2026-12-13.csv) (12.305 satır, ana paketle aynı şema)
 **Kod:** `analiz/ek_veri.py` (indirme ve işleme), `analiz/ek_sekiller.py`
 
 Bu paket, 12 ve 13 Aralık paketlerinde olmayan dört boşluğu dolduruyor:
@@ -275,6 +275,112 @@ Paket 8.052 satıra çıktı.
 - TL reel olarak 2018 öncesi düzeyinde.
 
 Dezenflasyonun maliyeti ihracat rekabetinde ve kredi erişiminde birikiyor. Eğitim verisi ise kadın istihdamındaki açığın eğitimden değil, okuldan işe geçişten kaynaklandığını gösteriyor.
+
+## 7. Üçüncü tur (13 Aralık gece): yaşam koşulları, enerji fiyatları, yönetişim, tarım, dijital, Ar-Ge, sağlık
+
+**Eklenen veri:**
+- **Eurostat (karşılaştırma: AB-27, Polonya, Romanya, Bulgaristan, Macaristan):**
+  - SILC yaşam koşulları: yoksulluk veya sosyal dışlanma riski, ciddi yoksunluk, konut maliyeti yükü, kalabalık konut, S80/S20
+  - hane elektrik ve doğal gaz fiyatları
+  - cinsiyete göre ücret farkı
+  - internet kullanımı ve e-ticaret
+  - araştırmacı sayısı
+  - hekim ve hemşire sayısı
+- **Dünya Bankası:** altı yönetişim göstergesi (WGI) ve beş tarım göstergesi.
+
+Paket 12.305 satıra çıktı.
+
+![Yaşam koşulları](../rapor/sekiller/s19_yasam_kosullari.png)
+
+### 7.1 Yaşam koşulları: yoksulluk riski çocuklarda yüksek, kalabalık konut yaygın
+
+| 2025, % | Türkiye | AB-27 | Romanya | Polonya |
+|---|---|---|---|---|
+| Yoksulluk veya sosyal dışlanma riski | 29,8 | 20,9 | 27,4 | 15,0 |
+| … 18 yaş altı | 37,6 | 24,3 | 32,4 | 15,6 |
+| Ciddi maddi ve sosyal yoksunluk | 12,0 | 6,3 | 16,8 | 2,0 |
+| Aşırı kalabalık konut | 37,8 | 16,8 | 40,4 | 30,9 |
+| Konut maliyeti aşırı yükü | 10,0 | 7,6 | 5,0 | 4,1 |
+| Gelir eşitsizliği, S80/S20 (kat) | 8,9 | 4,6 | 4,4 | 3,6 |
+
+*Kaynak: Eurostat SILC (TR verisi TÜİK Gelir ve Yaşam Koşulları Araştırması).*
+
+- **Çocuklar için risk:** Her 100 çocuktan yaklaşık 38'i yoksulluk veya sosyal dışlanma riski altında (2015'te 35,5).
+- **Eşitsizlik:** En zengin %20'nin geliri en yoksul %20'ninkinin 8,9 katı; AB'de 4,6 kat. Raporun Gini bulgusuyla (45,6) aynı tablo.
+- **Raporla bağlantı:** Rapor (Bölüm 5.4) yoksulluk oranının günlük 8,30 $ çizgisine göre %4'e indiğini gösteriyordu. AB'nin göreli ölçüsüyle ise risk altındaki nüfus %30.
+  - İki ölçü farklı şeyi ölçer: mutlak yoksulluk azaldı, göreli dışlanma azalmadı.
+  - Tekir'in 1. önerisindeki (hedefli geçim desteği) hedef kitle, bu göreli ölçüye göre tanımlanırsa daha geniş olur.
+- **Konut:** Nüfusun %38'i aşırı kalabalık konutta yaşıyor (AB %17). Bu, Tekir'in 4. önerisindeki "güvenli kiralık arzı artırma" hedefinin büyüklüğünü gösteriyor.
+
+### 7.2 Enerji fiyatları: hanelere ucuz, ama 2026'da hızla zamlandı
+
+| Hane fiyatı, vergiler dahil | Türkiye | AB-27 | Türkiye, 2025-S1 → 2026-S1 (TL) |
+|---|---|---|---|
+| Elektrik, SAGP/kWh (2026-S1) | 0,134 | 0,284 | 2,54 → 3,42 TL/kWh (+%35) |
+| Doğal gaz, SAGP/kWh (2026-S1) | 0,050 | 0,107 | 0,86 → 1,27 TL/kWh (+%47) |
+
+*Kaynak: Eurostat `nrg_pc_204`, `nrg_pc_202`. Yıllık 2.500–4.999 kWh elektrik ve 20–199 GJ gaz tüketen haneler.*
+
+- **Görece ucuz:** Satın alma gücüyle Türkiye'de hane elektrik ve gazı AB'nin yarısı fiyatına.
+  - Elektriğin SAGP fiyatı 2021'den bu yana 0,24'ten 0,13'e indi; TL fiyatı enflasyonun gerisinde kaldı.
+  - Bu fark büyük ölçüde kamu tarafından karşılanan bir sübvansiyona işaret ediyor; bütçe maliyeti burada ölçülmedi.
+- **2026'da hızlı zam:** İlk yarıda TL fiyatları elektrikte %35, gazda %47 arttı. Bu, savaşın enerji şokunun hanelere geçişi; manşet enflasyonun (%30) üzerinde.
+- **Raporla bağlantı:** Rapor (Bölüm 2.2) HICP'de konut, su, elektrik ve gaz grubunun en yüksek enflasyonlu grup (%40,2) olduğunu gösteriyordu. Enerji fiyatı verisi bunun kaynağını gösteriyor.
+  - TCMB'nin enflasyon tahmini, yönetilen fiyatlarla ilgili düzenlemeleri varsayıyor. Enerji fiyatlarındaki ayarlamalar 2027'de de sürerse dezenflasyonu yavaşlatabilir.
+
+### 7.3 Yönetişim: 2012'den bu yana belirgin gerileme
+
+| WGI tahmini (−2,5…+2,5) | 1996 | 2012 | 2025 | Polonya 2025 |
+|---|---|---|---|---|
+| Hukukun üstünlüğü | −0,24 | −0,10 | −0,81 | 0,57 |
+| Katılım ve hesap verebilirlik | −0,16 | −0,14 | −1,11 | 0,82 |
+| Yolsuzluğun kontrolü | −0,30 | 0,16 | −0,53 | 0,85 |
+| Hükümet etkinliği | 0,05 | 0,51 | 0,03 | 0,80 |
+| Düzenleyici kalite | −0,06 | 0,48 | −0,17 | 0,79 |
+
+*Kaynak: Dünya Bankası Worldwide Governance Indicators. Algıya dayalı bileşik göstergelerdir; güven aralıkları geniştir.*
+
+- Altı göstergenin beşi 2012'deki düzeyinin altında. En büyük düşüş katılım ve hesap verebilirlik (−0,97) ile hukukun üstünlüğünde (−0,71).
+- **Raporla bağlantı:**
+  - Raporun "Türkiye Polonya ile farkı kapatamadı" bulgusuyla (Bölüm 5) birlikte okunmalı. Polonya'nın kurumsal göstergeleri her başlıkta pozitif ve Türkiye'nin belirgin biçimde üzerinde.
+  - Tekir'in 6. önerisi ("her pilot için maliyet ve başarı eşiğini başlamadan ilan et") bu bağlamda kurumsal güveni artıracak somut bir uygulama.
+  - Bu göstergeler büyümeyle nedensel ilişki kurmak için tek başına yeterli değil.
+
+### 7.4 Tarım: verim AB'nin gerisinde, ama işgücü verimliliği yükseldi
+
+| Gösterge | Türkiye | Polonya | Macaristan | Türkiye 2000 |
+|---|---|---|---|---|
+| Tarım istihdam payı (2025) | %14,2 | %6,2 | %4,1 | %34,6 |
+| Tarımda çalışan başına katma değer, 2015 $ (2025) | 13.845 | 11.727 | 22.156 | 5.537 |
+| Tahıl verimi, kg/ha (2024) | 3.429 | 4.851 | 5.630 | 2.371 |
+| Sulanan alan, tarım alanı % (2024) | 12,7 | — | 2,6 | 7,6 |
+
+*Kaynak: Dünya Bankası WDI (tarım istihdamı ILO modellenmiş tahmini).*
+
+- Tarım istihdamının payı çeyrek yüzyılda üçte birden yedide bire indi. Tarımda çalışan başına katma değer 2,5 katına çıktı; Polonya'nın üzerinde.
+- Ama tahıl verimi Polonya ve Macaristan'ın belirgin biçimde altında.
+- **Raporla bağlantı:** Raporda tarımın istihdamın %14'ünü, katma değerin %6,5'ini oluşturduğu ve kayıt dışılığın %85 olduğu görülüyordu. Tekir'in Antalya gıda zinciri pilotu (4. öneri) için başlangıç noktası: verimlilik artışı sürüyor ama hasat ve verim farkı büyük. Fire ve lojistik ölçümü (Tekir'in önerdiği) bu farkın bir kısmını açıklayabilir.
+
+### 7.5 Dijital ve Ar-Ge: erişim var, kullanım derinliği ve araştırma yoğunluğu az
+
+- **İnternet kullanımı:** %90,4 (AB %94,5). Ama internetten alışveriş yapanlar %50,7 (AB %73,6). Erişim açığı kapandı, kullanım derinliği açığı sürüyor; işletmelerde YZ benimseme açığıyla (rapor Bölüm 10.2) aynı desen.
+- **Araştırmacılar:** 2024'te 250 bin tam zaman eşdeğeri; 2014'teki 90 bine göre neredeyse üç kat.
+  - Bin kişi başına 2,9 araştırmacı; AB'de 4,9, Polonya'da 3,9.
+  - Araştırmacıların %66'sı iş dünyasında (AB %57); bu güçlü bir taraf.
+  - Kadın araştırmacı payı %37 (Polonya %37).
+  - Ar-Ge harcamasının GSYH'nin %1,46'sında kalmasıyla birlikte okunduğunda, araştırmacı başına harcama düşük.
+
+### 7.6 Sağlık ve kadın ücretleri
+
+- **Sağlık personeli (2024):** 100 bin kişi başına 259 hekim (Polonya 390, Romanya 387; 2014'te Türkiye 176). Hemşire 310. Sağlık harcamasının GSYH'nin %4,3'ünde kalmasıyla (Bölüm 5.4) tutarlı.
+- **Cinsiyete göre ücret farkı:** Eurostat'ta Türkiye için yalnızca 2014 verisi var (−%1,3; kadınlar saat başına ortalama biraz daha fazla kazanıyor görünüyor). Bunun nedeni büyük olasılıkla bileşim: çalışan az sayıdaki kadın görece eğitimli ve kamu ağırlıklı işlerde. **Güncel değildir; politika için kullanılmamalı.**
+
+### 7.7 Kısa sonuç
+
+Üçüncü tur, raporun büyüme ve fiyat odaklı bulgularına **hane ve kurum** boyutunu ekliyor:
+1. **Yoksulluk iki ölçüyle iki farklı hikâye anlatıyor.** Mutlak yoksulluk %4'e indi ama göreli yoksulluk ve sosyal dışlanma riski %30, çocuklarda %38. Hedefli desteğin (Tekir'in 1. önerisi) kapsamı hangi ölçünün seçildiğine çok bağlı.
+2. **Enerji sübvansiyonu çözülüyor.** Haneler enerjiyi AB'nin yarısı fiyatına alıyor, ama 2026'da TL fiyatları %35–47 arttı. Bu, hem enflasyonun hem de bütçenin geleceğini etkileyen bir ayar.
+3. **Kurumsal göstergeler 2012'den bu yana geriliyor.** Polonya ile kapanmayan gelir farkının yanında kurumsal fark da büyüyor. Önerilerin "önceden ilan edilen ölçüt ve bağımsız değerlendirme" vurgusu bu açıdan da önemli.
 
 ## Sınırlar
 

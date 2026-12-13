@@ -47,6 +47,19 @@ EUROSTAT = {
     "erken_terk": ("edat_lfse_14", "geo=TR&geo=EU27_2020&sex=T&sex=F&sex=M&wstatus=POP&sinceTimePeriod=2014"),
     "yasam_beklentisi": ("demo_mlexpec", "geo=TR&geo=EU27_2020&sex=T&sex=M&sex=F&age=Y_LT1&sinceTimePeriod=2014"),
     "enerji_yakit": ("nrg_ind_id", "geo=TR&geo=EU27_2020&siec=TOTAL&siec=C0000X0350-0370&siec=O4000XBIO&siec=G3000&sinceTimePeriod=2014"),
+    # Üçüncü tur (13 Aralık gece)
+    "silc_arope": ("ilc_peps01n", "geo=TR&geo=EU27_2020&geo=PL&geo=RO&geo=BG&geo=HU&unit=PC&age=TOTAL&age=Y_LT18&sex=T&sinceTimePeriod=2015"),
+    "silc_yoksunluk": ("ilc_mdsd11", "geo=TR&geo=EU27_2020&geo=PL&geo=RO&geo=BG&geo=HU&unit=PC&age=TOTAL&age=Y_LT18&sex=T&sinceTimePeriod=2015"),
+    "silc_konut_yuk": ("ilc_lvho07a", "geo=TR&geo=EU27_2020&geo=PL&geo=RO&geo=BG&geo=HU&age=TOTAL&sex=T&rskpovth=TOTAL&rskpovth=B_60&sinceTimePeriod=2015"),
+    "silc_kalabalik": ("ilc_lvho05a", "geo=TR&geo=EU27_2020&geo=PL&geo=RO&geo=BG&geo=HU&age=TOTAL&sex=T&rskpovth=TOTAL&sinceTimePeriod=2015"),
+    "silc_s80s20": ("ilc_di11", "geo=TR&geo=EU27_2020&geo=PL&geo=RO&geo=BG&geo=HU&age=TOTAL&sex=T&sinceTimePeriod=2015"),
+    "elektrik_fiyat": ("nrg_pc_204", "geo=TR&geo=EU27_2020&geo=PL&geo=RO&geo=BG&geo=HU&nrg_cons=KWH2500-4999&tax=I_TAX&currency=EUR&currency=PPS&currency=NAC&sinceTimePeriod=2019-S1"),
+    "gaz_fiyat": ("nrg_pc_202", "geo=TR&geo=EU27_2020&geo=PL&geo=RO&geo=BG&geo=HU&nrg_cons=GJ20-199&unit=KWH&tax=I_TAX&currency=EUR&currency=PPS&currency=NAC&sinceTimePeriod=2019-S1"),
+    "ucret_farki": ("earn_gr_gpgr2", "geo=TR&geo=EU27_2020&geo=PL&geo=RO&geo=BG&geo=HU&nace_r2=B-S_X_O&sinceTimePeriod=2014"),
+    "internet": ("isoc_ci_ifp_iu", "geo=TR&geo=EU27_2020&geo=PL&geo=RO&geo=BG&geo=HU&indic_is=I_ILT12&unit=PC_IND&ind_type=IND_TOTAL&ind_type=F_Y16_74&ind_type=Y65_74&sinceTimePeriod=2015"),
+    "eticaret": ("isoc_ec_ib20", "geo=TR&geo=EU27_2020&geo=PL&geo=RO&geo=BG&geo=HU&indic_is=I_BLT12&unit=PC_IND&ind_type=IND_TOTAL&sinceTimePeriod=2015"),
+    "arastirmaci": ("rd_p_persocc", "geo=TR&geo=EU27_2020&geo=PL&geo=RO&geo=BG&geo=HU&prof_pos=RSE&sectperf=TOTAL&sectperf=BES&sex=T&sex=F&unit=FTE&unit=HC&sinceTimePeriod=2014"),
+    "saglik_personel": ("hlth_rs_prs2", "geo=TR&geo=EU27_2020&geo=PL&geo=RO&geo=BG&geo=HU&med_spec=PHYS&med_spec=NRS&unit=P_HTHAB&sinceTimePeriod=2014"),
     "ab_ticaret": ("ext_st_eu27_2020sitc", "geo=EU27_2020&partner=TR&stk_flow=IMP&stk_flow=EXP&indic_et=TRD_VAL&sitc06=TOTAL&sitc06=SITC0_1&sitc06=SITC2_4&sitc06=SITC3&sitc06=SITC5&sitc06=SITC6_8&sitc06=SITC7&sinceTimePeriod=2023-01"),
 }
 
@@ -74,6 +87,22 @@ WB = {
     "SL.EMP.SELF.ZS": ("Kendi hesabına çalışan ve işveren payı (istihdam %)", "%", "işgücü"),
     "SL.TLF.TOTL.IN": ("İşgücü, toplam (ILO modellenmiş)", "kişi", "işgücü"),
 }
+WB_EK = {
+    "GOV_WGI_GE.EST": ("Yönetişim: hükümet etkinliği (WGI tahmini, −2,5…+2,5)", "endeks", "yönetişim"),
+    "GOV_WGI_RL.EST": ("Yönetişim: hukukun üstünlüğü (WGI tahmini)", "endeks", "yönetişim"),
+    "GOV_WGI_CC.EST": ("Yönetişim: yolsuzluğun kontrolü (WGI tahmini)", "endeks", "yönetişim"),
+    "GOV_WGI_RQ.EST": ("Yönetişim: düzenleyici kalite (WGI tahmini)", "endeks", "yönetişim"),
+    "GOV_WGI_VA.EST": ("Yönetişim: katılım ve hesap verebilirlik (WGI tahmini)", "endeks", "yönetişim"),
+    "GOV_WGI_PV.EST": ("Yönetişim: siyasi istikrar ve şiddetin yokluğu (WGI tahmini)", "endeks", "yönetişim"),
+}
+WB_TARIM = {
+    "AG.YLD.CREL.KG": ("Tahıl verimi", "kg/hektar", "tarım"),
+    "NV.AGR.EMPL.KD": ("Tarımda çalışan başına katma değer, 2015 sabit $", "ABD doları (2015)", "tarım"),
+    "SL.AGR.EMPL.ZS": ("Tarım istihdamının toplam istihdamdaki payı (ILO modellenmiş)", "%", "tarım"),
+    "AG.LND.IRIG.AG.ZS": ("Sulanan tarım alanı, tarım alanı %", "%", "tarım"),
+    "AG.PRD.FOOD.XD": ("Gıda üretim endeksi", "endeks (2014-2016=100)", "tarım"),
+}
+WB.update(WB_TARIM)
 ULKELER = ["TUR", "POL", "ROU", "HUN", "MEX", "BRA", "ZAF", "IDN"]
 ISO3_2 = {"TUR": "TR", "POL": "PL", "MEX": "MX", "BRA": "BR", "ROU": "RO", "ZAF": "ZA", "IDN": "ID", "HUN": "HU"}
 
@@ -107,6 +136,11 @@ def indir():
         if v and v.startswith(b"FREQ"):
             (HAM / f"{ad}.csv").write_bytes(v)
             print("BIS", ad, len(v))
+    for kod in WB_EK:
+        v = getir(f"https://api.worldbank.org/v2/country/{';'.join(ULKELER)}/indicator/{kod}?source=3&format=json&per_page=2000&date=1996:2026")
+        if v:
+            (HAM / f"wb_{kod}.json").write_bytes(v)
+            print("WB-WGI", kod, len(v))
     for kod in WB:
         url = f"https://api.worldbank.org/v2/country/{';'.join(ULKELER)}/indicator/{kod}?format=json&per_page=2000&date=2000:2026"
         v = getir(url)
@@ -269,6 +303,75 @@ def isle():
             ekle(f"{yon}, {sitc[r['sitc06']]}", "AB-27", r["time"], r["value"], "milyon avro",
                  "gerçekleşme", "Eurostat (AB dış ticaret istatistikleri)", ES_VIEW.format("ext_st_eu27_2020sitc"),
                  f"AB tarafının kaydı (ayna veri); Türkiye kaydıyla birebir eşleşmez; güncelleme {upd}", "dış denge")
+    GEOAD = lambda g: "AB-27" if g == "EU27_2020" else g  # noqa: E731
+    silc = {"silc_arope": ("Yoksulluk veya sosyal dışlanma riski (AROPE)", "ilc_peps01n"),
+            "silc_yoksunluk": ("Ciddi maddi ve sosyal yoksunluk", "ilc_mdsd11")}
+    for ad, (gosterge, tablo) in silc.items():
+        f = HAM / f"{ad}.json"
+        if f.exists():
+            recs, upd = jsonstat(f)
+            for r in recs:
+                yas = {"TOTAL": "tüm nüfus", "Y_LT18": "18 yaş altı"}[r["age"]]
+                ekle(f"{gosterge}, {yas}", GEOAD(r["geo"]), r["time"], r["value"], "%", "anket gerçekleşmesi", "Eurostat (TR verisi TÜİK GYKA)",
+                     ES_VIEW.format(tablo), f"SILC; güncelleme {upd}", "yaşam koşulları")
+    for ad, gosterge, tablo in [("silc_konut_yuk", "Konut maliyeti aşırı yükü (harcanabilir gelirin %40'ından fazlası)", "ilc_lvho07a"),
+                                ("silc_kalabalik", "Aşırı kalabalık konutta yaşayanlar", "ilc_lvho05a")]:
+        f = HAM / f"{ad}.json"
+        if f.exists():
+            recs, upd = jsonstat(f)
+            for r in recs:
+                grup = {"TOTAL": "tüm nüfus", "B_60": "yoksulluk sınırı altı", "A_60": "yoksulluk sınırı üstü"}[r["rskpovth"]]
+                ekle(f"{gosterge}, {grup}", GEOAD(r["geo"]), r["time"], r["value"], "%", "anket gerçekleşmesi", "Eurostat (TR verisi TÜİK GYKA)",
+                     ES_VIEW.format(tablo), f"SILC; güncelleme {upd}", "yaşam koşulları")
+    f = HAM / "silc_s80s20.json"
+    if f.exists():
+        recs, upd = jsonstat(f)
+        for r in recs:
+            ekle("Gelir eşitsizliği: en zengin %20'nin en yoksul %20'ye oranı (S80/S20)", GEOAD(r["geo"]), r["time"], r["value"], "kat",
+                 "anket gerçekleşmesi", "Eurostat (TR verisi TÜİK GYKA)", ES_VIEW.format("ilc_di11"), f"SILC; güncelleme {upd}", "gelir dağılımı")
+    for ad, gosterge, tablo, birim_tr in [("elektrik_fiyat", "Hane elektrik fiyatı (2.500–4.999 kWh/yıl, vergiler dahil)", "nrg_pc_204", "kWh"),
+                                          ("gaz_fiyat", "Hane doğal gaz fiyatı (20–199 GJ/yıl, vergiler dahil)", "nrg_pc_202", "kWh")]:
+        f = HAM / f"{ad}.json"
+        if f.exists():
+            recs, upd = jsonstat(f)
+            for r in recs:
+                para = {"EUR": "avro", "PPS": "SAGP", "NAC": "ulusal para"}[r["currency"]]
+                ekle(f"{gosterge}, {para}", GEOAD(r["geo"]), r["time"], r["value"], f"{para}/{birim_tr}", "gerçekleşme",
+                     "Eurostat (TR verisi ETKB/EPDK)", ES_VIEW.format(tablo), f"Yarıyıl ortalaması; güncelleme {upd}", "enerji")
+    f = HAM / "ucret_farki.json"
+    if f.exists():
+        recs, upd = jsonstat(f)
+        for r in recs:
+            ekle("Cinsiyete göre ücret farkı (düzeltilmemiş)", GEOAD(r["geo"]), r["time"], r["value"], "% (erkek saatlik ücretinin)",
+                 "anket gerçekleşmesi", "Eurostat (TR verisi TÜİK)", ES_VIEW.format("earn_gr_gpgr2"),
+                 f"Kamu yönetimi hariç sanayi, inşaat ve hizmetler; brüt saatlik ücret; güncelleme {upd}", "işgücü")
+    for ad, gosterge, tablo in [("internet", "Son 12 ayda internet kullanan bireyler", "isoc_ci_ifp_iu"),
+                                ("eticaret", "Son 12 ayda internetten alışveriş yapan bireyler", "isoc_ec_ib20")]:
+        f = HAM / f"{ad}.json"
+        if f.exists():
+            recs, upd = jsonstat(f)
+            for r in recs:
+                grup = {"IND_TOTAL": "16–74 yaş", "F_Y16_74": "kadın, 16–74 yaş", "Y65_74": "65–74 yaş"}.get(r["ind_type"], r["ind_type"])
+                ekle(f"{gosterge}, {grup}", GEOAD(r["geo"]), r["time"], r["value"], "% birey", "anket gerçekleşmesi",
+                     "Eurostat (TR verisi TÜİK)", ES_VIEW.format(tablo), f"Hanehalkı BT kullanım araştırması; güncelleme {upd}", "teknoloji ve beceri")
+    f = HAM / "arastirmaci.json"
+    if f.exists():
+        recs, upd = jsonstat(f)
+        for r in recs:
+            sektor = {"TOTAL": "tüm sektörler", "BES": "iş dünyası"}[r["sectperf"]]
+            cins = {"T": "toplam", "F": "kadın"}[r["sex"]]
+            birim_ = {"FTE": "tam zaman eşdeğeri", "HC": "kişi"}[r["unit"]]
+            ekle(f"Araştırmacı sayısı, {sektor}, {cins}, {birim_}", GEOAD(r["geo"]), r["time"], r["value"], birim_, "gerçekleşme",
+                 "Eurostat (TR verisi TÜİK)", ES_VIEW.format("rd_p_persocc"), f"Ar-Ge personeli; güncelleme {upd}", "teknoloji ve beceri")
+    f = HAM / "saglik_personel.json"
+    if f.exists():
+        recs, upd = jsonstat(f)
+        for r in recs:
+            meslek = {"PHYS": "hekim", "NRS": "hemşire"}[r["med_spec"]]
+            durum = {"PRACT": "fiilen çalışan", "PACT": "mesleki olarak aktif", "LIC": "lisanslı"}[r["wstatus"]]
+            ekle(f"Sağlık personeli, {meslek}, {durum}", GEOAD(r["geo"]), r["time"], r["value"], "100 bin kişi başına", "gerçekleşme",
+                 "Eurostat (TR verisi Sağlık Bakanlığı)", ES_VIEW.format("hlth_rs_prs2"), f"güncelleme {upd}", "sağlık")
+
     for ad, (akis, anahtar, gosterge, birim, tema) in BIS.items():
         f = HAM / f"{ad}.csv"
         if not f.exists():
@@ -315,7 +418,7 @@ def isle():
             ekle(f"{a} (OECD EO)", "TR", yil, r.OBS_VALUE, b, "kurum tahmini" if yil >= 2026 else "gerçekleşme (OECD derlemesi)",
                  "OECD Economic Outlook 2026/2", OECD["oecd_eo"], "2026 ve sonrası OECD projeksiyonu" if yil >= 2026 else "", "OECD görünümü")
 
-    for kod, (ad_, birim, tema) in WB.items():
+    for kod, (ad_, birim, tema) in list(WB.items()) + list(WB_EK.items()):
         f = HAM / f"wb_{kod}.json"
         if not f.exists():
             continue
