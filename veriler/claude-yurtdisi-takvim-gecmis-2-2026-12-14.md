@@ -5,7 +5,7 @@ Bu paket, ekonomik takvimde öne çıkan göstergelerin Birleşik Krallık, Kana
 Dosyalar:
 - `claude-yurtdisi-takvim-gecmis-2-2026-12-14.csv` ve `.json`: veri (sütunlar: indicator, region, period, value, unit, status, source, source_url, note, tema)
 - `ham/takvim/yurtdisi-takvim-ham7.txt`: kaynaktan okunan ham değerler
-- `yurtdisi_takvim7.py`: ham dosyadan CSV/JSON üreten betik (`python3 yurtdisi_takvim7.py ham/takvim/yurtdisi-takvim-ham7.txt cikti.csv cikti.json`)
+- `yurtdisi_takvim7.py` (veriler/ altında): ham dosyadan CSV/JSON üreten betik (`python3 yurtdisi_takvim7.py ham/takvim/yurtdisi-takvim-ham7.txt cikti.csv cikti.json`)
 
 ## Göstergeler ve en eski tarihler
 
