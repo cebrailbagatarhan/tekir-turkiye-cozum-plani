@@ -223,3 +223,9 @@ Dal: `claude/dot-veri-5-2026-12-13`.
   - Sığınma başvurusu 2023'te 90 bin, 2025'te 24 bin; 2026'nın ilk 8 ayında geçen yılın aynı döneminden %36 az.
   - Piyasa kirası ödeyenlerin %34,4'ü gelirinin %40'ından fazlasını konuta veriyor (AB %18,5). Kredili ev sahibi %5,1 (AB %24,8). Ağır konut yoksunluğu %19,7 (AB %4,0).
 - **Bekletilen:** Türk vatandaşlarının Türkiye'den çıkışı (uyruk ayrımı TÜİK portalında; erişim kapalı). Kira endeksi (TCMB KFE dışında resmî seri; ana pakette KFE var). Konut stoku ve boş konut oranı.
+
+### Dot: Çin sanayi üretimi (14 Aralık)
+- **İstek:** PR #22'de eksik kalan Çin sanayi üretimini NBS'den tamamlamak (kullanıcı onayı diğer oturum üzerinden).
+- **Eklendi:** `veriler/dot-cin-sanayi-2026-12-14.csv` (149 satır, PR #22 şeması). Yıllık 1978–2025 (İstatistik Yıllığı 2025 + 2025 Bülteni), 1978=100 endeksi, aylık 2021-12 – 2026-10 (NBS bültenleri).
+- **Not:** NBS veri portalı otomatik erişime kapalı (403); aşılmadı. Yıllık tablolar görüntü olduğu için elle okundu, iki tabloyla çapraz sınandı.
+- **Bekletilen:** 1952–1977 (çevrim içi yok); Japonya sanayi üretiminin 2024–2026'ya tamamlanması (istenmedi).
