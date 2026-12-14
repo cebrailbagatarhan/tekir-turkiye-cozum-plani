@@ -189,7 +189,7 @@ for r in oku('oecd_DF_PRR.csv'):
            f"?startPeriod={r['TIME_PERIOD']}&endPeriod={r['TIME_PERIOD']}")
     ekle(f"Emekli aylığı {PRR[r['MEASURE']]} yerine koyma oranı, ortalama ücretli erkek",
          OECD_UL[r['REF_AREA']], r['TIME_PERIOD'], r['OBS_VALUE'],
-         '% (emeklilik öncesi kazanç)', 'gerçekleşme', 'OECD Pensions at a Glance (DF_PRR)', url,
+         '% (emeklilik öncesi kazanç)', 'kurum tahmini', 'OECD Pensions at a Glance (DF_PRR)', url,
          'Bugün işe giren, tam kariyer çalışan, ortalama ücretli erkek için zorunlu sistemlerden '
          'öngörülen aylığın emeklilik öncesi kazanca oranı. Mevcut emekliler için değil, '
          'bugünkü kurallarla yapılmış bir model hesabıdır.', 'Sosyal koruma')
