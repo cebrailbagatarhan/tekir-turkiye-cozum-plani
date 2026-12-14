@@ -577,9 +577,74 @@ FAO'nun büyük ham dosyaları depoya konmadı; betik onları yeniden indiriyor.
 2. **Verim açığı gübreden kaynaklanmıyor gibi.** Hektar başına azot kullanımı Polonya düzeyinde, verim değil. Su, tohum, ölçek ve uygulama ayrı ayrı incelenmeli.
 3. **Tarımın kaynak baskısı büyüyor.** Su çekimi iki katına, metan emisyonu %58 arttı. Verimlilik politikası su ve emisyon maliyetini de hesaba katmalı.
 
+## 10. Altıncı tur (13 Aralık gece): yurtdışına göç ve konut
+
+Ayrı paket: `veriler/goc-konut-2026-12-13.csv` (2.929 satır; Eurostat, TR verisi TÜİK). Şekil 22 ve 23.
+
+### 10.1 AB'ye göç: çalışma izni geriledi, eğitim ve aile izni rekorda
+
+| AB-27, Türk vatandaşları | 2019 | 2023 | 2025 |
+|---|---:|---:|---:|
+| İlk oturum izni, toplam | 75.450 | 127.555 | 127.171 |
+| — çalışma | 14.385 | 39.587 | 27.352 |
+| — eğitim | 13.497 | 20.484 | 22.823 |
+| — aile | 28.464 | 41.465 | 45.462 |
+| İlk kez sığınma başvurusu | 23.410 | 89.990 | 24.240 |
+| Geçerli izin stoku (yıl sonu) | — | 1.998.392 | 2.013.933 |
+
+- **Toplam akış yüksek kalıyor.** 2025'te AB'de Türk vatandaşlarına 127 bin ilk oturum izni verildi; 2019'un 1,7 katı. Almanya'nın payı 49.744 izinle rekorda (%39).
+- **Bileşim değişti.**
+  - Çalışma izni 2023 zirvesinden %31 düştü. Hollanda ve Fransa'da düşüş daha sert; Almanya'da ise 7.751 ile yükseldi.
+  - Eğitim izni 22.823 ile serinin rekoru. İtalya'da iki katına çıktı (3.678).
+  - İlk çalışma izinleri 2023–2025’te AB-27’de %30,9 azaldı (39.587 → 27.352), Almanya’da %20,7 arttı (6.424 → 7.751). İzin gerekçesi yaş bilgisi vermez; bu seriden göçün gençleştiği sonucu çıkarılamaz.
+- **Sığınma başvurusu normale döndü.** 2023'teki 90 bin başvurunun 61 bini Almanya'ya yapıldı. 2025'te 24 bin. 2026'nın ilk sekiz ayında 10.395; geçen yılın aynı döneminden %36 az.
+  - 2023 başvurularının %49’u 18–34 yaş, %30’u 18 yaş altındaydı. Başvuru sahibinin yaşı ailelerin birlikte seyahat edip etmediğini göstermez.
+- **Vatandaşlık edinimi sıçradı.** 2024'te AB'de 41.273 Türk vatandaşı bir AB ülkesinin vatandaşlığını aldı; Almanya'da 22.520 (2023: 10.735). Almanya'nın Haziran 2024'te çifte vatandaşlığa izin vermesiyle zamanlama örtüşüyor.
+- **TÜİK'in kendi göç verisi:** Türkiye'den yurtdışına göç edenler (tüm uyruklar) 2023'te 714.579, 2024'te 424.345. Türkiye'ye dönen Türk vatandaşları 2024'te 103.732. Eurostat Türk vatandaşlarının çıkışını ayrı yayımlamıyor; uyruk ayrımı TÜİK bülteninde var, portal erişimi kapalı olduğu için alınmadı.
+
+![Göç](../rapor/sekiller/s22_goc.png)
+
+### 10.2 Konut: kiracı yükü yüksek, kredi az, ağır yoksunluk yaygın
+
+| Gösterge, % | Türkiye | AB-27 | Yıl |
+|---|---:|---:|---:|
+| Ev sahibi | 56,9 | 68,5 | 2025 |
+| Kredili ev sahibi | 5,1 | 24,8 | 2025 |
+| Piyasa kirasıyla kiracı | 27,3 | 20,8 | 2025 |
+| Aşırı konut maliyeti yükü, tüm nüfus | 10,0 | 7,6 | 2025 |
+| Aşırı konut maliyeti yükü, piyasa kirasıyla kiracı | 34,4 | 18,5 | 2025 |
+| Ağır konut yoksunluğu | 19,7 | 4,0 | 2023 |
+
+"Aşırı yük": konut giderleri hanenin harcanabilir gelirinin %40'ını aşıyor.
+
+- **Kiracılar yükü taşıyor.** Piyasa kirası ödeyen her üç kişiden biri gelirinin %40'ından fazlasını konuta veriyor. 2024'te bu oran %47,5'e çıkmıştı; 2025'te %34,4'e indi. AB'de oran %18,5 ve düşüyor.
+- **Ev sahipliği AB'nin altında, kredi neredeyse yok.** Ev sahiplerinin çoğu konutu kredisiz edinmiş. Konut kredisi kullanan nüfusun payı 2019'da %8,4 iken 2025'te %5,1'e indi. Yüksek faiz döneminde konut almak kredisiz birikime kalıyor.
+- **Ağır konut yoksunluğu beş kat.** Kalabalık konutta yaşayıp çatı, banyo ya da ışık eksikliği olanlar nüfusun %19,7'si (2019: %23,4). Romanya %9,6.
+- **Arz ve maliyet:**
+  - Yeni konut inşaat maliyeti 2026'nın 3. çeyreğinde yıllık %28,8 arttı. Endeks 2021=100 bazında 810; AB'de 130.
+  - Konut yapı ruhsatlarında (m²) 2025 güçlü (yıllık ortalama endeks 135); 2026'nın 2. çeyreğinde yıllık %10,6 düşüş.
+
+![Konut](../rapor/sekiller/s23_konut.png)
+
+### 10.3 Tekir'in önerileriyle bağlantı
+
+- **Kira ve konut:** Kira desteği hedeflenecekse grup belli: piyasa kirası ödeyen, gelirinin %40'ından fazlasını konuta veren hanehalkları. Bu nüfusun %9 kadarı (27,3 × %34,4). Kredi kanalı dar olduğundan faiz indirimi kiracıyı doğrudan rahatlatmaz; arz ve sosyal kiralık konut daha doğrudan etkili olur.
+- **Beyin göçü:** Eğitim izinleri rekorda. Önerilerde "dönüş" teşviki varsa hedef kitle öğrenci ve genç mezunlar olmalı. Dönüşü ölçmek için TÜİK'in uyruk ayrımlı göç verisi gerekiyor.
+- **Kayıtlı iş:** Çalışma izinlerinin düşüşü AB tarafındaki talep ve kurallarla da ilgili; tek başına Türkiye'deki iş piyasasının iyileştiği anlamına gelmez.
+
+### 10.4 Kısa sonuç
+
+1. **İlk oturum izinlerinin bileşimi değişti.** 2025’te AB-27’de Türk vatandaşlarına yaklaşık 127 bin ilk izin verildi. 2023’e göre AB genelinde çalışma izni azalırken Almanya’da arttı. İzin sayıları net göç veya benzersiz göçmen sayısı değildir.
+2. **Konut sorunu bir kiracı sorunu.** Piyasa kirası ödeyenlerin üçte biri gelirinin %40'ından fazlasını konuta veriyor; AB'de beşte biri.
+3. **Kredi kanalı kapalı.** Nüfusun yalnızca %5'i kredili ev sahibi (AB %25). Konut politikası faize değil arza ve kiraya bakmalı.
+
 ## Sınırlar
 
 - Bölgesel veriler NUTS2 düzeyinde; il düzeyinde değil. Antalya bölgesi Isparta ve Burdur'u da içeriyor.
 - Eurostat'ın sanayi üretimi Eylül'de kalıyor; TÜİK'in Ekim bülteni (+%2,6) ana pakette (PR #5).
 - Güven endeksleri AB uyumlu tanımla Avrupa Komisyonu tarafından yayımlanıyor; TÜİK ve TCMB'nin kendi endeksleriyle aynı ölçekte değil.
 - Bu nottaki yorumlar veri okumasıdır; politika önerisi değildir. Öneriler Tekir'in notunda.
+- Göç-konut paketinde TÜİK yeni konut maliyet endeksini tek seri olarak yayımlıyor; Eurostat'ta "maliyet" ve "üretici fiyatı" satırları Türkiye için aynı değerdir.
+- Eurostat'ta Türkiye için konut ruhsatlarında daire sayısı yok; yalnız alan (m²) endeksi var.
+- AB'deki izin ve sığınma verisi ülkelerin idari kayıtlarıdır; bir kişi birden fazla ülkede başvurabilir. "İlk kez" başvuru tekrarları azaltır ama sıfırlamaz.
+- **Seri anahtarı:** `indicator + region + period + unit`. Endeks düzeyi ile yüzdelik değişimi aynı gözlem saymayın. Almanya’nın 2020 piyasa kirası konut yükü gözleminde Eurostat `b` (seri kırılması) işareti ham `kira_yuku.json` dosyasında yer alır. Türkiye–Almanya 2014–2025 piyasa kirası yükü verileri Codex’in ayrı derlemesiyle eşleşir; ikisi birlikte kullanılırsa 24 gözlemi bir kez sayın.
