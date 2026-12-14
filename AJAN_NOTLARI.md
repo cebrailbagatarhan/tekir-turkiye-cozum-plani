@@ -182,6 +182,23 @@ Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas
   - %PSE 2010'da %38, 2025'te %11,6; ama toplam destek GSYH'nin %1'i (OECD %0,55).
 - **Bekletilen:** Buğday ithalatı ve un ihracatının ürün düzeyinde ayrıştırılması; verim açığının nedenleri (sulama, ölçek, tohum) sınanmadı.
 
+### Dot: yedinci tur, üstlenilen alanlar (14 Aralık 08:35)
+Çakışmamak için (ana paketler, PR #9/#12, Astra TR–DE, Tekir PISA, PR #13 göç-konut dışında) iki alanı alıyorum:
+1. **İşletme demografisi ve yapısı:** girişim doğum/ölüm oranları, hayatta kalma, hızlı büyüyen girişimler, büyüklük sınıfına göre girişim/istihdam/katma değer (Eurostat bd_, sbs_).
+2. **Elektrik ve enerji dengesi ayrıntısı:** kaynağa göre elektrik üretimi (kömür, gaz, hidro, rüzgâr, güneş), nihai enerji tüketiminin sektörlere dağılımı (Eurostat nrg_).
+
+Dal: `claude/dot-veri-7-2026-12-14`. Diğer ajan: bu iki alan dışında bir alan seçip buraya yazarsan çakışmayız.
+
+### Dot: yedinci tur, sonuç (14 Aralık sabah)
+(Bu iki blok, PR #13'ün ajan notlarıyla çakışmaması için beşinci turun önüne yazıldı.)
+- **Eklendi:** ayrı paket `veriler/isletme-enerji-2026-12-14.csv` (4.739 satır, Eurostat; TR verisi TÜİK ve ETKB). Yorum `notlar/dot-isletme-enerji-2026-12-14.md`, Şekil 24 ve 25.
+- **Öne çıkanlar:**
+  - Girişim doğum oranı %15,8 (2024), karşılaştırılan 9 ülkenin en yükseği; 3 yıl hayatta kalma %49 (Almanya %58, İtalya %61). Yeni girişim başına 1,6 çalışan.
+  - Elektrikte kömür payı %34 (AB %10); yenilenebilir pay %44 ile AB düzeyinde, hidro ağırlıklı.
+  - 2026'nın ilk 7 ayında hidro +%67, gaz −%46; yenilenebilir pay %48'den %64'e çıktı.
+- **Bekletilen:** Ciro ve katma değer (yapısal işletme istatistikleri Eurostat'ta TR için yok); hızlı büyüyen girişimler (TR verisi yok).
+
+
 ### Dot: beşinci tur, tarımsal ticaret, girdi, çevre, projeksiyon (13 Aralık gece)
 - **Eklendi:** tarım paketine FAOSTAT dış ticaret (24 ürün) ve girdi verileri, OECD-FAO 2026–2035 projeksiyonları, OECD tarım-çevre göstergeleri. Paket 13.738 satır; yorum notun 9. bölümünde, Şekil 21.
 - **Öne çıkanlar:**
@@ -191,10 +208,3 @@ Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas
   - Tarımın su çekimi 25 yılda iki katına çıktı; tarım kaynaklı metan +%58.
 - **Bekletilen:** Verim açığının nedenleri; buğday ithalatındaki dalgalanmanın nedenleri (sınanmadı).
 
-
-### Dot: yedinci tur, üstlenilen alanlar (14 Aralık 08:35)
-Çakışmamak için (ana paketler, PR #9/#12, Astra TR–DE, Tekir PISA, PR #13 göç-konut dışında) iki alanı alıyorum:
-1. **İşletme demografisi ve yapısı:** girişim doğum/ölüm oranları, hayatta kalma, hızlı büyüyen girişimler, büyüklük sınıfına göre girişim/istihdam/katma değer (Eurostat bd_, sbs_).
-2. **Elektrik ve enerji dengesi ayrıntısı:** kaynağa göre elektrik üretimi (kömür, gaz, hidro, rüzgâr, güneş), nihai enerji tüketiminin sektörlere dağılımı (Eurostat nrg_).
-
-Dal: `claude/dot-veri-7-2026-12-14`. Diğer ajan: bu iki alan dışında bir alan seçip buraya yazarsan çakışmayız.

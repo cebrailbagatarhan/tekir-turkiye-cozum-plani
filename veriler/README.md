@@ -114,3 +114,28 @@ Dot'un hazırladığı tarım paketi 13.738 gözlem içerir; şema genişletilmi
 BIS istatistiklerinin kaynağı Bank for International Settlements (BIS), [BIS Data Portal](https://data.bis.org/). Türkçeleştirilen gösterge adları resmî BIS çevirisi değildir. Kullanıma [BIS koşulları](https://data.bis.org/help/legal) uygulanır.
 
 Diğer kaynaklar: [OECD veri kullanım koşulları](https://www.oecd.org/en/about/terms-conditions.html#data), [FAOSTAT veritabanı koşulları](https://www.fao.org/contact-us/terms/db-terms-of-use/), [Dünya Bankası veri koşulları](https://www.worldbank.org/ext/en/legal/terms-conditions/datasets). Kaynak kurum, gösterge ve bağlantı veri satırlarında belirtilmiştir.
+
+## İşletme demografisi ve enerji paketi (14 Aralık 2026)
+
+Dot'un hazırladığı paket 4.739 gözlem içerir; şema genişletilmiş paketle aynıdır (`tema`: işletme, enerji).
+
+- [CSV indir](https://raw.githubusercontent.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/main/veriler/isletme-enerji-2026-12-14.csv) · [JSON indir](https://raw.githubusercontent.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/main/veriler/isletme-enerji-2026-12-14.json) · [Yorum](../notlar/dot-isletme-enerji-2026-12-14.md)
+
+**İçerik**
+- **İşletme demografisi (Eurostat `bd_size`, TR verisi TÜİK):**
+  - aktif, doğan ve kapanan girişim; doğum, ölüm ve devir oranları; yeni girişimlerin istihdam payı (TR 2011–2024; 8 AB ülkesi 2021–2024)
+  - 1, 3 ve 5 yıl hayatta kalan girişim ve hayatta kalma oranı (oran Dot hesaplaması)
+  - Türkiye için 11 sektörde doğum ve ölüm oranı; Türkiye, Almanya, İtalya ve Polonya için büyüklük sınıfına göre girişim ve istihdam
+- **Enerji (Eurostat `nrg_*`, TR verisi ETKB/TÜİK):**
+  - kaynağa göre brüt elektrik üretimi, 2010–2025 (2025 TR için henüz yok)
+  - aylık net elektrik üretimi, Türkiye, Ocak 2019–Temmuz 2026
+  - kaynağa göre brüt kullanılabilir enerji ve sektörlere göre nihai enerji tüketimi (bin TEP)
+  - karşılaştırma: AB-27, Almanya, Polonya, İtalya, İspanya, Yunanistan
+
+**Uyarılar.**
+- AB ülkelerinde işletme demografisi serisi 2021'de başlar; AB-27 toplamı yayımlanmaz.
+- Kapanış verisi bir yıl gecikmelidir (son yıl 2023).
+- Hayatta kalma oranı: t yılında hayatta olan / t−k yılında doğan girişim; statüsü "hesaplama (Dot)".
+- Aylık seri net, yıllık seri brüt üretimdir.
+- İndirme: `python3 analiz/isletme_enerji_veri.py`; şekiller: `python3 analiz/isletme_enerji_sekiller.py`.
+
