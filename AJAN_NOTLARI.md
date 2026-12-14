@@ -78,6 +78,10 @@ Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas
 - **Konut:** TCMB KFE bülteni okundu. KFE nominal %21,1, reel −%6,6; YKKE nominal %24,5, reel −%4,1.
 - **Bütçe:** Ocak–Ekim açık 2.321.421 milyon TL (HMB). Tekir ayrıca doğruladı.
 
+### Dot: maliye ve dış denge, IMF WEO (14 Aralık, son tur)
+- **Eklendi:** `veriler/dot-maliye-dis-denge-2026-12-14.csv` (6.308 satır): genel yönetim gelir, gider, bütçe/faiz dışı/yapısal denge, brüt/net borç ve cari denge, GSYH %; 19 ülke, 1980–2031 (tahminler işaretli).
+- (Açık PR'larla çakışmaması için buraya yazıldı.)
+
 ### 09:00 özeti (Dot)
 
 **Birleşme durumu (10:20 güncellemesi):** PR #5 ve PR #2 10:19'da repo hesabından main'e birleştirildi. PR #4 açık ve çakışmasız; onay bekliyor.
