@@ -1,0 +1,48 @@
+﻿Kaynak;Yayın / veri;Doğrudan bağlantı
+B1;BLS JOLTS, yıllık çıkarmalar (2021–25);https://www.bls.gov/news.release/jolts.t23.htm
+B2;BLS JOLTS, yıllık oranlar;https://www.bls.gov/news.release/jolts.t24.htm
+B3;BLS JOLTS, 2001–07 (Tablo 6);https://blsmon1.bls.gov/opub/mlr/2014/article/job-openings-continue-to-rise-in-2013.htm
+B4;BLS JOLTS, 2008–13;https://www.bls.gov/news.release/archives/jolts_03112014.htm
+B5;BLS JOLTS, 2014–18;https://www.bls.gov/news.release/archives/jolts_03152019.htm
+B6;BLS JOLTS, 2019;https://www.bls.gov/news.release/archives/jolts_03062024.htm
+B7;BLS JOLTS, 2020;https://www.bls.gov/news.release/archives/jolts_03112025.htm
+B8;BLS JOLTS, Ekim 2026 (öncü);https://www.bls.gov/news.release/archives/jolts_12012026.pdf#page=12
+B9;BLS CPS, işinden olan kişiler;https://www.bls.gov/news.release/archives/disp_08272026.htm
+W1;Dünya Bankası / ILO model, işsizlik;https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS
+W2;Dünya Bankası / ITU, internet kullanımı;https://data.worldbank.org/indicator/IT.NET.USER.ZS
+W3;ILO, World Employment and Social Outlook 2026;https://www.ilo.org/sites/default/files/2026-01/9789220430569_WOW-Trends_2026.pdf#page=26
+W4;ILO, üretken yapay zekâya mesleki maruziyet;https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure
+W5;ITU, Facts and Figures 2026;https://www.itu.int/itu-d/reports/statistics/2026/10/13/ff26-internet-use/
+W6;ILO, pandemi ve çalışma saatleri;https://www.ilo.org/publications/world-employment-and-social-outlook-trends-2021
+E1;Eurostat, işgücü durum geçişleri;https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Labour_market_flow_statistics_in_the_EU
+E2;Eurofound, yeniden yapılandırma duyuruları metodolojisi;https://apps.eurofound.europa.eu/restructuring-events/methodology
+E3;Eurostat, işletmelerde yapay zekâ (2025);https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20251211-2
+H1;ABD Ekonomik Raporu, tarihi işgücü göstergeleri;https://www.govinfo.gov/content/pkg/ERP-2024/pdf/ERP-2024-table22.pdf#page=1
+H2;Federal Reserve, krizlerin tarihçesi;https://www.federalreservehistory.org/essays/federal-reserve-history
+H3;CERN, World Wide Web tarihi;https://home.cern/science/computing/the-birth-of-the-web
+H4;Computer History Museum, Unimate;https://www.computerhistory.org/timeline/1961/
+H5;Computer History Museum, IBM PC;https://www.computerhistory.org/timeline/1981/
+T1;TÜİK, 1923–2013 Tarihi Göstergeler, Tablo 8.4;https://avys.omu.edu.tr/storage/app/public/demetozy/131408/%C4%B0statistik%20G%C3%B6stergeler%20T%C3%BCrkiye%201923-2013.pdf#page=137
+T2;TCMB, TÜİK dönemi işsizlik serisi 2000–09;https://tcmb.gov.tr/wps/wcm/connect/23113b02-62b4-4147-bec7-6ad3569912fd/Bulten_Turkce17.pdf?MOD=AJPERES#page=4
+T3;TÜİK, 2025 İşgücü İstatistikleri;https://veriportali.tuik.gov.tr/tr/press/57996
+T4;TÜİK, 2026 3. çeyrek İşgücü İstatistikleri;https://veriportali.tuik.gov.tr/tr/press/57994
+T5;TÜİK, 2026 işletmelerde yapay zekâ;https://veriportali.tuik.gov.tr/tr/press/62066
+T6;TÜİK, 2025 işletmelerde yapay zekâ;https://veriportali.tuik.gov.tr/tr/press/57945
+T7;TÜİK, 2026 hanehalkı bilişim;https://veriportali.tuik.gov.tr/tr/press/58006
+T8;TÜİK, 2026 girişimlerde bilişim ve bulut;https://veriportali.tuik.gov.tr/tr/press/58021
+T9;İŞKUR, Nisan 2025 bülteni (kümülatif);https://media.iskur.gov.tr/105288/04_nisan-2025-bulten.pdf#page=1
+T10;SGK, çıkış kodu 29 açıklaması;https://www.sgk.gov.tr/Download/DownloadFile?d=257b6b45-c272-4e30-9e96-5a51d7797944&f=905571ce-e9ec-4165-846f-a2dc63ccdd00.pdf
+T11;TBB, banka çalışan ve şube sayıları;https://www.tbb.org.tr/sites/default/files/raporlar/54703/ekler/banka-calisan-ve-sube-sayilari-aralik-2025.pdf#page=5
+T12;TBB, dijital bankacılık, Eylül 2026;https://www.tbb.org.tr/download/node/55008/field_raporlar_ekler/310926#page=2
+T13;Ticaret Bakanlığı / ETBİS, 2025 e-ticaret;https://ticaret.gov.tr/data/6a02f2c7269de183c0b98bc4/T%C3%BCrkiye%27de%20E-Ticaretin%20G%C3%B6r%C3%BCn%C3%BCm%C3%BC%20Raporu%202025.pdf#page=20
+T14;TÜİK, Ekim 2026 aylık işgücü;https://veriportali.tuik.gov.tr/tr/press/57989
+R1;"Autor, Levy ve Murnane; bilgisayarlaşma ve görevler";https://www.nber.org/papers/w8337
+R2;"Acemoglu ve Restrepo; sanayi robotu ve yerel istihdam";https://doi.org/10.1086/705716
+R3;"Brynjolfsson vd.; çağrı merkezinde üretken yapay zekâ";https://academic.oup.com/qje/article/140/2/889/7990658
+R4;"Acemoglu, Koster ve Ozgen; Hollanda’da robotlar ve işgücü";https://www.nber.org/papers/w31009
+R5;IFR, World Robotics 2026, sanayi robotu;https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Industrial_Robots.pdf
+A1;Avustralya ABS, Job Mobility, Grafik 17;https://www.abs.gov.au/statistics/labour/jobs/job-mobility/latest-release#retrenchments
+C1;Statistics Canada, kalıcı çıkarmalar, 25–64 yaş;https://www150.statcan.gc.ca/n1/daily-quotidien/200623/cg-a001-eng.htm
+S1;Singapur MOM, retrenchment istatistikleri;https://stats.mom.gov.sg/statistics/retrenchment/
+T15;SGK, işten ayrılış nedenleri;https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html
+T16;TÜİK, HİA mikro veri sözlüğü;https://www.tuik.gov.tr/media/microdata/pdf/isgucu.pdf#page=20
