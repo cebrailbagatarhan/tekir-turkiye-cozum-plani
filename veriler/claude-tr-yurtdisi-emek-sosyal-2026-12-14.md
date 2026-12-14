@@ -36,7 +36,7 @@ Depoda zaten olan asgari ücret, kayıt dışılık, yoksulluk, NEET, internet k
 
 ## Öne çıkanlar
 
-1. **Çocuklu hanede emek vergisi OECD'nin en yükseği.** 2025'te Türkiye'de tek gelirli, iki çocuklu evli bir çalışanın işverene maliyetinin %40,3'ü vergi ve primlere gidiyor. Bu oran 39 ülke arasında birinci; OECD ortalaması %26,2, Polonya'da %14,2. Türkiye'de bu oran bekâr çalışanınkiyle aynı, çünkü vergi sisteminde çocuk için indirim ya da nakdi yardım yok. Bekâr ortalama ücretlide vergi takozu %40,3 (OECD %35,1), düşük ücretlide (ortalamanın %67'si) %36,4 (OECD %31,3). İşveren prim oranı %18,5, OECD ortalaması %16,6.
+1. **Çocuklu hanede emek vergisi OECD'nin en yükseği.** 2025'te Türkiye'de tek gelirli, iki çocuklu evli bir çalışanın işverene maliyetinin %40,3'ü vergi ve primlere gidiyor. Bu oran 39 ülke arasında birinci; OECD ortalaması %26,2, Polonya'da %14,2. OECD’nin örnek hanesi ve vergi-yarar modeli için bu oran bekâr çalışanınkiyle aynı; bu, tüm aile desteklerinin yokluğunu göstermez. Bekâr ortalama ücretlide vergi takozu %40,3 (OECD %35,1), düşük ücretlide (ortalamanın %67'si) %36,4 (OECD %31,3). İşveren prim oranı %18,5, OECD ortalaması %16,6.
 2. **Ölümlü iş kazası oranı akranların 4 ila 6,5 katı.** 2024'te Türkiye'de 100.000 ücretli başına 11,5 ölümlü iş kazası kaydedildi. Bu oran Polonya'da 1,8, Macaristan'da 1,9, Romanya'da 2,8. İnşaatta oran 23,7 (2023), Polonya'da 5,6. Türkiye'nin oranı 2023'teki 8,4'ten 2024'te 11,5'e çıktı. ILO, Türkiye'nin 2021 ve sonrası satırlarında referans grubu olarak "ücretliler" notunu düşüyor; 2020 öncesiyle karşılaştırırken bu payda farkı akılda tutulmalı. 2024 artışının SGK İstatistik Yıllığı'yla teyit edilmesi önerilir.
 3. **Sosyal koruma ince, emekli aylığı cömert.** Kamu sosyal harcaması GSYH'nin %10,4'ü (2024). OECD ortalaması %21,2; 2024 verisi olan 24 OECD ülkesi arasında en düşük oran Türkiye'de. Kapsam da dar:
    - İşsizlerin yalnız %2,5'i işsizlik ödeneği alıyor (2022). Bu oran Polonya'da %31, Macaristan'da %21.
@@ -53,7 +53,7 @@ Depoda zaten olan asgari ücret, kayıt dışılık, yoksulluk, NEET, internet k
 
 ## Notlar
 
-- **Durum (`status`) sütunu:** ILO'nun `M` (model tabanlı uzatma) ve `I` (atama) bayraklı değerleri, Eurostat'ın `e` bayraklı değerleri "kurum tahmini" olarak işaretlendi. Diğerleri "gerçekleşme". ILO kaynak ve kapsam notları `note` sütununa açık metin olarak yazıldı.
+- **Durum (`status`) sütunu:** ILO'nun `M` (model tabanlı uzatma) ve `I` (atama) bayraklı değerleri, Eurostat'ın `e` bayraklı değerleri "kurum tahmini" olarak işaretlendi. OECD’nin emekli aylığı yerine koyma oranları da model hesabı olarak "kurum tahmini" diye işaretlendi. ILO kaynak ve kapsam notları `note` sütununa açık metin olarak yazıldı.
 - **Güney Afrika iş kazası verisi alınmadı.** ILOSTAT'taki değerler 100.000 çalışan başına 500-900 aralığında. Birim tutarsız göründüğü için pakete girmedi. Meksika'nın çok düşük oranları (inşaatta 0,7) muhtemelen yalnız sigortalı işçileri kapsamasından kaynaklanıyor.
 - **Sendika ve toplu sözleşme serileri iki kaynaktan geliyor.** OECD üyeleri için OECD/AIAS ICTWSS (daha güncel, 2024'e kadar), OECD üyesi olmayan BR, RO, ID ve ZA için ILOSTAT kullanıldı. İki seri aynı ICTWSS kaynağına dayanıyor ama güncelleme tarihleri farklı.
 - **Yerine koyma oranı mevcut emeklilerin aylığı değil.** Bu oran, bugün işe girip tam kariyer çalışacak bir kişi için yürürlükteki kurallarla yapılan bir model hesabı. Türkiye için 2024 parametreleri kullanılmış.
