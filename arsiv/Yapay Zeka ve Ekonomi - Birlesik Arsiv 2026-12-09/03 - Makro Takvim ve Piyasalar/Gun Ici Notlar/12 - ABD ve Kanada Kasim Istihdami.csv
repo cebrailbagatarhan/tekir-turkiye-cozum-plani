@@ -1,0 +1,20 @@
+﻿Ülke,Gösterge,Dönem,Birim,Gerçekleşme,Tahmin,Önceki yayımlanan,Fark,Tür,Kurum,Kaynak,Not
+ABD,"Tarım dışı istihdam, aylık değişim",2026-11,bin kişi,-6,,,,Gerçekleşme,BLS,https://www.bls.gov/news.release/empsit.nr0.htm,
+ABD,İşsizlik oranı,2026-11,%,4.0,,,,Gerçekleşme,BLS,https://www.bls.gov/news.release/empsit.nr0.htm,
+ABD,"Ortalama saatlik kazanç, aylık değişim",2026-11,%,0.2,,,,Gerçekleşme,BLS,https://www.bls.gov/news.release/empsit.nr0.htm,
+ABD,"Ortalama saatlik kazanç, yıllık değişim",2026-11,%,3.0,,,,Gerçekleşme,BLS,https://www.bls.gov/news.release/empsit.nr0.htm,
+ABD,Ortalama saatlik kazanç,2026-11,USD,38.1,,,,Gerçekleşme,BLS,https://www.bls.gov/news.release/empsit.nr0.htm,
+ABD,Tarım dışı istihdam revizyonu,2026-09,bin kişi,3,,60,-57,Revizyon,BLS,https://www.bls.gov/news.release/empsit.nr0.htm,
+ABD,Tarım dışı istihdam revizyonu,2026-10,bin kişi,144,,165,-21,Revizyon,BLS,https://www.bls.gov/news.release/empsit.nr0.htm,
+ABD,Tarım dışı istihdam revizyonu,2026-09/10,bin kişi,147,,225,-78,Revizyon,BLS,https://www.bls.gov/news.release/empsit.nr0.htm,
+ABD,"Tarım dışı istihdam, aylık değişim",2026-11,bin kişi,-6,75,,-81,Tahmin karşılaştırması,MUFG,https://www.mufgresearch.com/macro/us-labor-update-december-3-2026/, Gerçekleşme: https://www.bls.gov/news.release/empsit.nr0.htm
+ABD,"Tarım dışı istihdam, aylık değişim",2026-11,bin kişi,-6,80,,-86,Tahmin karşılaştırması,Wells Fargo,https://externalcontent.blob.core.windows.net/pdfs/pdfs/WellsFargo25112026.pdf, Gerçekleşme: https://www.bls.gov/news.release/empsit.nr0.htm
+ABD,"Tarım dışı istihdam, aylık değişim",2026-11,bin kişi,-6,90,,-96,Tahmin karşılaştırması,Bloomberg medyanı,https://www.mufgresearch.com/macro/us-labor-update-december-3-2026/,MUFG raporunda aktarılan piyasa medyanı; banka tahmini değil. Gerçekleşme: https://www.bls.gov/news.release/empsit.nr0.htm
+Kanada,"İstihdam, aylık değişim",2026-11,bin kişi,24,,,,Gerçekleşme,Statistics Canada,https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm,
+Kanada,İşsizlik oranı,2026-11,%,6.4,,,,Gerçekleşme,Statistics Canada,https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm,
+Kanada,"İşsizlik oranı, aylık değişim",2026-11,yüzde puan,-0.3,,,,Gerçekleşme,Statistics Canada,https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm,
+Kanada,İstihdam oranı,2026-11,%,60.5,,,,Gerçekleşme,Statistics Canada,https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm,
+Kanada,"Tam zamanlı istihdam, aylık değişim",2026-11,bin kişi,47,,,,Gerçekleşme,Statistics Canada,https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm,
+Kanada,"Yarı zamanlı istihdam, aylık değişim",2026-11,bin kişi,-23,,,,Gerçekleşme,Statistics Canada,https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm,
+Kanada,"Ortalama saatlik ücret, yıllık değişim",2026-11,%,2.4,,,,Gerçekleşme,Statistics Canada,https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm,Mevsimsellikten arındırılmamış
+Kanada,Ortalama saatlik ücret,2026-11,CAD,37.88,,,,Gerçekleşme,Statistics Canada,https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm,Mevsimsellikten arındırılmamış

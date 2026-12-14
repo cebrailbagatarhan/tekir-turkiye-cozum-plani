@@ -1,0 +1,234 @@
+﻿Kod;Coğrafya;Dönem;Gösterge;Değer;Birim;Kapsam / sınır
+BA;Almanya;2024;Ücretli istihdamdan kayıtlı işsizliğe;2369;bin geçiş;"Çıraklar ayrı; doğrudan fesih değildir."
+BA;Almanya;2024;Kayıtlı işsizlikten ücretli istihdama;1838;bin geçiş;Kayıtlı işsizlerle sınırlı.
+BA;Almanya;2025;Ücretli istihdamdan kayıtlı işsizliğe;2470;bin geçiş;"Çıraklar ayrı; doğrudan fesih değildir."
+BA;Almanya;2025;Kayıtlı işsizlikten ücretli istihdama;1926;bin geçiş;Kayıtlı işsizlerle sınırlı.
+BA;Almanya;2025;Çıraklar dahil işten kayıtlı işsizliğe;2637;bin geçiş;Neden ayrıştırılmaz.
+BA;Almanya;2025;Aylık ortalama işten kayıtlı işsizliğe oran;0.59;%;Sosyal sigortalılar, çıraklar dahil, öncü.
+KR;Güney Kore;2024 Ç1;Daralma/kapanma sonucu azalan ücretli pozisyon;2175;bin pozisyon;"Geçen yılın aynı çeyreğiyle karşılaştırma; çeyrekler toplanmaz."
+KR;Güney Kore;2024 Ç2;Daralma/kapanma sonucu azalan ücretli pozisyon;2199;bin pozisyon;"Geçen yılın aynı çeyreğiyle karşılaştırma; çeyrekler toplanmaz."
+KR;Güney Kore;2024 Ç3;Daralma/kapanma sonucu azalan ücretli pozisyon;2229;bin pozisyon;"Geçen yılın aynı çeyreğiyle karşılaştırma; çeyrekler toplanmaz."
+KR;Güney Kore;2024 Ç4;Daralma/kapanma sonucu azalan ücretli pozisyon;2292;bin pozisyon;"Geçen yılın aynı çeyreğiyle karşılaştırma; çeyrekler toplanmaz."
+KR;Güney Kore;2025 Ç1;Daralma/kapanma sonucu azalan ücretli pozisyon;2197;bin pozisyon;"Geçen yılın aynı çeyreğiyle karşılaştırma; çeyrekler toplanmaz."
+KR;Güney Kore;2025 Ç1;Açılış/genişlemede yaratılan ücretli pozisyon;2212;bin pozisyon;Geçen yılın aynı çeyreğine göre.
+KR;Güney Kore;2025 Ç1;Personeli değişen ücretli pozisyon;3254;bin pozisyon;İşin ortadan kalktığı anlamına gelmez.
+JP;Japonya;2025;İşletme gerekçeli ayrılış oranı;0.4;% başlangıç bordrosu;5+ düzenli çalışanlı işyerleri, 16 ana sektör. Geniş tanım görevlendirme dönüşlerini içerir.
+JP;Japonya;2025;İşletme gerekçeli ayrılış payı;2.7;% ayrılış;5+ düzenli çalışanlı işyerleri, 16 ana sektör. Geniş tanım görevlendirme dönüşlerini içerir.
+JP;Japonya;2025;Geniş işveren tarafı ayrılış oranı;0.9;% başlangıç bordrosu;5+ düzenli çalışanlı işyerleri, 16 ana sektör. Geniş tanım görevlendirme dönüşlerini içerir.
+JP;Japonya;2025;Geniş işveren tarafı ayrılış payı;6.5;% ayrılış;5+ düzenli çalışanlı işyerleri, 16 ana sektör. Geniş tanım görevlendirme dönüşlerini içerir.
+JP;Japonya;2025;Tüm ayrılışlar;7052.6;bin ayrılış;5+ düzenli çalışanlı işyerleri, 16 ana sektör. Geniş tanım görevlendirme dönüşlerini içerir.
+JL;Japonya;2015;Önceki işten işletme gerekçesiyle ayrılmış işsiz;410;bin kişi;"Yıllık ortalama işsiz stoku; yıl içinde feshedilen kişi akımı değildir."
+JL;Japonya;2016;Önceki işten işletme gerekçesiyle ayrılmış işsiz;360;bin kişi;"Yıllık ortalama işsiz stoku; yıl içinde feshedilen kişi akımı değildir."
+JL;Japonya;2017;Önceki işten işletme gerekçesiyle ayrılmış işsiz;300;bin kişi;"Yıllık ortalama işsiz stoku; yıl içinde feshedilen kişi akımı değildir."
+JL;Japonya;2018;Önceki işten işletme gerekçesiyle ayrılmış işsiz;220;bin kişi;"Yıllık ortalama işsiz stoku; yıl içinde feshedilen kişi akımı değildir."
+JL;Japonya;2019;Önceki işten işletme gerekçesiyle ayrılmış işsiz;210;bin kişi;"Yıllık ortalama işsiz stoku; yıl içinde feshedilen kişi akımı değildir."
+JL;Japonya;2020;Önceki işten işletme gerekçesiyle ayrılmış işsiz;350;bin kişi;"Yıllık ortalama işsiz stoku; yıl içinde feshedilen kişi akımı değildir."
+JL;Japonya;2021;Önceki işten işletme gerekçesiyle ayrılmış işsiz;360;bin kişi;"Yıllık ortalama işsiz stoku; yıl içinde feshedilen kişi akımı değildir."
+JL;Japonya;2022;Önceki işten işletme gerekçesiyle ayrılmış işsiz;290;bin kişi;"Yıllık ortalama işsiz stoku; yıl içinde feshedilen kişi akımı değildir."
+JL;Japonya;2023;Önceki işten işletme gerekçesiyle ayrılmış işsiz;250;bin kişi;"Yıllık ortalama işsiz stoku; yıl içinde feshedilen kişi akımı değildir."
+JL;Japonya;2024;Önceki işten işletme gerekçesiyle ayrılmış işsiz;220;bin kişi;"Yıllık ortalama işsiz stoku; yıl içinde feshedilen kişi akımı değildir."
+JL;Japonya;2025;Önceki işten işletme gerekçesiyle ayrılmış işsiz;220;bin kişi;"Yıllık ortalama işsiz stoku; yıl içinde feshedilen kişi akımı değildir."
+IK;Türkiye;2024;İŞKUR açık iş;2566031;kayıt;İŞKUR kayıt kapsamı.
+IK;Türkiye;2024;İŞKUR aracılığıyla yerleştirme;1453833;kayıt;İlan ve yerleştirme tarihleri aynı kohort olmayabilir.
+IK;Türkiye;2025;İŞKUR açık iş;2435200;kayıt;İŞKUR kayıt kapsamı.
+IK;Türkiye;2025;İŞKUR aracılığıyla yerleştirme;1478405;kayıt;İlan ve yerleştirme tarihleri aynı kohort olmayabilir.
+IK;Türkiye;2025;İmalat açık iş;861486;kayıt;"Mesleki ve sektörel örnek; dolum oranı değildir."
+IK;Türkiye;2025;Çağrı merkezi açık iş;28701;kayıt;"Mesleki ve sektörel örnek; dolum oranı değildir."
+IK;Türkiye;2025;Çağrı merkezi yerleştirme;23984;kayıt;"Mesleki ve sektörel örnek; dolum oranı değildir."
+DK;Danimarka;2023–24;Örneklem çalışanı;25000;yaklaşık kişi;"11 maruz meslek, 7 bin işyeri; linked register; Mart 2026 revizyonu."
+DK;Danimarka;İlk iki yıl;Ücret/saat ortalama etkisi için dışlanan büyüklük;2;%;"Farkların farkı; anlamlı etki bulunmadı ve yaklaşık %2’yi aşan etkiler dışlandı; fesih tahmini değildir."
+WP;Çok şirketli saha deneyi;6 ay;Randomize erişim örneklemi;7137;kişi;"66 kuruluş; bilgi çalışanları."
+WP;Çok şirketli saha deneyi;Deney ikinci yarısı;Kullananlarda e-posta süresi farkı;-2;saat/hafta;"Kullananlara ait yaklaşık bulgu; tüm randomize atananlar için ITT değildir."
+IM;110 ekonomi;Yayın Ekim 2026;Daha fazla YZ maruziyetli mesleklerde göreli ilan talebi;-10;yaklaşık %;"700 milyondan fazla çevrimiçi ilan; tahmin göreli ve gerçekleşen işe giriş değildir."
+FR;Küresel serbest çalışma platformu;ChatGPT sonrası ilk 8 ay;Yazı/kod ilanlarının göreli farkı;-21;%;"Elle yapılan işlere göre; platform içi ilan, tüm istihdam değil."
+FR;Küresel serbest çalışma platformu;Görsel modeller sonrası;Görsel üretim ilanlarının göreli farkı;-17;%;"Tek platform; fiilî işten ayrılış yok."
+CS;Danışmanlık;Deney;Yetenek sınırı içindeki tamamlanan görevler;12.2;% artış;"Randomize saha deneyi; işgücü kadrosu ölçülmedi."
+CS;Danışmanlık;Deney;Yetenek sınırı içindeki hız;25.1;% artış;"Aynı görev seti; işgücü kadrosu ölçülmedi."
+CS;Danışmanlık;Deney;Sınır ötesi problem kontrol grubu doğruluğu;84.5;%;"Yalnız YZ desteği %70,6; YZ ve ön eğitim %60,0."
+PG;P&G;Mayıs–Temmuz 2024;Tek çalışan ve YZ, kalite farkı;0.373;standart sapma;"Tek çalışan ve YZ yok karşılaştırması; örneklem 791; 550 değerlendirilmiş çözüm; kadro sonucu yok."
+K2;Güney Kore;2025 Ç2;Kapanma/daralma nedeniyle azalan ücretli pozisyon;2209;bin pozisyon;Bir yıl önceki aynı çeyreğe göre, kişi sayısı değil, dönemler toplanmaz.
+K2;Güney Kore;2025 Ç2;Açılış/genişlemeyle eklenen ücretli pozisyon;2320;bin pozisyon;Geçen yılın aynı çeyreğine göre.
+K2;Güney Kore;2025 Ç3;Kapanma/daralma nedeniyle azalan ücretli pozisyon;2167;bin pozisyon;Bir yıl önceki aynı çeyreğe göre, kişi sayısı değil, dönemler toplanmaz.
+K2;Güney Kore;2025 Ç3;Açılış/genişlemeyle eklenen ücretli pozisyon;2306;bin pozisyon;Geçen yılın aynı çeyreğine göre.
+K2;Güney Kore;2025 Ç4;Kapanma/daralma nedeniyle azalan ücretli pozisyon;2135;bin pozisyon;Bir yıl önceki aynı çeyreğe göre, kişi sayısı değil, dönemler toplanmaz.
+K2;Güney Kore;2025 Ç4;Açılış/genişlemeyle eklenen ücretli pozisyon;2356;bin pozisyon;Geçen yılın aynı çeyreğine göre.
+K2;Güney Kore;2026 Ç1;Kapanma/daralma nedeniyle azalan ücretli pozisyon;1934;bin pozisyon;Bir yıl önceki aynı çeyreğe göre, kişi sayısı değil, dönemler toplanmaz.
+K2;Güney Kore;2026 Ç1;Açılış/genişlemeyle eklenen ücretli pozisyon;2226;bin pozisyon;Geçen yılın aynı çeyreğine göre.
+K2;Güney Kore;2026 Ç2;Kapanma/daralma nedeniyle azalan ücretli pozisyon;2046;bin pozisyon;Bir yıl önceki aynı çeyreğe göre, kişi sayısı değil, dönemler toplanmaz.
+K2;Güney Kore;2026 Ç2;Açılış/genişlemeyle eklenen ücretli pozisyon;2453;bin pozisyon;Geçen yılın aynı çeyreğine göre.
+BR;Brezilya;2025-01;İşsizlik sigortası başvurusu;671535;başvuru;"Uygunluk ve gecikme etkili; yeni fesih sayısı veya hak kazanma değil."
+BR;Brezilya;2025-02;İşsizlik sigortası başvurusu;656845;başvuru;"Uygunluk ve gecikme etkili; yeni fesih sayısı veya hak kazanma değil."
+BR;Brezilya;2025-03;İşsizlik sigortası başvurusu;671318;başvuru;"Uygunluk ve gecikme etkili; yeni fesih sayısı veya hak kazanma değil."
+BR;Brezilya;2025-04;İşsizlik sigortası başvurusu;671365;başvuru;"Uygunluk ve gecikme etkili; yeni fesih sayısı veya hak kazanma değil."
+BR;Brezilya;2025-05;İşsizlik sigortası başvurusu;652800;başvuru;"Uygunluk ve gecikme etkili; yeni fesih sayısı veya hak kazanma değil."
+BR;Brezilya;2025-06;İşsizlik sigortası başvurusu;612116;başvuru;"Uygunluk ve gecikme etkili; yeni fesih sayısı veya hak kazanma değil."
+BR;Brezilya;2025-07;İşsizlik sigortası başvurusu;647535;başvuru;"Uygunluk ve gecikme etkili; yeni fesih sayısı veya hak kazanma değil."
+BR;Brezilya;2025-08;İşsizlik sigortası başvurusu;613773;başvuru;"Uygunluk ve gecikme etkili; yeni fesih sayısı veya hak kazanma değil."
+BR;Brezilya;2025-09;İşsizlik sigortası başvurusu;648166;başvuru;"Uygunluk ve gecikme etkili; yeni fesih sayısı veya hak kazanma değil."
+BR;Brezilya;2025-10;İşsizlik sigortası başvurusu;666703;başvuru;"Uygunluk ve gecikme etkili; yeni fesih sayısı veya hak kazanma değil."
+BR;Brezilya;2025-11;İşsizlik sigortası başvurusu;599025;başvuru;"Uygunluk ve gecikme etkili; yeni fesih sayısı veya hak kazanma değil."
+BR;Brezilya;2025-12;İşsizlik sigortası başvurusu;622625;başvuru;"Uygunluk ve gecikme etkili; yeni fesih sayısı veya hak kazanma değil."
+BR;Brezilya;2026-01;İşsizlik sigortası başvurusu;654299;başvuru;"Uygunluk ve gecikme etkili; yeni fesih sayısı veya hak kazanma değil."
+BR;Brezilya;2026-02;İşsizlik sigortası başvurusu;638735;başvuru;"Uygunluk ve gecikme etkili; yeni fesih sayısı veya hak kazanma değil."
+BR;Brezilya;2026-03;İşsizlik sigortası başvurusu;753943;başvuru;"Uygunluk ve gecikme etkili; yeni fesih sayısı veya hak kazanma değil."
+BR;Brezilya;2026-04;İşsizlik sigortası başvurusu;699968;başvuru;"Uygunluk ve gecikme etkili; yeni fesih sayısı veya hak kazanma değil."
+BR;Brezilya;2026-05;İşsizlik sigortası başvurusu;651663;başvuru;"Uygunluk ve gecikme etkili; yeni fesih sayısı veya hak kazanma değil."
+BR;Brezilya;2026-06;İşsizlik sigortası başvurusu;647568;başvuru;"Uygunluk ve gecikme etkili; yeni fesih sayısı veya hak kazanma değil."
+BR;Brezilya;2026-07;İşsizlik sigortası başvurusu;674026;başvuru;"Uygunluk ve gecikme etkili; yeni fesih sayısı veya hak kazanma değil."
+BR;Brezilya;2026-08;İşsizlik sigortası başvurusu;650346;başvuru;"Uygunluk ve gecikme etkili; yeni fesih sayısı veya hak kazanma değil."
+BR;Brezilya;2026-09;İşsizlik sigortası başvurusu;546927;başvuru;"Uygunluk ve gecikme etkili; yeni fesih sayısı veya hak kazanma değil."
+BR;Brezilya;2026-10;İşsizlik sigortası başvurusu;659640;başvuru;"Uygunluk ve gecikme etkili; yeni fesih sayısı veya hak kazanma değil."
+IF;Türkiye;2024-01;İşsizlik ödeneği ödeme alan;409395;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2024-01;İşsizlik ödeneği tutarı;2339549;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2024-01;Kısa çalışma ödeneği alan;581;kişi/ay;Fesih değildir.
+IF;Türkiye;2024-02;İşsizlik ödeneği ödeme alan;402105;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2024-02;İşsizlik ödeneği tutarı;2410166;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2024-02;Kısa çalışma ödeneği alan;535;kişi/ay;Fesih değildir.
+IF;Türkiye;2024-03;İşsizlik ödeneği ödeme alan;397801;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2024-03;İşsizlik ödeneği tutarı;2475389;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2024-03;Kısa çalışma ödeneği alan;696;kişi/ay;Fesih değildir.
+IF;Türkiye;2024-04;İşsizlik ödeneği ödeme alan;367472;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2024-04;İşsizlik ödeneği tutarı;2506619;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2024-04;Kısa çalışma ödeneği alan;428;kişi/ay;Fesih değildir.
+IF;Türkiye;2024-05;İşsizlik ödeneği ödeme alan;371901;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2024-05;İşsizlik ödeneği tutarı;2631071;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2024-05;Kısa çalışma ödeneği alan;826;kişi/ay;Fesih değildir.
+IF;Türkiye;2024-06;İşsizlik ödeneği ödeme alan;377053;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2024-06;İşsizlik ödeneği tutarı;2846282;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2024-06;Kısa çalışma ödeneği alan;349;kişi/ay;Fesih değildir.
+IF;Türkiye;2024-07;İşsizlik ödeneği ödeme alan;403134;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2024-07;İşsizlik ödeneği tutarı;3216660;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2024-07;Kısa çalışma ödeneği alan;420;kişi/ay;Fesih değildir.
+IF;Türkiye;2024-08;İşsizlik ödeneği ödeme alan;417933;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2024-08;İşsizlik ödeneği tutarı;3457476;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2024-08;Kısa çalışma ödeneği alan;226;kişi/ay;Fesih değildir.
+IF;Türkiye;2024-09;İşsizlik ödeneği ödeme alan;425550;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2024-09;İşsizlik ödeneği tutarı;3559714;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2024-09;Kısa çalışma ödeneği alan;185;kişi/ay;Fesih değildir.
+IF;Türkiye;2024-10;İşsizlik ödeneği ödeme alan;420904;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2024-10;İşsizlik ödeneği tutarı;3714922;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2024-10;Kısa çalışma ödeneği alan;238;kişi/ay;Fesih değildir.
+IF;Türkiye;2024-11;İşsizlik ödeneği ödeme alan;436455;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2024-11;İşsizlik ödeneği tutarı;3917650;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2024-11;Kısa çalışma ödeneği alan;337;kişi/ay;Fesih değildir.
+IF;Türkiye;2024-12;İşsizlik ödeneği ödeme alan;451529;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2024-12;İşsizlik ödeneği tutarı;4192968;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2024-12;Kısa çalışma ödeneği alan;511;kişi/ay;Fesih değildir.
+IF;Türkiye;2025-01;İşsizlik ödeneği ödeme alan;489671;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2025-01;İşsizlik ödeneği tutarı;5035337;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2025-01;Kısa çalışma ödeneği alan;1004;kişi/ay;Fesih değildir.
+IF;Türkiye;2025-02;İşsizlik ödeneği ödeme alan;487619;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2025-02;İşsizlik ödeneği tutarı;5029301;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2025-02;Kısa çalışma ödeneği alan;1247;kişi/ay;Fesih değildir.
+IF;Türkiye;2025-03;İşsizlik ödeneği ödeme alan;473626;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2025-03;İşsizlik ödeneği tutarı;5082478;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2025-03;Kısa çalışma ödeneği alan;953;kişi/ay;Fesih değildir.
+IF;Türkiye;2025-04;İşsizlik ödeneği ödeme alan;469792;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2025-04;İşsizlik ödeneği tutarı;5118844;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2025-04;Kısa çalışma ödeneği alan;1066;kişi/ay;Fesih değildir.
+IF;Türkiye;2025-05;İşsizlik ödeneği ödeme alan;457244;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2025-05;İşsizlik ödeneği tutarı;5050315;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2025-05;Kısa çalışma ödeneği alan;977;kişi/ay;Fesih değildir.
+IF;Türkiye;2025-06;İşsizlik ödeneği ödeme alan;456048;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2025-06;İşsizlik ödeneği tutarı;5163884;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2025-06;Kısa çalışma ödeneği alan;708;kişi/ay;Fesih değildir.
+IF;Türkiye;2025-07;İşsizlik ödeneği ödeme alan;480602;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2025-07;İşsizlik ödeneği tutarı;5663664;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2025-07;Kısa çalışma ödeneği alan;636;kişi/ay;Fesih değildir.
+IF;Türkiye;2025-08;İşsizlik ödeneği ödeme alan;495408;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2025-08;İşsizlik ödeneği tutarı;5937243;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2025-08;Kısa çalışma ödeneği alan;640;kişi/ay;Fesih değildir.
+IF;Türkiye;2025-09;İşsizlik ödeneği ödeme alan;485419;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2025-09;İşsizlik ödeneği tutarı;5937324;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2025-09;Kısa çalışma ödeneği alan;692;kişi/ay;Fesih değildir.
+IF;Türkiye;2025-10;İşsizlik ödeneği ödeme alan;481226;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2025-10;İşsizlik ödeneği tutarı;6018665;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2025-10;Kısa çalışma ödeneği alan;856;kişi/ay;Fesih değildir.
+IF;Türkiye;2025-11;İşsizlik ödeneği ödeme alan;502425;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2025-11;İşsizlik ödeneği tutarı;6317223;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2025-11;Kısa çalışma ödeneği alan;463;kişi/ay;Fesih değildir.
+IF;Türkiye;2025-12;İşsizlik ödeneği ödeme alan;513724;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2025-12;İşsizlik ödeneği tutarı;6659794;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2025-12;Kısa çalışma ödeneği alan;425;kişi/ay;Fesih değildir.
+IF;Türkiye;2026-01;İşsizlik ödeneği ödeme alan;553497;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2026-01;İşsizlik ödeneği tutarı;7831538;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2026-01;Kısa çalışma ödeneği alan;249;kişi/ay;Fesih değildir.
+IF;Türkiye;2026-02;İşsizlik ödeneği ödeme alan;540301;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2026-02;İşsizlik ödeneği tutarı;7681297;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2026-02;Kısa çalışma ödeneği alan;79;kişi/ay;Fesih değildir.
+IF;Türkiye;2026-03;İşsizlik ödeneği ödeme alan;526086;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2026-03;İşsizlik ödeneği tutarı;7668743;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2026-03;Kısa çalışma ödeneği alan;764;kişi/ay;Fesih değildir.
+IF;Türkiye;2026-04;İşsizlik ödeneği ödeme alan;502369;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2026-04;İşsizlik ödeneği tutarı;7331182;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2026-04;Kısa çalışma ödeneği alan;758;kişi/ay;Fesih değildir.
+IF;Türkiye;2026-05;İşsizlik ödeneği ödeme alan;480436;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2026-05;İşsizlik ödeneği tutarı;7187711;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2026-05;Kısa çalışma ödeneği alan;824;kişi/ay;Fesih değildir.
+IF;Türkiye;2026-06;İşsizlik ödeneği ödeme alan;460501;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2026-06;İşsizlik ödeneği tutarı;6883617;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2026-06;Kısa çalışma ödeneği alan;824;kişi/ay;Fesih değildir.
+IF;Türkiye;2026-07;İşsizlik ödeneği ödeme alan;486118;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2026-07;İşsizlik ödeneği tutarı;7484254;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2026-07;Kısa çalışma ödeneği alan;145;kişi/ay;Fesih değildir.
+IF;Türkiye;2026-08;İşsizlik ödeneği ödeme alan;492169;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2026-08;İşsizlik ödeneği tutarı;7738359;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2026-08;Kısa çalışma ödeneği alan;211;kişi/ay;Fesih değildir.
+IF;Türkiye;2026-09;İşsizlik ödeneği ödeme alan;484949;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2026-09;İşsizlik ödeneği tutarı;7693477;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2026-09;Kısa çalışma ödeneği alan;89;kişi/ay;"Öncü; işten ayrılık değildir."
+IF;Türkiye;2026-10;İşsizlik ödeneği ödeme alan;490989;kişi/ay;"Devam eden ödemeler dahil; yıllar içinde tekilleştirilmez."
+IF;Türkiye;2026-10;İşsizlik ödeneği tutarı;8003319;bin nominal TL;Enflasyon düzeltmesi yok.
+IF;Türkiye;2026-10;Kısa çalışma ödeneği alan;94;kişi/ay;"Öncü; işten ayrılık değildir."
+IF;Türkiye;2002-03–2026-10;Kümülatif işsizlik ödeneği başvuruları;24117056;başvuru;Tekil çalışan veya doğrudan fesih değil.
+IF;Türkiye;2002-03–2026-10;Kümülatif işsizlik ödeneğine hak kazanan;12817309;hak kazanma;"Yasal uygunluk; gerçek fesih kapsamı farklı."
+BF;Fransa;2026-03 / 2022-11;Kalıcı sözleşmeli işe giriş, en çok maruz;-28;% değişim;"21–29 yaş; idari kayıtların betimsel karşılaştırması; sona erme fesih değildir."
+BF;Fransa;2026-03 / 2022-11;Kalıcı sözleşmeli işe giriş, en az maruz;-8;% değişim;"21–29 yaş; idari kayıtların betimsel karşılaştırması; sona erme fesih değildir."
+BF;Fransa;2026-03 / 2022-11;Kalıcı sözleşme sona erme, en çok maruz;-23;% değişim;"21–29 yaş; idari kayıtların betimsel karşılaştırması; sona erme fesih değildir."
+BF;Fransa;2026-03 / 2022-11;Kalıcı sözleşme sona erme, en az maruz;-6;% değişim;"21–29 yaş; idari kayıtların betimsel karşılaştırması; sona erme fesih değildir."
+H1;ABD;2024-11 / 2025-01;Nabla ile not yazma süresi;-9.5;%;"238 hekim, 14 branş; 95% GA −17,2 ile −1,8; DAX etkisi belirgin değil; kadro ölçülmedi."
+H2;ABD;24 hafta;Klinik notlarda süre farkı;-0.36;saat/gün;"66 klinisyen randomize; %95 GA −0,55 ile −0,17; kadro ölçülmedi."
+AF;Afrika (DHS örneklemi);Tarihsel kablo açılışları;İstihdam olasılığı;4.6;yüzde puan;"Standart hata 1,4; farklı örneklemler toplanmaz."
+AF;Afrika (Afrobarometer);Tarihsel kablo açılışları;İstihdam olasılığı;7.7;yüzde puan;Standart hata 3,7.
+AF;Güney Afrika (QLFS);2008 Ç1 – 2010 Ç2;İstihdam olasılığı;2.2;yüzde puan;"Standart hata 0,8; üretken YZ çalışması değil."
+SW;Çok şirketli;Saha deneyi;Aracı kullanımına yönlendirilenlerde tamamlanan iş;26.08;%;"4.867 yazılım çalışanı; 3 firma; IV, SH %10,3; kadro değil."
+IM;110 ekonomi;ChatGPT sonrası / pooled;Göreli ilan talebi katsayısı;-6.01;100 × log puan;"Tablo 1a, sütun 3; SH 1,01; yaklaşık −%5,8; dinamik son etki ≈−%10."
+WFH;ABD, BK, Kanada, Avustralya;2017–25;Erken kariyer işe giriş payı birlikte model;Belirgin değil;nitel;"Uzaktan çalışma birlikte kontrol edildiğinde YZ katsayısı zayıflıyor; nedensel değil."
+NO;Norveç;2026 şubatına kadar;Maruziyet beşte birinde genç istihdam farkı;Belirsiz;nitel;Özel istihdam kayıtlarında kesin sıfır veya ulusal fesih sayısı çıkarılamaz.
+TC;Türkiye;2024-06 kohortu / 2025-05;4A Mayıs istihdamı sonrası Haziran’da kayıt yok;835;bin kişi;"SGK 4A: Mayıs kayıtlı, Haziran kayıt yok. Fesih nedeni yok; 4A dışına geçiş ve emeklilik mümkün."
+TC;Türkiye;2024-06 kohortu / 2025-05;Temmuz’da 4A’ya geri dönen;191;bin kişi;"SGK 4A: Mayıs kayıtlı, Haziran kayıt yok. Fesih nedeni yok; 4A dışına geçiş ve emeklilik mümkün."
+TC;Türkiye;2024-06 kohortu / 2025-05;12 ay içinde 4A’ya dönen;563;bin kişi;"SGK 4A: Mayıs kayıtlı, Haziran kayıt yok. Fesih nedeni yok; 4A dışına geçiş ve emeklilik mümkün."
+TC;Türkiye;2024-06 kohortu / 2025-05;İmalat 4A ayrılış kohortu;172;bin kişi;"SGK 4A: Mayıs kayıtlı, Haziran kayıt yok. Fesih nedeni yok; 4A dışına geçiş ve emeklilik mümkün."
+TC;Türkiye;2024-06 kohortu / 2025-05;İmalat kohortundan 4A’ya dönen;117;bin kişi;"SGK 4A: Mayıs kayıtlı, Haziran kayıt yok. Fesih nedeni yok; 4A dışına geçiş ve emeklilik mümkün."
+TC;Türkiye;2024-06 kohortu / 2025-05;İlk imalat alt sektörüne dönen;47;bin kişi;"SGK 4A: Mayıs kayıtlı, Haziran kayıt yok. Fesih nedeni yok; 4A dışına geçiş ve emeklilik mümkün."
+TC;Türkiye;2024-06 kohortu / 2025-05;Farklı alt sektör veya ana sektöre geçen;70;bin kişi;"SGK 4A: Mayıs kayıtlı, Haziran kayıt yok. Fesih nedeni yok; 4A dışına geçiş ve emeklilik mümkün."
+TC;Türkiye;2024-06 kohortu / 2025-05;Hizmetlere geçen;34;bin kişi;"SGK 4A: Mayıs kayıtlı, Haziran kayıt yok. Fesih nedeni yok; 4A dışına geçiş ve emeklilik mümkün."
+TC;Türkiye;2024-06 kohortu / 2025-05;Başka imalat alt sektörüne geçen;23;bin kişi;"SGK 4A: Mayıs kayıtlı, Haziran kayıt yok. Fesih nedeni yok; 4A dışına geçiş ve emeklilik mümkün."
+TC;Türkiye;2024-06 kohortu / 2025-05;İnşaata geçen;10;bin kişi;"SGK 4A: Mayıs kayıtlı, Haziran kayıt yok. Fesih nedeni yok; 4A dışına geçiş ve emeklilik mümkün."
+TC;Türkiye;2018-05;12 ay içinde yeniden 4A istihdam;63;%;"TCMB kohort karşılaştırması; işten çıkarma oranı değildir."
+TC;Türkiye;2023-12 / 2024-01;12 ay içinde yeniden 4A istihdam;68;%;"TCMB kohort karşılaştırması; işten çıkarma oranı değildir."
+TC;Türkiye;2024-06;12 ay içinde yeniden 4A istihdam;67;%;"TCMB kohort karşılaştırması; işten çıkarma oranı değildir."
+F25;Türkiye;2023-01;İşsizlik ödeneği ödeme alan;460945;kişi/ay;"Aylık ödemesi sürenler dahil; tam yıl benzersiz kişi toplamı değil."
+F25;Türkiye;2023-02;İşsizlik ödeneği ödeme alan;445997;kişi/ay;"Aylık ödemesi sürenler dahil; tam yıl benzersiz kişi toplamı değil."
+F25;Türkiye;2023-03;İşsizlik ödeneği ödeme alan;435664;kişi/ay;"Aylık ödemesi sürenler dahil; tam yıl benzersiz kişi toplamı değil."
+F25;Türkiye;2023-04;İşsizlik ödeneği ödeme alan;392498;kişi/ay;"Aylık ödemesi sürenler dahil; tam yıl benzersiz kişi toplamı değil."
+F25;Türkiye;2023-05;İşsizlik ödeneği ödeme alan;361551;kişi/ay;"Aylık ödemesi sürenler dahil; tam yıl benzersiz kişi toplamı değil."
+F25;Türkiye;2023-06;İşsizlik ödeneği ödeme alan;334627;kişi/ay;"Aylık ödemesi sürenler dahil; tam yıl benzersiz kişi toplamı değil."
+F25;Türkiye;2023-07;İşsizlik ödeneği ödeme alan;367462;kişi/ay;"Aylık ödemesi sürenler dahil; tam yıl benzersiz kişi toplamı değil."
+F25;Türkiye;2023-08;İşsizlik ödeneği ödeme alan;375012;kişi/ay;"Aylık ödemesi sürenler dahil; tam yıl benzersiz kişi toplamı değil."
+F25;Türkiye;2023-09;İşsizlik ödeneği ödeme alan;377581;kişi/ay;"Aylık ödemesi sürenler dahil; tam yıl benzersiz kişi toplamı değil."
+F25;Türkiye;2023-10;İşsizlik ödeneği ödeme alan;360284;kişi/ay;"Aylık ödemesi sürenler dahil; tam yıl benzersiz kişi toplamı değil."
+F25;Türkiye;2023-11;İşsizlik ödeneği ödeme alan;370193;kişi/ay;"Aylık ödemesi sürenler dahil; tam yıl benzersiz kişi toplamı değil."
+F25;Türkiye;2023-12;İşsizlik ödeneği ödeme alan;382258;kişi/ay;"Aylık ödemesi sürenler dahil; tam yıl benzersiz kişi toplamı değil."
+F25;Türkiye;2002-03–2025-12;Kümülatif işsizlik ödeneği başvuruları;22592053;başvuru;Bülten vintajı.
+F25;Türkiye;2002-03–2025-12;Kümülatif işsizlik ödeneğine hak kazanan;12100457;hak kazanma;Bülten vintajı.
+CB;ABD;2025-11 / 2026-01;Kullanan firmalarda net çalışan yok etkisi;95.7;% firma;"Firma ağırlıklı BTC/BTOS öz beyanı; işçi başına veya fesih oranı değil."
+CB;ABD;2025-11 / 2026-01;Kullanan firmalarda net çalışan azalışı;2;% firma;"Firma ağırlıklı BTC/BTOS öz beyanı; işçi başına veya fesih oranı değil."
+CB;ABD;2025-11 / 2026-01;Kullanan firmalarda net çalışan artışı;2.3;% firma;"Firma ağırlıklı BTC/BTOS öz beyanı; işçi başına veya fesih oranı değil."
+DN;Danimarka;2023–25;İlk benimseyenlerde 2 yıl sonra göreli tam zaman eşdeğer istihdam;-6;yaklaşık %;"Eşlenik kayıtlar; erken benimseyen, etkiler küçük işyerlerinde; ulusal fesih toplamı değil."
+DN;Danimarka;2023–25;2025 sonunda göreli tam zaman eşdeğer istihdam;-11;yaklaşık %;"Eşlenik kayıtlar; erken benimseyen, etkiler küçük işyerlerinde; ulusal fesih toplamı değil."
+DN;Danimarka;2023–25;YZ maruz mesleklerde işe alımın eğilim farkı;-25;yaklaşık %;"Eşlenik kayıtlar; erken benimseyen, etkiler küçük işyerlerinde; ulusal fesih toplamı değil."
+DN;Danimarka;2023–25;Diğer mesleklerde işe alımın eğilim farkı;-7;yaklaşık %;"Eşlenik kayıtlar; erken benimseyen, etkiler küçük işyerlerinde; ulusal fesih toplamı değil."
+NS;41 ülke;2026-03;Genç kıdem payı, göreli değişim;-1.9;yüzde puan;"Çokuluslu yabancı iştirakleri; genç istihdam tahmini belirsiz; göreli pay düşüşü fesih değildir."
+NS;41 ülke;2026-03;Deneyimli istihdam, göreli değişim;6.7;%;"Çokuluslu yabancı iştirakleri; genç istihdam tahmini belirsiz; göreli pay düşüşü fesih değildir."
+NS;41 ülke;2026-03;Genç kıdemli istihdam, göreli değişim;-2.5;%;"Çokuluslu yabancı iştirakleri; genç istihdam tahmini belirsiz; göreli pay düşüşü fesih değildir."
