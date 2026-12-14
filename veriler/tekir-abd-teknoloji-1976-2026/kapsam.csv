@@ -1,0 +1,25 @@
+series_id,indicator,program,unit,seasonal_adjustment,first,last,n,internal_missing_count,internal_missing_months,aggregation,source_url
+CES0000000001,Tarım dışı toplam bordro,CES,bin iş,SA,1976-01,2026-11,611,0,,ort,https://data.bls.gov/timeseries/CES0000000001
+CES5000000001,Bilgi sektörü (51),CES,bin iş,SA,1976-01,2026-11,611,0,,ort,https://data.bls.gov/timeseries/CES5000000001
+CES5051320001,Yazılım yayıncıları (5132),CES,bin iş,SA,1990-01,2026-10,442,0,,ort,https://data.bls.gov/timeseries/CES5051320001
+CES5051800001,"Veri işleme, barındırma ve altyapı (518)",CES,bin iş,SA,1990-01,2026-11,443,0,,ort,https://data.bls.gov/timeseries/CES5051800001
+CES5051900001,Web ve diğer bilgi hizmetleri (519),CES,bin iş,SA,1990-01,2026-11,443,0,,ort,https://data.bls.gov/timeseries/CES5051900001
+CES5051700001,Telekomünikasyon (517),CES,bin iş,SA,1990-01,2026-11,443,0,,ort,https://data.bls.gov/timeseries/CES5051700001
+CES6054150001,Bilgisayar sistem tasarımı (5415),CES,bin iş,SA,1990-01,2026-11,443,0,,ort,https://data.bls.gov/timeseries/CES6054150001
+CES3133400001,Bilgisayar ve elektronik imalatı (334),CES,bin iş,SA,1990-01,2026-11,443,0,,ort,https://data.bls.gov/timeseries/CES3133400001
+CES3133410001,Bilgisayar ve çevre birimleri (3341),CES,bin iş,SA,1990-01,2026-11,443,0,,ort,https://data.bls.gov/timeseries/CES3133410001
+CES3133440001,Yarı iletken ve diğer elektronik bileşenler (3344),CES,bin iş,SA,1985-01,2026-11,503,0,,ort,https://data.bls.gov/timeseries/CES3133440001
+LNS14000000,ABD işsizlik oranı,CPS,%,SA,1976-01,2026-11,610,1,2025-10,ort,https://data.bls.gov/timeseries/LNS14000000
+LNU04032237,Bilgi sektörü işsizlik oranı,CPS,%,NSA,2000-01,2026-11,322,1,2025-10,ort,https://data.bls.gov/timeseries/LNU04032237
+JTS000000000000000LDL,Tarım dışı işten çıkarma ve fesih (SA),JOLTS,bin olay,SA,2000-12,2026-10,311,0,,top,https://data.bls.gov/timeseries/JTS000000000000000LDL
+JTS510000000000000LDL,Bilgi: işten çıkarma ve fesih (SA),JOLTS,bin olay,SA,2000-12,2026-10,311,0,,top,https://data.bls.gov/timeseries/JTS510000000000000LDL
+JTS510000000000000HIL,Bilgi: işe alım (SA),JOLTS,bin olay,SA,2000-12,2026-10,311,0,,top,https://data.bls.gov/timeseries/JTS510000000000000HIL
+JTS510000000000000QUL,Bilgi: istifa (SA),JOLTS,bin olay,SA,2000-12,2026-10,311,0,,top,https://data.bls.gov/timeseries/JTS510000000000000QUL
+JTS510000000000000JOL,Bilgi: açık iş (SA),JOLTS,bin açık iş,SA,2000-12,2026-10,311,0,,ort,https://data.bls.gov/timeseries/JTS510000000000000JOL
+JTS540099000000000LDL,Profesyonel/iş hizmetleri: işten çıkarma ve fesih (SA),JOLTS,bin olay,SA,2000-12,2026-10,311,0,,top,https://data.bls.gov/timeseries/JTS540099000000000LDL
+JTU000000000000000LDL,Tarım dışı işten çıkarma ve fesih (NSA),JOLTS,bin olay,NSA,2000-12,2026-10,311,0,,top,https://data.bls.gov/timeseries/JTU000000000000000LDL
+JTU510000000000000LDL,Bilgi: işten çıkarma ve fesih (NSA),JOLTS,bin olay,NSA,2000-12,2026-10,311,0,,top,https://data.bls.gov/timeseries/JTU510000000000000LDL
+JTU510000000000000HIL,Bilgi: işe alım (NSA),JOLTS,bin olay,NSA,2000-12,2026-10,311,0,,top,https://data.bls.gov/timeseries/JTU510000000000000HIL
+JTU510000000000000QUL,Bilgi: istifa (NSA),JOLTS,bin olay,NSA,2000-12,2026-10,311,0,,top,https://data.bls.gov/timeseries/JTU510000000000000QUL
+JTU510000000000000JOL,Bilgi: açık iş (NSA),JOLTS,bin açık iş,NSA,2000-12,2026-10,311,0,,ort,https://data.bls.gov/timeseries/JTU510000000000000JOL
+JTU540099000000000LDL,Profesyonel/iş hizmetleri: işten çıkarma ve fesih (NSA),JOLTS,bin olay,NSA,2000-12,2026-10,311,0,,top,https://data.bls.gov/timeseries/JTU540099000000000LDL
