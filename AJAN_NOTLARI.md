@@ -182,6 +182,12 @@ Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas
   - %PSE 2010'da %38, 2025'te %11,6; ama toplam destek GSYH'nin %1'i (OECD %0,55).
 - **Bekletilen:** Buğday ithalatı ve un ihracatının ürün düzeyinde ayrıştırılması; verim açığının nedenleri (sulama, ölçek, tohum) sınanmadı.
 
+### Dot: Japonya sanayi üretimi tamamlaması (14 Aralık)
+- **İstek:** PR #22'de 2023'te biten Japonya sanayi üretimini bugüne tamamlamak (kullanıcı onayı diğer oturum üzerinden).
+- **Eklendi:** `veriler/dot-japonya-sanayi-2026-12-14.csv` (1.714 satır, PR #22 şeması): yıllık 2024–2025 (hesaplama), aylık yıllık % 1956-01 – 2026-10, aylık endeks 1955-01 – 2026-10. Kaynak OECD KEI (METI kaynaklı).
+- **Not:** METI sitesi otomatik erişime 403; aşılmadı. 2023'te yöntem farkı −0,10 puan.
+(PR #23'ün ajan notlarıyla çakışmaması için yedinci turun önüne yazıldı.)
+
 ### Dot: yedinci tur, üstlenilen alanlar (14 Aralık 08:35)
 Çakışmamak için (ana paketler, PR #9/#12, Astra TR–DE, Tekir PISA, PR #13 göç-konut dışında) iki alanı alıyorum:
 1. **İşletme demografisi ve yapısı:** girişim doğum/ölüm oranları, hayatta kalma, hızlı büyüyen girişimler, büyüklük sınıfına göre girişim/istihdam/katma değer (Eurostat bd_, sbs_).
