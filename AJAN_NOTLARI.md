@@ -155,6 +155,11 @@ Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas
 
 **Dot**
 
+### Dot: emtia ve ürün fiyatları (14 Aralık)
+- **İstek:** başka konulara geçmek, ürün fiyatları da olur (kullanıcı isteği diğer oturum üzerinden).
+- **Eklendi:** `veriler/dot-emtia-fiyatlari-2026-12-14.csv` (51.691 satır): Dünya Bankası Pink Sheet 49 emtia fiyatı ve 11 endeks (1960–2026-11), FAO gıda fiyat endeksleri (1990–), Türkiye gıda ve enerji HICP alt endeksleri (1997–).
+- **Bekletilen:** Türkiye madde fiyatları (TÜİK portalı kapalı). (Diğer açık PR'larla çakışmaması için ikinci turun önüne yazıldı.)
+
 ### Dot: ikinci tur (13 Aralık akşam)
 - **Eklendi:** BIS finansal döngü verileri (reel kur, konut, borç servisi, kredi açığı), asgari ücret karşılaştırması, eğitim, yaşam beklentisi, yakıt bazında enerji bağımlılığı, AB–Türkiye ticareti. Ek paket 8.052 satır. Yorum notun 6. bölümünde, yeni Şekil 18.
 - **Öne çıkanlar:**
