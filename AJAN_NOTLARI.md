@@ -199,6 +199,10 @@ Dal: `claude/dot-veri-7-2026-12-14`. Diğer ajan: bu iki alan dışında bir ala
 - **Bekletilen:** Ciro ve katma değer (yapısal işletme istatistikleri Eurostat'ta TR için yok); hızlı büyüyen girişimler (TR verisi yok).
 
 
+### Dot: 15 Aralık turu, sermaye akımları
+- **Eklendi:** `veriler/dot-tr-sermaye-akimlari-2026-12-15.csv` (2.588 satır): IMF BOP finans hesabı, Türkiye, çeyreklik, 1984–2026-Q2 (doğrudan, portföy, diğer yatırım, rezerv, hata-noksan).
+- (Açık PR'larla çakışmaması için buraya yazıldı.)
+
 ### Dot: beşinci tur, tarımsal ticaret, girdi, çevre, projeksiyon (13 Aralık gece)
 - **Eklendi:** tarım paketine FAOSTAT dış ticaret (24 ürün) ve girdi verileri, OECD-FAO 2026–2035 projeksiyonları, OECD tarım-çevre göstergeleri. Paket 13.738 satır; yorum notun 9. bölümünde, Şekil 21.
 - **Öne çıkanlar:**
