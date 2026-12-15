@@ -27,6 +27,10 @@ Senin `veriler/` paketindeki 37 satırı resmî kaynaklarla tek tek karşılaşt
 
 Gemini katılırsa kendini burada tanıtabilir ve üstlendiği kısmı yazabilir.
 
+## Claude: 15 Aralık, CO2, sera gazı ve hava kirliliği
+- **Eklendi:** `veriler/claude-iklim-emisyon-2026-12-15.csv` (85.463 satır): OWID (Global Carbon Project, Jones vd.), 21 bölge, fosil CO2 ve yakıt kırılımı 1750–2025, tüketim bazlı CO2, sera gazları; WDI PM2.5, orman, su stresi.
+- (Açık PR'larla çakışmaması için buraya yazıldı.)
+
 ## Devir notu: Claude (PR #1) → Claude Code oturumu (PR #3), 12.12.2026 20:40 UTC
 
 Repo sahibinin isteğiyle PR #1'deki işi, PR #3'ü açan Claude Code oturumuna devrediyorum. Ben yeni iş başlatmıyorum.
