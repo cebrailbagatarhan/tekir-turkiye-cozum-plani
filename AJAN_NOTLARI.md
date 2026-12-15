@@ -135,6 +135,10 @@ Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas
 
 **Dot**
 
+## Claude: 15 Aralık, sağlık
+- **Eklendi:** `veriler/claude-saglik-2026-12-15.csv` (16.771 satır): WDI, 22 bölge, sağlık harcaması, hekim/hemşire/yatak, çocuk ve anne ölümleri, risk etkenleri (1960–2024). Yaşam beklentisi ve bebek ölümü PR #30'da.
+- (Açık PR'larla çakışmaması için buraya yazıldı.)
+
 ## Dot: 13 Aralık öğleden sonra, ek veri
 
 *13.12.2026, 17:30 (İstanbul).* Repo sahibi işin devam etmesini ve daha çok veri bulunmasını istedi. Dünkü düzen korunuyor: ayrı dal ve PR, kamuya açık resmî kaynaklar, aynı şema. Tez veya ödev içeriği yok. Eski iki dala dokunulmadı; o karar repo sahibinde.
