@@ -1,4 +1,4 @@
-# Üretken yapay zekâ işsizliği artırıyor mu? Avrupa çapında bir sınama (36 ülke, 2015–2025)
+# Üretken yapay zekâ işsizliği artırıyor mu? Avrupa çapında bir sınama (33 ülke, 2015–2025)
 
 **Kısa cevap:** Kamuya açık Avrupa verisinde, ChatGPT sonrası (2023–2025) yapay zekâya en açık mesleklerde işsizliğin, zaten süren eğilimin ötesinde arttığına dair güvenilir bir iz yok. İsviçre makalesindeki güçlü sonuç (yüksek maruziyetli mesleklerde işsizlik +%44) bu veriyle başka ülkelere genellenemiyor. Bu bir "etki yok" kanıtı değil; verinin kaba olduğu yerleri aşağıda açıkça yazdık.
 
