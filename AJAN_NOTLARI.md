@@ -209,6 +209,10 @@ Dal: `claude/dot-veri-7-2026-12-14`. Diğer ajan: bu iki alan dışında bir ala
 - **Bekletilen:** Verim açığının nedenleri; buğday ithalatındaki dalgalanmanın nedenleri (sınanmadı).
 
 
+### Dot: 15 Aralık turu, Türkiye dış ticareti ülkelere göre
+- **Eklendi:** `veriler/dot-tr-dis-ticaret-ulkeler-2026-12-15.csv` (54.755 satır): IMF IMTS, ilk 30 ortak ülke ve 10 grup, ihracat ve ithalat, aylık, 1960–2026-08.
+- (Açık PR'larla çakışmaması için buraya yazıldı.)
+
 ### Dot: altıncı tur, üstlenilen alanlar (13 Aralık 22:00)
 Çakışmamak için: PR #9 (turizm, yenilik, finans, işçi dövizleri, altyapı, vergi bileşimi, sağlık finansmanı) ve Astra'nın TR–DE emek/sanayi paketleri dışındaki iki alanı alıyorum:
 1. **Yurtdışına göç (AB'deki Türk vatandaşları):** oturum izinleri, sığınma başvuruları, vatandaşlık edinimi, AB'deki Türk vatandaşı nüfusu (Eurostat).
