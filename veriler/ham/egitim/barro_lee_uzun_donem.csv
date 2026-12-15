@@ -1,0 +1,621 @@
+Entity,Code,Year,Average years of schooling
+Australia,AUS,1870,1.72
+Australia,AUS,1875,1.86
+Australia,AUS,1880,2.06
+Australia,AUS,1885,2.39
+Australia,AUS,1890,2.74
+Australia,AUS,1895,2.97
+Australia,AUS,1900,3.09
+Australia,AUS,1905,3.36
+Australia,AUS,1910,3.87
+Australia,AUS,1915,4.29
+Australia,AUS,1920,4.71
+Australia,AUS,1925,5.46
+Australia,AUS,1930,6.01
+Australia,AUS,1935,6.56
+Australia,AUS,1940,7.02
+Australia,AUS,1945,7.48
+Australia,AUS,1950,8.21
+Australia,AUS,1955,8.49
+Australia,AUS,1960,8.78
+Australia,AUS,1965,9.19
+Australia,AUS,1970,10.11
+Australia,AUS,1975,10.8
+Australia,AUS,1980,11.4
+Australia,AUS,1985,11.43
+Australia,AUS,1990,11.44
+Australia,AUS,1995,11.51
+Australia,AUS,2000,11.37
+Australia,AUS,2005,11.71
+Australia,AUS,2010,11.69
+Australia,AUS,2015,12.92
+Australia,AUS,2020,12.93
+Brazil,BRA,1870,0.14
+Brazil,BRA,1875,0.18
+Brazil,BRA,1880,0.22
+Brazil,BRA,1885,0.26
+Brazil,BRA,1890,0.3
+Brazil,BRA,1895,0.33
+Brazil,BRA,1900,0.56
+Brazil,BRA,1905,0.7
+Brazil,BRA,1910,0.81
+Brazil,BRA,1915,0.94
+Brazil,BRA,1920,1.07
+Brazil,BRA,1925,1.18
+Brazil,BRA,1930,1.35
+Brazil,BRA,1935,1.51
+Brazil,BRA,1940,1.66
+Brazil,BRA,1945,1.8
+Brazil,BRA,1950,2.11
+Brazil,BRA,1955,2.3
+Brazil,BRA,1960,2.53
+Brazil,BRA,1965,2.82
+Brazil,BRA,1970,3.28
+Brazil,BRA,1975,2.87
+Brazil,BRA,1980,3.05
+Brazil,BRA,1985,4.12
+Brazil,BRA,1990,4.94
+Brazil,BRA,1995,5.79
+Brazil,BRA,2000,6.76
+Brazil,BRA,2005,7.67
+Brazil,BRA,2010,8.17
+Brazil,BRA,2015,7.66
+Brazil,BRA,2020,8.0
+Canada,CAN,1870,2.68
+Canada,CAN,1875,2.81
+Canada,CAN,1880,2.94
+Canada,CAN,1885,3.05
+Canada,CAN,1890,3.18
+Canada,CAN,1895,3.35
+Canada,CAN,1900,3.99
+Canada,CAN,1905,4.34
+Canada,CAN,1910,4.83
+Canada,CAN,1915,5.18
+Canada,CAN,1920,5.54
+Canada,CAN,1925,5.92
+Canada,CAN,1930,6.35
+Canada,CAN,1935,6.85
+Canada,CAN,1940,7.14
+Canada,CAN,1945,7.46
+Canada,CAN,1950,7.76
+Canada,CAN,1955,8.11
+Canada,CAN,1960,8.55
+Canada,CAN,1965,8.85
+Canada,CAN,1970,9.47
+Canada,CAN,1975,10.02
+Canada,CAN,1980,10.49
+Canada,CAN,1985,10.29
+Canada,CAN,1990,10.71
+Canada,CAN,1995,11.11
+Canada,CAN,2000,11.39
+Canada,CAN,2005,12.49
+Canada,CAN,2010,12.74
+Canada,CAN,2015,12.83
+Canada,CAN,2020,12.93
+China,CHN,1870,0.01
+China,CHN,1875,0.01
+China,CHN,1880,0.01
+China,CHN,1885,0.01
+China,CHN,1890,0.01
+China,CHN,1895,0.01
+China,CHN,1900,0.02
+China,CHN,1905,0.02
+China,CHN,1910,0.04
+China,CHN,1915,0.06
+China,CHN,1920,0.08
+China,CHN,1925,0.16
+China,CHN,1930,0.26
+China,CHN,1935,0.36
+China,CHN,1940,1.39
+China,CHN,1945,1.53
+China,CHN,1950,1.79
+China,CHN,1955,2.18
+China,CHN,1960,2.8
+China,CHN,1965,3.4
+China,CHN,1970,4.16
+China,CHN,1975,4.83
+China,CHN,1980,5.74
+China,CHN,1985,6.16
+China,CHN,1990,6.45
+China,CHN,1995,7.17
+China,CHN,2000,7.79
+China,CHN,2005,8.02
+China,CHN,2010,8.25
+China,CHN,2015,8.51
+China,CHN,2020,8.99
+France,FRA,1870,0.7
+France,FRA,1875,0.81
+France,FRA,1880,1.2
+France,FRA,1885,1.55
+France,FRA,1890,1.8
+France,FRA,1895,2.09
+France,FRA,1900,2.35
+France,FRA,1905,2.65
+France,FRA,1910,2.95
+France,FRA,1915,3.21
+France,FRA,1920,3.45
+France,FRA,1925,3.66
+France,FRA,1930,3.79
+France,FRA,1935,3.94
+France,FRA,1940,4.11
+France,FRA,1945,4.27
+France,FRA,1950,4.42
+France,FRA,1955,4.56
+France,FRA,1960,4.32
+France,FRA,1965,4.78
+France,FRA,1970,5.46
+France,FRA,1975,6.05
+France,FRA,1980,6.37
+France,FRA,1985,7.37
+France,FRA,1990,8.32
+France,FRA,1995,9.36
+France,FRA,2000,10.22
+France,FRA,2005,10.86
+France,FRA,2010,11.34
+France,FRA,2015,11.6
+France,FRA,2020,11.89
+Germany,DEU,1870,2.22
+Germany,DEU,1875,2.44
+Germany,DEU,1880,2.67
+Germany,DEU,1885,2.89
+Germany,DEU,1890,3.1
+Germany,DEU,1895,3.31
+Germany,DEU,1900,3.48
+Germany,DEU,1905,3.62
+Germany,DEU,1910,3.74
+Germany,DEU,1915,4.42
+Germany,DEU,1920,5.07
+Germany,DEU,1925,5.55
+Germany,DEU,1930,5.57
+Germany,DEU,1935,5.94
+Germany,DEU,1940,6.24
+Germany,DEU,1945,6.56
+Germany,DEU,1950,7.21
+Germany,DEU,1955,7.47
+Germany,DEU,1960,7.54
+Germany,DEU,1965,7.5
+Germany,DEU,1970,7.1
+Germany,DEU,1975,7.17
+Germany,DEU,1980,7.36
+Germany,DEU,1985,7.73
+Germany,DEU,1990,8.96
+Germany,DEU,1995,9.93
+Germany,DEU,2000,10.59
+Germany,DEU,2005,11.98
+Germany,DEU,2010,12.58
+Germany,DEU,2015,12.86
+Germany,DEU,2020,13.1
+India,IND,1870,0.03
+India,IND,1875,0.03
+India,IND,1880,0.04
+India,IND,1885,0.06
+India,IND,1890,0.1
+India,IND,1895,0.13
+India,IND,1900,0.16
+India,IND,1905,0.24
+India,IND,1910,0.32
+India,IND,1915,0.41
+India,IND,1920,0.52
+India,IND,1925,0.61
+India,IND,1930,0.72
+India,IND,1935,0.81
+India,IND,1940,0.88
+India,IND,1945,0.96
+India,IND,1950,1.02
+India,IND,1955,1.08
+India,IND,1960,1.16
+India,IND,1965,1.33
+India,IND,1970,1.65
+India,IND,1975,2.09
+India,IND,1980,2.46
+India,IND,1985,3.03
+India,IND,1990,3.56
+India,IND,1995,4.3
+India,IND,2000,5.3
+India,IND,2005,5.94
+India,IND,2010,6.59
+India,IND,2015,7.31
+India,IND,2020,7.8
+Italy,ITA,1870,0.86
+Italy,ITA,1875,0.94
+Italy,ITA,1880,1.07
+Italy,ITA,1885,1.21
+Italy,ITA,1890,1.36
+Italy,ITA,1895,1.5
+Italy,ITA,1900,1.71
+Italy,ITA,1905,1.89
+Italy,ITA,1910,1.98
+Italy,ITA,1915,2.24
+Italy,ITA,1920,2.55
+Italy,ITA,1925,2.85
+Italy,ITA,1930,3.08
+Italy,ITA,1935,3.36
+Italy,ITA,1940,3.72
+Italy,ITA,1945,4.15
+Italy,ITA,1950,4.4
+Italy,ITA,1955,4.71
+Italy,ITA,1960,5.07
+Italy,ITA,1965,5.43
+Italy,ITA,1970,5.87
+Italy,ITA,1975,6.45
+Italy,ITA,1980,7.09
+Italy,ITA,1985,7.63
+Italy,ITA,1990,8.32
+Italy,ITA,1995,9.04
+Italy,ITA,2000,9.73
+Italy,ITA,2005,10.2
+Italy,ITA,2010,10.71
+Italy,ITA,2015,11.11
+Italy,ITA,2020,11.51
+Japan,JPN,1870,0.53
+Japan,JPN,1875,0.63
+Japan,JPN,1880,0.75
+Japan,JPN,1885,0.93
+Japan,JPN,1890,1.26
+Japan,JPN,1895,1.55
+Japan,JPN,1900,1.85
+Japan,JPN,1905,2.13
+Japan,JPN,1910,2.47
+Japan,JPN,1915,2.95
+Japan,JPN,1920,3.92
+Japan,JPN,1925,4.46
+Japan,JPN,1930,4.96
+Japan,JPN,1935,5.34
+Japan,JPN,1940,5.66
+Japan,JPN,1945,6.19
+Japan,JPN,1950,6.86
+Japan,JPN,1955,7.4
+Japan,JPN,1960,7.77
+Japan,JPN,1965,7.8
+Japan,JPN,1970,8.25
+Japan,JPN,1975,8.85
+Japan,JPN,1980,9.6
+Japan,JPN,1985,10.12
+Japan,JPN,1990,10.71
+Japan,JPN,1995,11.26
+Japan,JPN,2000,11.77
+Japan,JPN,2005,12.12
+Japan,JPN,2010,12.44
+Japan,JPN,2015,12.6
+Japan,JPN,2020,12.83
+Mexico,MEX,1870,0.38
+Mexico,MEX,1875,0.45
+Mexico,MEX,1880,0.54
+Mexico,MEX,1885,0.63
+Mexico,MEX,1890,0.71
+Mexico,MEX,1895,0.78
+Mexico,MEX,1900,0.85
+Mexico,MEX,1905,1.08
+Mexico,MEX,1910,1.33
+Mexico,MEX,1915,1.47
+Mexico,MEX,1920,1.47
+Mexico,MEX,1925,1.6
+Mexico,MEX,1930,1.7
+Mexico,MEX,1935,1.98
+Mexico,MEX,1940,2.25
+Mexico,MEX,1945,2.24
+Mexico,MEX,1950,2.2
+Mexico,MEX,1955,2.36
+Mexico,MEX,1960,2.55
+Mexico,MEX,1965,3.02
+Mexico,MEX,1970,3.48
+Mexico,MEX,1975,4.19
+Mexico,MEX,1980,5.01
+Mexico,MEX,1985,5.9
+Mexico,MEX,1990,6.68
+Mexico,MEX,1995,7.37
+Mexico,MEX,2000,7.96
+Mexico,MEX,2005,8.9
+Mexico,MEX,2010,9.18
+Mexico,MEX,2015,9.65
+Mexico,MEX,2020,10.18
+New Zealand,NZL,1870,3.58
+New Zealand,NZL,1875,3.47
+New Zealand,NZL,1880,3.62
+New Zealand,NZL,1885,3.86
+New Zealand,NZL,1890,4.12
+New Zealand,NZL,1895,4.35
+New Zealand,NZL,1900,4.5
+New Zealand,NZL,1905,4.68
+New Zealand,NZL,1910,5.04
+New Zealand,NZL,1915,5.48
+New Zealand,NZL,1920,5.87
+New Zealand,NZL,1925,6.31
+New Zealand,NZL,1930,6.84
+New Zealand,NZL,1935,7.57
+New Zealand,NZL,1940,7.95
+New Zealand,NZL,1945,8.31
+New Zealand,NZL,1950,9.34
+New Zealand,NZL,1955,9.67
+New Zealand,NZL,1960,10.12
+New Zealand,NZL,1965,10.18
+New Zealand,NZL,1970,11.17
+New Zealand,NZL,1975,12.03
+New Zealand,NZL,1980,11.81
+New Zealand,NZL,1985,11.81
+New Zealand,NZL,1990,11.69
+New Zealand,NZL,1995,11.81
+New Zealand,NZL,2000,11.98
+New Zealand,NZL,2005,12.0
+New Zealand,NZL,2010,11.12
+New Zealand,NZL,2015,10.91
+New Zealand,NZL,2020,10.81
+Russia,RUS,1870,0.15
+Russia,RUS,1875,0.18
+Russia,RUS,1880,0.21
+Russia,RUS,1885,0.24
+Russia,RUS,1890,0.27
+Russia,RUS,1895,0.33
+Russia,RUS,1900,0.42
+Russia,RUS,1905,0.62
+Russia,RUS,1910,0.71
+Russia,RUS,1915,0.89
+Russia,RUS,1920,1.24
+Russia,RUS,1925,1.52
+Russia,RUS,1930,1.86
+Russia,RUS,1935,2.42
+Russia,RUS,1940,3.03
+Russia,RUS,1945,3.65
+Russia,RUS,1950,4.08
+Russia,RUS,1955,4.58
+Russia,RUS,1960,4.88
+Russia,RUS,1965,5.62
+Russia,RUS,1970,6.39
+Russia,RUS,1975,7.29
+Russia,RUS,1980,8.36
+Russia,RUS,1985,9.37
+Russia,RUS,1990,10.21
+Russia,RUS,1995,10.73
+Russia,RUS,2000,11.54
+Russia,RUS,2005,11.76
+Russia,RUS,2010,12.02
+Russia,RUS,2015,11.56
+Russia,RUS,2020,11.6
+South Africa,ZAF,1870,0.68
+South Africa,ZAF,1875,0.8
+South Africa,ZAF,1880,0.96
+South Africa,ZAF,1885,1.15
+South Africa,ZAF,1890,1.3
+South Africa,ZAF,1895,1.3
+South Africa,ZAF,1900,1.22
+South Africa,ZAF,1905,1.24
+South Africa,ZAF,1910,1.28
+South Africa,ZAF,1915,1.61
+South Africa,ZAF,1920,2.38
+South Africa,ZAF,1925,2.75
+South Africa,ZAF,1930,3.09
+South Africa,ZAF,1935,3.42
+South Africa,ZAF,1940,3.7
+South Africa,ZAF,1945,3.98
+South Africa,ZAF,1950,4.2
+South Africa,ZAF,1955,4.4
+South Africa,ZAF,1960,4.47
+South Africa,ZAF,1965,4.55
+South Africa,ZAF,1970,4.7
+South Africa,ZAF,1975,4.9
+South Africa,ZAF,1980,5.18
+South Africa,ZAF,1985,5.21
+South Africa,ZAF,1990,6.89
+South Africa,ZAF,1995,8.37
+South Africa,ZAF,2000,7.92
+South Africa,ZAF,2005,8.86
+South Africa,ZAF,2010,9.89
+South Africa,ZAF,2015,10.15
+South Africa,ZAF,2020,10.47
+South Korea,KOR,1870,0.01
+South Korea,KOR,1875,0.01
+South Korea,KOR,1880,0.01
+South Korea,KOR,1885,0.01
+South Korea,KOR,1890,0.01
+South Korea,KOR,1895,0.01
+South Korea,KOR,1900,0.3
+South Korea,KOR,1905,0.6
+South Korea,KOR,1910,0.82
+South Korea,KOR,1915,1.46
+South Korea,KOR,1920,1.96
+South Korea,KOR,1925,2.37
+South Korea,KOR,1930,2.8
+South Korea,KOR,1935,3.24
+South Korea,KOR,1940,3.63
+South Korea,KOR,1945,3.96
+South Korea,KOR,1950,4.64
+South Korea,KOR,1955,5.22
+South Korea,KOR,1960,4.46
+South Korea,KOR,1965,5.68
+South Korea,KOR,1970,6.59
+South Korea,KOR,1975,7.54
+South Korea,KOR,1980,8.61
+South Korea,KOR,1985,9.52
+South Korea,KOR,1990,10.46
+South Korea,KOR,1995,11.17
+South Korea,KOR,2000,11.8
+South Korea,KOR,2005,12.27
+South Korea,KOR,2010,12.96
+South Korea,KOR,2015,13.33
+South Korea,KOR,2020,13.68
+Spain,ESP,1870,1.63
+Spain,ESP,1875,1.86
+Spain,ESP,1880,2.19
+Spain,ESP,1885,2.54
+Spain,ESP,1890,2.84
+Spain,ESP,1895,3.09
+Spain,ESP,1900,3.27
+Spain,ESP,1905,3.4
+Spain,ESP,1910,3.49
+Spain,ESP,1915,3.38
+Spain,ESP,1920,3.28
+Spain,ESP,1925,3.2
+Spain,ESP,1930,3.31
+Spain,ESP,1935,3.31
+Spain,ESP,1940,3.42
+Spain,ESP,1945,3.66
+Spain,ESP,1950,3.83
+Spain,ESP,1955,4.04
+Spain,ESP,1960,4.42
+Spain,ESP,1965,4.7
+Spain,ESP,1970,5.33
+Spain,ESP,1975,6.19
+Spain,ESP,1980,7.24
+Spain,ESP,1985,7.24
+Spain,ESP,1990,7.51
+Spain,ESP,1995,8.72
+Spain,ESP,2000,9.65
+Spain,ESP,2005,10.64
+Spain,ESP,2010,10.75
+Spain,ESP,2015,11.24
+Spain,ESP,2020,11.51
+Switzerland,CHE,1870,4.09
+Switzerland,CHE,1875,4.28
+Switzerland,CHE,1880,4.47
+Switzerland,CHE,1885,4.68
+Switzerland,CHE,1890,4.91
+Switzerland,CHE,1895,5.13
+Switzerland,CHE,1900,5.31
+Switzerland,CHE,1905,5.67
+Switzerland,CHE,1910,6.05
+Switzerland,CHE,1915,6.37
+Switzerland,CHE,1920,7.11
+Switzerland,CHE,1925,7.45
+Switzerland,CHE,1930,7.72
+Switzerland,CHE,1935,7.96
+Switzerland,CHE,1940,8.21
+Switzerland,CHE,1945,8.52
+Switzerland,CHE,1950,8.97
+Switzerland,CHE,1955,9.09
+Switzerland,CHE,1960,9.16
+Switzerland,CHE,1965,9.5
+Switzerland,CHE,1970,9.9
+Switzerland,CHE,1975,10.55
+Switzerland,CHE,1980,11.32
+Switzerland,CHE,1985,10.67
+Switzerland,CHE,1990,10.54
+Switzerland,CHE,1995,10.41
+Switzerland,CHE,2000,10.14
+Switzerland,CHE,2005,10.82
+Switzerland,CHE,2010,12.92
+Switzerland,CHE,2015,12.95
+Switzerland,CHE,2020,12.97
+Turkey,TUR,1870,0.01
+Turkey,TUR,1875,0.01
+Turkey,TUR,1880,0.02
+Turkey,TUR,1885,0.02
+Turkey,TUR,1890,0.03
+Turkey,TUR,1895,0.04
+Turkey,TUR,1900,0.17
+Turkey,TUR,1905,0.24
+Turkey,TUR,1910,0.22
+Turkey,TUR,1915,0.31
+Turkey,TUR,1920,0.39
+Turkey,TUR,1925,0.48
+Turkey,TUR,1930,0.57
+Turkey,TUR,1935,0.69
+Turkey,TUR,1940,0.78
+Turkey,TUR,1945,0.94
+Turkey,TUR,1950,1.14
+Turkey,TUR,1955,1.42
+Turkey,TUR,1960,1.84
+Turkey,TUR,1965,2.2
+Turkey,TUR,1970,2.58
+Turkey,TUR,1975,3.09
+Turkey,TUR,1980,3.77
+Turkey,TUR,1985,4.82
+Turkey,TUR,1990,5.22
+Turkey,TUR,1995,5.88
+Turkey,TUR,2000,6.37
+Turkey,TUR,2005,6.86
+Turkey,TUR,2010,7.44
+Turkey,TUR,2015,8.13
+Turkey,TUR,2020,8.49
+United Kingdom,GBR,1870,0.92
+United Kingdom,GBR,1875,0.98
+United Kingdom,GBR,1880,1.15
+United Kingdom,GBR,1885,1.4
+United Kingdom,GBR,1890,1.81
+United Kingdom,GBR,1895,2.16
+United Kingdom,GBR,1900,2.55
+United Kingdom,GBR,1905,3.11
+United Kingdom,GBR,1910,3.64
+United Kingdom,GBR,1915,4.08
+United Kingdom,GBR,1920,4.49
+United Kingdom,GBR,1925,4.93
+United Kingdom,GBR,1930,5.42
+United Kingdom,GBR,1935,5.94
+United Kingdom,GBR,1940,6.24
+United Kingdom,GBR,1945,6.46
+United Kingdom,GBR,1950,6.49
+United Kingdom,GBR,1955,6.73
+United Kingdom,GBR,1960,7.01
+United Kingdom,GBR,1965,7.65
+United Kingdom,GBR,1970,8.06
+United Kingdom,GBR,1975,8.39
+United Kingdom,GBR,1980,8.52
+United Kingdom,GBR,1985,8.76
+United Kingdom,GBR,1990,9.28
+United Kingdom,GBR,1995,9.67
+United Kingdom,GBR,2000,9.97
+United Kingdom,GBR,2005,11.57
+United Kingdom,GBR,2010,12.46
+United Kingdom,GBR,2015,12.67
+United Kingdom,GBR,2020,12.9
+United States,USA,1870,4.26
+United States,USA,1875,4.57
+United States,USA,1880,4.89
+United States,USA,1885,5.17
+United States,USA,1890,5.55
+United States,USA,1895,5.93
+United States,USA,1900,6.38
+United States,USA,1905,6.72
+United States,USA,1910,6.76
+United States,USA,1915,6.97
+United States,USA,1920,7.2
+United States,USA,1925,7.56
+United States,USA,1930,7.9
+United States,USA,1935,8.34
+United States,USA,1940,8.68
+United States,USA,1945,8.93
+United States,USA,1950,8.74
+United States,USA,1955,9.14
+United States,USA,1960,9.63
+United States,USA,1965,10.42
+United States,USA,1970,11.1
+United States,USA,1975,11.73
+United States,USA,1980,12.28
+United States,USA,1985,12.35
+United States,USA,1990,12.55
+United States,USA,1995,12.83
+United States,USA,2000,13.1
+United States,USA,2005,13.01
+United States,USA,2010,13.24
+United States,USA,2015,13.29
+United States,USA,2020,13.32
+World,OWID_WRL,1870,0.46026796
+World,OWID_WRL,1875,0.5161778
+World,OWID_WRL,1880,0.5989987
+World,OWID_WRL,1885,0.6794388
+World,OWID_WRL,1890,0.78066266
+World,OWID_WRL,1895,0.8785696
+World,OWID_WRL,1900,1.00808
+World,OWID_WRL,1905,1.1512768
+World,OWID_WRL,1910,1.2853836
+World,OWID_WRL,1915,1.4412706
+World,OWID_WRL,1920,1.6373215
+World,OWID_WRL,1925,1.8281308
+World,OWID_WRL,1930,2.018216
+World,OWID_WRL,1935,2.2034733
+World,OWID_WRL,1940,2.6039193
+World,OWID_WRL,1945,2.8062007
+World,OWID_WRL,1950,3.0336335
+World,OWID_WRL,1955,3.250855
+World,OWID_WRL,1960,3.5115314
+World,OWID_WRL,1965,3.8569107
+World,OWID_WRL,1970,4.3155894
+World,OWID_WRL,1975,4.7661443
+World,OWID_WRL,1980,5.310849
+World,OWID_WRL,1985,5.7433367
+World,OWID_WRL,1990,6.174556
+World,OWID_WRL,1995,6.7308083
+World,OWID_WRL,2000,7.2817993
+World,OWID_WRL,2005,7.7389355
+World,OWID_WRL,2010,8.149967
+World,OWID_WRL,2015,8.478128
+World,OWID_WRL,2020,8.840671
