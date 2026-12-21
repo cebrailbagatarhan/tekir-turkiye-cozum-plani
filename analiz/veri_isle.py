@@ -5,10 +5,11 @@
   indicator, region, period, value, unit, status, source, source_url, note, tema
 
 Çıktı: veriler/ekonomi-genis-<tarih>.csv / .json
-Kullanım: python3 analiz/veri_isle.py
+Kullanım: python3 analiz/veri_isle.py  (yeni tarihli paket için: VERI_TARIHI=2026-12-21 python3 analiz/veri_isle.py)
 """
 import csv
 import json
+import os
 import pathlib
 import re
 import xml.etree.ElementTree as ET
@@ -17,7 +18,7 @@ import pandas as pd
 
 KOK = pathlib.Path(__file__).resolve().parent.parent
 HAM = KOK / "veriler" / "ham"
-TARIH = "2026-12-13"
+TARIH = os.environ.get("VERI_TARIHI", "2026-12-13")  # yeni paket: VERI_TARIHI=YYYY-AA-GG
 CIKTI = KOK / "veriler" / f"ekonomi-genis-{TARIH}"
 
 ISO3_2 = {"TUR": "TR", "POL": "PL", "MEX": "MX", "BRA": "BR", "ROU": "RO", "ZAF": "ZA", "IDN": "ID", "HUN": "HU"}
@@ -65,7 +66,7 @@ for kod, ad in WB_GOSTERGELER.items():
     f = HAM / "worldbank" / f"{kod}.json"
     if not f.exists():
         continue
-    d = json.loads(f.read_text())
+    d = json.loads(f.read_text(encoding="utf-8"))
     if len(d) < 2 or not d[1]:
         continue
     url = f"https://data.worldbank.org/indicator/{kod}?locations=TR"
@@ -90,7 +91,7 @@ for kod, ad in IMF_GOSTERGELER.items():
     f = HAM / "imf" / f"{kod}.json"
     if not f.exists():
         continue
-    vals = json.loads(f.read_text()).get("values", {}).get(kod, {})
+    vals = json.loads(f.read_text(encoding="utf-8")).get("values", {}).get(kod, {})
     for iso3, seri in vals.items():
         if iso3 not in ISO3_2:
             continue
@@ -196,7 +197,7 @@ if f.exists():
 
 
 def jsonstat(f):
-    d = json.loads(f.read_text())
+    d = json.loads(f.read_text(encoding="utf-8"))
     ids, size = d["id"], d["size"]
     kat = [{v: k for k, v in d["dimension"][i]["category"]["index"].items()} for i in ids]
     lab = [d["dimension"][i]["category"].get("label", {}) for i in ids]
@@ -396,7 +397,7 @@ meta = {
     "kaynaklar": sorted(df["source"].unique().tolist()),
     "veri": df.to_dict(orient="records"),
 }
-pathlib.Path(f"{CIKTI}.json").write_text(json.dumps(meta, ensure_ascii=False, separators=(",", ":")))
+pathlib.Path(f"{CIKTI}.json").write_text(json.dumps(meta, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 print(len(df), "satır →", CIKTI.name)
 print(df.groupby(["tema"]).size().to_string())
 print(df.groupby(["source"]).size().to_string())

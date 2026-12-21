@@ -44,6 +44,18 @@ Dot'un hazırladığı genişletilmiş paket 18.073 gözlem içerir. Şeması yu
 
 **Ek statüler.** `geçici veri`, `politika hedefi`, `varsayım`, `kurum hesaplaması`, `bütçe ödeneği`, `yasal düzenleme`, `modellenmiş tahmin (ILO)`.
 
+## Güncelleme: genişletilmiş paket (21 Aralık 2026)
+
+13 Aralık genişletilmiş paketi aynı hatla (`analiz/veri_indir.py` → `analiz/veri_isle.py`) yeniden üretildi. 18.377 gözlem; şema aynı. 13 Aralık dosyaları değiştirilmedi.
+
+- [CSV indir](https://raw.githubusercontent.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/claude/veri-guncelleme-2026-12-21/veriler/ekonomi-genis-2026-12-21.csv) · [JSON indir](https://raw.githubusercontent.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/claude/veri-guncelleme-2026-12-21/veriler/ekonomi-genis-2026-12-21.json)
+- [Değişiklik özeti](ekonomi-genis-2026-12-21-degisiklikler.md) ve satır satır [değişiklikler](ekonomi-genis-2026-12-21-degisiklikler.csv) (`analiz/paket_karsilastir.py` ile).
+- Yeni satır 314, değeri değişen 605 (hepsi Dünya Bankası WDI revizyonu), yeni pakette olmayan 10 (WDI yükseköğretim okullaşma serisinden kaldırılan yıllar).
+- Türkiye için yeni dönemler: HICP Kasım 2026 (genel %30,1), TCMB gösterge kuru Aralık 2026, WDI vergi gelirleri, imalat katma değeri ve yüksek teknoloji ihracatı 2025, IMF'nin SAGP'ye göre dünya GSYH payı (2031'e kadar).
+- ILOSTAT asgari ücret serisi (`EAR_4MMN_CUR_NB_A`) API'de 400 hatası verdi; önceki pakette de yoktu.
+- PDF belgelerinden elle aktarılan satırlar (`guncel-2026-belgeler.csv`) yeniden taranmadı; olduğu gibi alındı.
+- Yeniden üretme: `python3 analiz/veri_indir.py` ve `VERI_TARIHI=2026-12-21 python3 analiz/veri_isle.py`.
+
 ## Ek paket: bölgeler, aylık göstergeler, OECD (13 Aralık 2026)
 
 Dot'un hazırladığı ek paket 12.305 gözlem içerir; şema genişletilmiş paketle aynıdır.
