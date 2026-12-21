@@ -64,6 +64,20 @@ Dot'un hazırladığı genişletilmiş paket 18.073 gözlem içerir. Şeması yu
 
 18 şirket ve SOX endeksi: ay sonu kapanışları (10 yıl), getiriler, 52 hafta aralığı, SEC yıllık gelir/kâr/Ar-Ge, hesaplanan piyasa değeri. Günlük seri yalnızca yerelde. Ayrıntı: [cip-hisse-2026-12-21/](cip-hisse-2026-12-21/).
 
+## Yeni paketler: CBAM, KOBİ, kamu maliyesi, Antalya, para politikası (21 Aralık 2026)
+
+Beş paket, Tekir'in önerilerine bağlı başlangıç ölçümleri için. Hepsi ortak şemada, kamuya açık kaynaklardan; her birinin yanında kapsam, kaynak, yöntem ve sınırlılıkları anlatan bir `.md` dosyası ve `analiz/<ad>_veri.py` betiği var (`--isle` yalnız ham klasörden üretir).
+
+| Paket | Satır | Kaynak | Öneri | Türkiye için öne çıkan |
+|---|---:|---|---|---|
+| [cbam-2026-12-21](cbam-2026-12-21.md) | 7.214 | Eurostat Comext (AB ithalatı) | 5. Enerji ve ihracat | 2025'te AB'nin Türkiye'den CBAM kapsamındaki ithalatı 10,84 milyar EUR, Türkiye'den toplam ithalatın %10,5'i; AB dışı çimento ithalatında Türkiye payı %38,8 |
+| [kobi-2026-12-21](kobi-2026-12-21.md) | 16.369 | OECD SDBS, OECD SME Scoreboard, ILOSTAT, Dünya Bankası Enterprise Surveys | 3. KOBİ verimliliği | KOBİ'ler istihdamın %72,2'si, katma değerin %54,4'ü (2024); KOBİ görece verimliliği 250+ = 100 iken 37,8 (2023; Almanya 68,5) |
+| [kamu-maliye-2026-12-21](kamu-maliye-2026-12-21.md) | 5.068 | OECD Revenue Statistics, IMF GFS (COFOG), IMF WEO | 6. Finansman ve denetim | Vergi/GSYH %24,5 (2025; OECD %34,2); dolaylı vergilerin payı %43,6 (2024); sosyal koruma harcaması GSYH'nin %10,3'ü |
+| [antalya-2026-12-21](antalya-2026-12-21.md) | 16.198 | Eurostat bölgesel (TÜİK) | 4. Gıda, kira ve Antalya pilotu | Antalya ili kişi başı GSYH 15.800 EUR (2024; TR 14.100); TR61'de 111,9 milyon geceleme, Türkiye'nin %44'ü (2025) |
+| [para-politikasi-2026-12-21](para-politikasi-2026-12-21.md) | 10.319 | BIS Data Portal | 1. Fiyat istikrarı | Politika faizi %36 (BIS son gözlem 04.12.2026); yıllık TÜFE %29,77 ve ex post reel faiz +6,2 puan (Ekim 2026) |
+
+Uyarılar (ayrıntı paket `.md` dosyalarında): CBAM ürün eşlemesi HS4/HS6 düzeyinde yaklaşık, elektrik miktarı yok; Eurostat'ın TR otel doluluk oranı 2018 sonrası gerçekçi değil, analizde kullanılmamalı; Meksika için COFOG yok; para politikası paketinde Aralık 2026 satırları ay tamamlanmadan alındı.
+
 ## Yenileme ve yeni paket (21 Aralık 2026)
 
 Mevcut paket betikleri aynı kaynaklardan yeniden çalıştırıldı. Eski tarihli dosyalar değiştirilmedi; her yeni paketin yanında önceki sürümle karşılaştırma (`*-degisiklikler.md/.csv`) var.
