@@ -3,3 +3,6 @@ veriler/ham/tcmb/
 __pycache__/
 # FAO toplu dosyaları büyük; analiz/tarim_veri.py yeniden indirir
 veriler/ham/fao_buyuk/
+# Hisse ham verisi (Yahoo Finance, SEC) ve günlük seri depoya konmaz; analiz/cip_hisse_veri.py yeniden indirir
+veriler/ham/hisse/
+veriler/cip-hisse-*/gunluk-*.csv

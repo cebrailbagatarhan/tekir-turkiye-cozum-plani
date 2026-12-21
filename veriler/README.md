@@ -60,6 +60,10 @@ Dot'un hazırladığı genişletilmiş paket 18.073 gözlem içerir. Şeması yu
 
 16 seri (12 ILOSTAT, 4 Eurostat), önceki kopyalarla karşılaştırmalı. Eurostat'a eklenen 2026 verisine göre Türkiye'de üretken YZ kullanımı %17,19'dan %34,28'e çıktı. Ayrıntı: [ilostat-eurostat-2026-12-21/](ilostat-eurostat-2026-12-21/).
 
+## Ek paket: çip / yarı iletken hisseleri (21 Aralık 2026)
+
+18 şirket ve SOX endeksi: ay sonu kapanışları (10 yıl), getiriler, 52 hafta aralığı, SEC yıllık gelir/kâr/Ar-Ge, hesaplanan piyasa değeri. Günlük seri yalnızca yerelde. Ayrıntı: [cip-hisse-2026-12-21/](cip-hisse-2026-12-21/).
+
 ## Ek paket: bölgeler, aylık göstergeler, OECD (13 Aralık 2026)
 
 Dot'un hazırladığı ek paket 12.305 gözlem içerir; şema genişletilmiş paketle aynıdır.
