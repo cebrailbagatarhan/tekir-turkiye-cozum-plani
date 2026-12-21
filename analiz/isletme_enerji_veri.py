@@ -9,6 +9,7 @@ Enerji ve Tabii Kaynaklar Bakanlığı verisidir. Hepsi kamuya açık ve kaynak 
 """
 import csv
 import json
+import os
 import pathlib
 import sys
 import time
@@ -18,7 +19,8 @@ import pandas as pd
 
 KOK = pathlib.Path(__file__).resolve().parent.parent
 HAM = KOK / "veriler" / "ham" / "isletme_enerji"
-CIKTI = KOK / "veriler" / "isletme-enerji-2026-12-14"
+TARIH = os.environ.get("VERI_TARIHI", "2026-12-14")  # yeni paket: VERI_TARIHI=YYYY-AA-GG
+CIKTI = KOK / "veriler" / f"isletme-enerji-{TARIH}"
 UA = {"User-Agent": "tekir-veri-indir/1.0"}
 ES_API = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data"
 ES_VIEW = "https://ec.europa.eu/eurostat/databrowser/view/{}/default/table"
@@ -91,7 +93,7 @@ def ekle(indicator, region, period, value, unit, status, source, url, note, tema
 
 
 def jsonstat(f):
-    d = json.loads(f.read_text())
+    d = json.loads(f.read_text(encoding="utf-8"))
     ids, size = d["id"], d["size"]
     kat = [{v: k for k, v in d["dimension"][i]["category"]["index"].items()} for i in ids]
     lab = [d["dimension"][i]["category"].get("label", {}) for i in ids]
@@ -208,8 +210,8 @@ def isle():
     df = df.sort_values(["tema", "indicator", "region", "period"]).reset_index(drop=True)
     df.to_csv(f"{CIKTI}.csv", index=False, quoting=csv.QUOTE_NONNUMERIC, encoding="utf-8")
     pathlib.Path(f"{CIKTI}.json").write_text(json.dumps(
-        {"baslik": "İşletme demografisi ve enerji ayrıntısı veri paketi", "tarih": "2026-12-14", "satir": len(df),
-         "sema": list(df.columns), "veri": df.to_dict(orient="records")}, ensure_ascii=False, separators=(",", ":")))
+        {"baslik": "İşletme demografisi ve enerji ayrıntısı veri paketi", "tarih": TARIH, "satir": len(df),
+         "sema": list(df.columns), "veri": df.to_dict(orient="records")}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(len(df), "satır")
     print(df.groupby("tema").size().to_string())
 

@@ -64,6 +64,29 @@ Dot'un hazırladığı genişletilmiş paket 18.073 gözlem içerir. Şeması yu
 
 18 şirket ve SOX endeksi: ay sonu kapanışları (10 yıl), getiriler, 52 hafta aralığı, SEC yıllık gelir/kâr/Ar-Ge, hesaplanan piyasa değeri. Günlük seri yalnızca yerelde. Ayrıntı: [cip-hisse-2026-12-21/](cip-hisse-2026-12-21/).
 
+## Yenileme ve yeni paket (21 Aralık 2026)
+
+Mevcut paket betikleri aynı kaynaklardan yeniden çalıştırıldı. Eski tarihli dosyalar değiştirilmedi; her yeni paketin yanında önceki sürümle karşılaştırma (`*-degisiklikler.md/.csv`) var.
+
+| Paket | Önceki → yeni satır | Yeni satır | Revize | Not |
+|---|---|---:|---:|---|
+| [ekonomi-ek-2026-12-21](ekonomi-ek-2026-12-21-degisiklikler.md) | 12.305 → 12.364 | 59 | 376 | 57 gösterge × bölgede yeni dönem |
+| [tarim-2026-12-21](tarim-2026-12-21-degisiklikler.md) | 13.738 → 13.738 | 0 | 33 | FAOSTAT/Eurostat revizyonları |
+| [goc-konut-2026-12-21](goc-konut-2026-12-21-degisiklikler.md) | 2.929 → 2.930 | 1 | 2 | |
+| [isletme-enerji-2026-12-21](isletme-enerji-2026-12-21-degisiklikler.md) | 4.739 → 4.739 | 0 | 146 | Eurostat enerji revizyonları |
+| [claude-tr-yurtdisi-emek-sosyal-2026-12-21](claude-tr-yurtdisi-emek-sosyal-2026-12-21-degisiklikler.md) | 1.291 → 1.327 | 36 | 49 | Ham dosyalar için yeni `analiz/emek_sosyal_indir.py`; ham ~256 MB, depoya konmaz |
+
+Yeniden üretme: `VERI_TARIHI=2026-12-21 python analiz/<betik>.py` (ek_veri, tarim_veri, goc_konut_veri, isletme_enerji_veri); emek-sosyal için `python analiz/emek_sosyal_indir.py` ve `python -I analiz/emek_sosyal_paket.py veriler/ham/emek_sosyal veriler/claude-tr-yurtdisi-emek-sosyal-2026-12-21`.
+
+### Yeni: çocuk bakımı, kayıtlı iş ve gıda/kira fiyatları
+
+[CSV](bakim-fiyat-2026-12-21.csv) · [JSON](bakim-fiyat-2026-12-21.json) · betik `analiz/bakim_fiyat_veri.py`. 8.705 gözlem; Türkiye, Polonya, Romanya, Macaristan, Almanya, AB-27. Kaynak Eurostat (Türkiye verisi TÜİK). Tekir'in 2. ve 4. önerilerinin başlangıç ölçümleri için:
+
+- **Kurumsal çocuk bakımı** (`ilc_caindformal`): 2025'te Türkiye'de 3 yaş altı çocukların %99,1'i hiç kurumsal bakım almıyor (AB-27 %59,4).
+- **Çocuk sayısına göre istihdam, 25-49 yaş** (`lfst_hheredch`): Türkiye'de kadın istihdam oranı çocuksuzlarda %57,5, 3 ve üstü çocukta %28,4 (AB-27: %81,2 ve %59,4). Bu bir nedensellik ölçümü değildir; yaş, eğitim ve bölge farkları ayrıştırılmamıştır.
+- **İşgücü dışında olma nedeni** (`lfsa_igar`): 15-64 yaş kadınların %7,1'i bakım yükümlülüğü nedeniyle işgücü dışında (AB-27 %1,3).
+- **Gıda ve kira** (`prc_hicp_minr`, aylık, 2018'den): Kasım 2026'da Türkiye'de fiili kira yıllık %38,6, gıda %31,2, sebze %64,5. Romanya'nın kira enflasyonu da yüksek (%37,9); değer Eurostat'tan tekil sorguyla doğrulandı.
+
 ## Ek paket: bölgeler, aylık göstergeler, OECD (13 Aralık 2026)
 
 Dot'un hazırladığı ek paket 12.305 gözlem içerir; şema genişletilmiş paketle aynıdır.
