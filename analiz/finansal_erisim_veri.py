@@ -260,7 +260,7 @@ def isle_findex():
         t = g.set_index("group2")
         for kod, (isim, birim) in {**CEKIRDEK, **EK}.items():
             # Tam 0'lar atılır (28): 22'si toplam nüfusta, soru sorulmamış görünüyor (ör. DE/HU 2024: "bulabilen" ve
-            # "bulamayan" birlikte 0); 6'sı küçük alt grupta, gerçek örneklem sıfırı olabilir (nüfus payı gibi okunmamalı)
+            # "bulamayan" birlikte 0); 6'sı küçük alt grupta, gerçek örneklem sıfırı olabilir
             v = t[kod].dropna() * 100
             v = v[v != 0]
             assert v.between(0, 100).all(), (u, yil, kod)

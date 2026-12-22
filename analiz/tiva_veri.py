@@ -9,6 +9,7 @@ Ham:   veriler/ham/tiva/ (kaynak CSV'leri; yalnız sabit DATAFLOW sütunu atıl�
 
 Kaynaklar (OECD veri koşulu: atıfla her amaçla yeniden kullanım; ayrıntı paketin md dosyasında):
   - OECD Trade in Value Added (TiVA) 2026 baskısı, 1995-2024, akış sürümü 1.2
+    (Aralık 2026 revizyonundan önceki sürüm; 1.3 tanımı yayımlandı, verisi 22.12.2026'da SDMX'te henüz yoktu)
     (DSD_TIVA_MAINLV@DF_MAINLV düzeyler, DSD_TIVA_MAINSH@DF_MAINSH paylar, DSD_TIVA_EXGRVA@DF_EXGRVA katma değerin kökeni)
     Bu akışlar sdmx.oecd.org/sti-public ucundan sunulur; /public ucu yalnız başlıkları listeler.
   - OECD Trade in Employment (TiM) 2025 baskısı, 1995-2022 (DSD_TIM_2025@DF_TIM_2025)
@@ -33,7 +34,6 @@ TEMA = "İhracatta katma değer"
 
 ULKE = {"TUR": "TR", "POL": "PL", "ROU": "RO", "HUN": "HU", "MEX": "MX", "DEU": "DE", "ITA": "IT", "ESP": "ES", "CZE": "CZ",
         "KOR": "KR", "VNM": "VN", "CHN": "CN", "EU27_2020": "EU27_2020", "OECD": "OECD"}
-BIRLIK = {"EU27_2020", "OECD"}
 AB_UYE = {"POL", "ROU", "HUN", "DEU", "ITA", "ESP", "CZE"}
 # tüm ülkeler için sektörler
 SEKTOR = {"_T": "toplam", "C": "imalat (C)", "C10T12": "gıda, içecek, tütün (C10-12)", "C13T15": "tekstil, giyim, deri (C13-15)",
@@ -120,6 +120,14 @@ def ekle(ind, u, per, val, unit, kay, note, turet=False, tim=False):
                       source_url=URL[kay], note=note, tema=TEMA))
 
 
+def dikkat(u, a, pay=False):
+    """KIRILMA sektörlerinin Türkiye satırlarına eklenecek uyarı."""
+    if u != "TUR" or a not in KIRILMA:
+        return ""
+    ne = "" if pay else "bu sektörün yerli katma değer payında "
+    return f"; DİKKAT: {ne}{KIRILMA[a]} arasında ani sıçrama (kaynakta bayrak yok)"
+
+
 def oku(ad, carpan=False):
     d = pd.read_csv(HAM / ad, encoding="utf-8")
     d = d[d["OBS_VALUE"].notna()].copy()
@@ -155,7 +163,7 @@ def isle_ana(lv, sh):
     for (m, u, a, y), v in lv.items():
         sek = TUM_SEKTOR[a]
         if m in tutar and (a in CEKIRDEK or (u == "TUR" and m != "EXGR_FVA")):
-            ekle(f"{tutar[m]}: {sek}", u, y, v, usd, "lv", f"MAINLV {m}/{a}")
+            ekle(f"{tutar[m]}: {sek}", u, y, v, usd, "lv", f"MAINLV {m}/{a}" + dikkat(u, a))
         if m == "FFD_DVA":
             ekle(f"Yabancı nihai talepteki yerli katma değer: {sek}", u, y, v, usd, "lv",
                  f"MAINLV {m}/{a}; {'katma değeri üreten sektör' if a == 'C' else 'tüm sektörler'}")
@@ -166,23 +174,21 @@ def isle_ana(lv, sh):
                  f"MAINLV {m}/EXGR, {a}", True)
         if m == "EXGR" and u == "TUR" and a != "_T":
             ekle(f"Brüt ihracatta sektör payı: {sek}", u, y, 100 * v / lv[("EXGR", u, "_T", y)], "% (toplam brüt ihracat)",
-                 "lv", f"MAINLV EXGR {a}/_T", True)
+                 "lv", f"MAINLV EXGR {a}/_T" + dikkat(u, a), True)
         if m == "EXGR_DVA" and u == "TUR" and a != "_T":
             ekle(f"İhracattaki yerli katma değerde ihracatçı sektör payı: {sek}", u, y,
                  100 * v / lv[("EXGR_DVA", u, "_T", y)], "% (ihracattaki toplam yerli katma değer)", "lv",
-                 f"MAINLV EXGR_DVA {a}/_T", True)
+                 f"MAINLV EXGR_DVA {a}/_T" + dikkat(u, a), True)
     be = "% (sektörün brüt ihracatı)"
     for (m, u, a, y), v in sh.items():
         sek, nt = TUM_SEKTOR[a], f"MAINSH {m}/{a}"
         if m == "EXGR_DVA" and (a in SEKTOR or u == "TUR"):
-            if u == "TUR" and a in KIRILMA:
-                nt += f"; DİKKAT: {KIRILMA[a]} arasında ani sıçrama (kaynakta bayrak yok)"
-            ekle(f"İhracatta yerli katma değer payı: {sek}", u, y, v, be, "sh", nt)
+            ekle(f"İhracatta yerli katma değer payı: {sek}", u, y, v, be, "sh", nt + dikkat(u, a, True))
         elif m == "EXGR_FVA" and a in CEKIRDEK:
             ekle(f"İhracatta yabancı katma değer payı (geri GVC katılımı): {sek}", u, y, v, be, "sh", nt)
         elif m in ("EXGR_SERV_DVA", "EXGR_SERV_FVA") and (a in CEKIRDEK or u == "TUR"):
             ad = "yerli" if m == "EXGR_SERV_DVA" else "yabancı"
-            nt += "; hizmetler inşaat dahil (F-T)"
+            nt += "; hizmetler inşaat dahil (F-T)" + dikkat(u, a)
             ekle(f"İhracatta {ad} hizmet katma değeri payı: {sek}", u, y, v, be, "sh", nt)
         elif m in ("EXGR_FNL_DVA", "EXGR_INT_DVA") and a == "_T":
             ad = "nihai" if m == "EXGR_FNL_DVA" else "ara"
@@ -224,7 +230,7 @@ def isle_koken(lv, va):
             x = v - va[(u, k, u, a, y)] if uye else v
             ekle(f"Sektör ihracatındaki yabancı katma değerin kökeni, {TUM_SEKTOR[a]}: {ORTAK[p]}", u, y, 100 * x / t,
                  "% (sektörün brüt ihracatı)", "va", f"EXGRVA {p}/_T/{a}, MAINLV EXGR'ye bölündü"
-                 + ("; AB-27'de ülkenin kendisi hariç" if uye else ""), True)
+                 + ("; AB-27'de ülkenin kendisi hariç" if uye else "") + dikkat(u, a), True)
         if k == ENERJI[0] and p == "W":
             dis = sum(va[("W", e, u, a, y)] - va[(u, e, u, a, y)] for e in ENERJI)
             nt = f"EXGRVA kaynak sektör {'+'.join(ENERJI)}, ihracatçı {a}"

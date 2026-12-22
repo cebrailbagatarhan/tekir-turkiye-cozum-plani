@@ -169,6 +169,8 @@ def ekle(ind, bolge, per, val, unit, status, source, url, note):
 
 def es_ekle(r, ind, unit, veri, note):
     src = "Eurostat (TR verisi TÜİK)" if r.bolge == "TR" else "Eurostat"
+    if veri == "ei_bsin_q_r2":  # anketi TÜİK değil, Komisyon'un ulusal ortakları yapar
+        src = "Eurostat (Avrupa Komisyonu iş anketi)"
     ekle(ind, r.bolge, r.time, r.value, unit, durum(r.flag), src, ES_SAYFA.format(veri), f"{veri}; {note}")
 
 

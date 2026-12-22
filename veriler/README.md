@@ -78,6 +78,18 @@ Beş paket, Tekir'in önerilerine bağlı başlangıç ölçümleri için. Hepsi
 
 Uyarılar (ayrıntı paket `.md` dosyalarında): CBAM ürün eşlemesi HS4/HS6 düzeyinde yaklaşık, elektrik miktarı yok; Eurostat'ın TR otel doluluk oranı 2018 sonrası gerçekçi değil, analizde kullanılmamalı; Meksika için COFOG yok; para politikası paketinde Aralık 2026 satırları ay tamamlanmadan alındı.
 
+## Yeni paketler: ihracatta katma değer, finansal erişim, makine yatırımı ve imalat saatleri (22 Aralık 2026)
+
+Üç paket daha, aynı şema ve düzende. Dosya adları ilk indirme tarihini taşır (21 Aralık). Her paketi yazandan ayrı bir denetim kaynağa karşı sınadı; sonuçlar `.md` dosyalarında.
+
+| Paket | Satır | Kaynak | Öneri | Türkiye için öne çıkan |
+|---|---:|---|---|---|
+| [tiva-2026-12-21](tiva-2026-12-21.md) | 27.004 | OECD TiVA 2026 baskısı (sürüm 1.2), OECD TiM 2025 | 5. Enerji ve ihracat | Brüt ihracatın %77,0'si yerli katma değer (2024, tahmin; 2022 %72,2); imalatta %69,2 |
+| [finansal-erisim-2026-12-21](finansal-erisim-2026-12-21.md) | 19.745 | Dünya Bankası Global Findex 2025, WDI | 1. Geçim; 3. KOBİ | 15 yaş üstünün %81,6'sının hesabı var (2024); erkek-kadın farkı 19,9 puan |
+| [makine-imalat-2026-12-21](makine-imalat-2026-12-21.md) | 29.111 | Eurostat, OECD, ILOSTAT | "Fikrimi ne değiştirir?" | 2026-Q3'te reel makine yatırımı yıllık −%1,6 (tahmin bayraklı), imalatta çalışılan saat −%2,7 (takvim düzeltmeli) |
+
+Uyarılar: TiVA cari dolardır, hacim ölçmez; OECD Aralık 2026'da 1.3 sürümünü duyurdu ama verisi henüz açılmadı, paket yenilenmeli. Findex'in Türkiye görüşme biçimi dalgalar arasında değişiyor (2014 ve 2021 telefon). OECD'nin veri koşulu atıfla serbest kullanıma izin veriyor; bu metin arama sonucunda okundu, koşul sayfası doğrudan açılamadı.
+
 ## Yenileme ve yeni paket (21 Aralık 2026)
 
 Mevcut paket betikleri aynı kaynaklardan yeniden çalıştırıldı. Eski tarihli dosyalar değiştirilmedi; her yeni paketin yanında önceki sürümle karşılaştırma (`*-degisiklikler.md/.csv`) var.
