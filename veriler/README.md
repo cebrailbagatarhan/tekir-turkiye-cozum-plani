@@ -85,6 +85,7 @@ Aynı şema ve düzende yeni konular. Her paketi yazandan ayrı bir denetim kayn
 | Paket | Satır | Kaynak | Konu | Türkiye için öne çıkan |
 |---|---:|---|---|---|
 | [kar-ucret-2026-12-23](kar-ucret-2026-12-23.md) | 16.790 | Eurostat, OECD, ILOSTAT, TÜİK-TCMB | Fiyat artışının kâr, ücret, vergi ve ithalata bölünmesi; sektör ve ülke | Kâr payı 2019 %60,4, 2022 %66,9, 2025 %57,5 |
+| [gelir-esitsizlik-2026-12-23](gelir-esitsizlik-2026-12-23.md) | 15.964 | Eurostat, OECD, ILOSTAT, Dünya Bankası | Gelir payları, yoksulluk, çalışan yoksulluğu, ücret eşitsizliği, vergi ve transfer etkisi | Gini 43,9 (2025, bütün nüfus); 65+ yoksulluğu 2021 %11,9, 2025 %28,8 |
 <!-- ikinci-tur -->
 
 OECD verisi atıfla kullanıldı; koşul sayfası doğrudan açılamadı (403), metin arama sonucunda okundu.
