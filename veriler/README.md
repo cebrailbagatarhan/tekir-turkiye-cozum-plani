@@ -78,6 +78,17 @@ Beş paket, Tekir'in önerilerine bağlı başlangıç ölçümleri için. Hepsi
 
 Uyarılar (ayrıntı paket `.md` dosyalarında): CBAM ürün eşlemesi HS4/HS6 düzeyinde yaklaşık, elektrik miktarı yok; Eurostat'ın TR otel doluluk oranı 2018 sonrası gerçekçi değil, analizde kullanılmamalı; Meksika için COFOG yok; para politikası paketinde Aralık 2026 satırları ay tamamlanmadan alındı.
 
+## İkinci tur paketleri (23 Aralık 2026)
+
+Aynı şema ve düzende yeni konular. Her paketi yazandan ayrı bir denetim kaynağa karşı sınadı. Yorum bölümleri: [rapor/bolumler](../rapor/bolumler/) altında `c` ile başlayan dosyalar.
+
+| Paket | Satır | Kaynak | Konu | Türkiye için öne çıkan |
+|---|---:|---|---|---|
+| [kar-ucret-2026-12-23](kar-ucret-2026-12-23.md) | 16.790 | Eurostat, OECD, ILOSTAT, TÜİK-TCMB | Fiyat artışının kâr, ücret, vergi ve ithalata bölünmesi; sektör ve ülke | Kâr payı 2019 %60,4, 2022 %66,9, 2025 %57,5 |
+<!-- ikinci-tur -->
+
+OECD verisi atıfla kullanıldı; koşul sayfası doğrudan açılamadı (403), metin arama sonucunda okundu.
+
 ## Ayrıntılı yorum raporu (23 Aralık 2026)
 
 [Türkiye ekonomisi: verinin anlattığı](../rapor/turkiye-verinin-anlattigi.pdf) (257 sayfa) bu klasördeki verileri yorumlar. Bölüm metinleri, sayı kayıtları ve yeniden üretme: [rapor/bolumler](../rapor/bolumler/README.md).
