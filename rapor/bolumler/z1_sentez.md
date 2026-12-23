@@ -8,7 +8,7 @@
 
 **Üretim.** İmalat hacmi 2026'nın üçüncü çeyreğinde 2024 başındaki yerindeydi [SM2, SM3]. Aynı üretim daha az emekle yapılıyor: fabrikalarda çalışılan saat 2022 sonundan beri %12,0 azaldı, saat başına üretim %18,2 arttı [SM14, SM32]. Bu, verimlilik kazancı ile iş kaybının aynı anda yaşandığı anlamına gelir.
 
-**Haneler.** Ciddi yoksunluk içindekilerin payı 2025'te %12,0'a indi [EY52]. Göreli yoksulluk ise %23,4'te kaldı ve Gini katsayısı 45,6 [EY44, EY1]. İnsanların temel ihtiyaçlarını karşılaması kolaylaştı, aralarındaki mesafe kapanmadı.
+**Haneler.** Ciddi yoksunluk içindekilerin payı 2025'te %12,0'a indi [EY52]. Göreli yoksulluk ise %23,4'te kaldı ve Gini katsayısı 43,9 [EY44, EY1]. İnsanların temel ihtiyaçlarını karşılaması kolaylaştı, aralarındaki mesafe kapanmadı.
 
 **Dış denge.** On iki aylık cari açık Ekim 2026'da 38,4 milyar dolar [DD8]. Milli gelire oranla tarihsel olarak ılımlı, ama ilk on aylık açık bir yılda 18,6 milyardan 26,8 milyar dolara büyüdü [DD7, DD6]. Aynı on iki ayda net kredi kullanımı 49,7 milyar dolardı [DD36].
 

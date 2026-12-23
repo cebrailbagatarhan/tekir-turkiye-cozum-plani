@@ -2098,14 +2098,14 @@ DD77,b21_dis_denge,Dış borç/GSMG 2025 Güney Afrika,49.25,,veriler/ekonomi-ge
 DD78,b21_dis_denge,5 yıllık CDS 7 Aralık 2026,293.0,,veriler/claude-ekonomi-2026-12-12.csv,Türkiye 5 yıllık CDS,TR,2026-12-07,293.0,Para Ajansı (piyasa verisi)
 DD79,b21_dis_denge,Rezerv ithalat ayı 2022,3.88,,veriler/ekonomi-genis-2026-12-21.csv,"Rezervler, ithalat ayı",TR,2022,3.8766,Dünya Bankası WDI
 DD80,b21_dis_denge,Rezerv ithalat ayı 2025,5.13,,veriler/ekonomi-genis-2026-12-21.csv,"Rezervler, ithalat ayı",TR,2025,5.1277,Dünya Bankası WDI
-EY1,b22_esitsizlik_yonetisim,Gini SILC TR 2025,45.6,,veriler/ekonomi-genis-2026-12-21.csv,"Gini katsayısı (eşdeğer harcanabilir gelir, SILC)",TR,2025,45.6,Eurostat (TR verisi TÜİK GYKA)
-EY2,b22_esitsizlik_yonetisim,AB,28.6,,veriler/ekonomi-genis-2026-12-21.csv,"Gini katsayısı (eşdeğer harcanabilir gelir, SILC)",AB-27,2025,28.6,Eurostat (TR verisi TÜİK GYKA)
-EY3,b22_esitsizlik_yonetisim,TR 2014,42.4,,veriler/ekonomi-genis-2026-12-21.csv,"Gini katsayısı (eşdeğer harcanabilir gelir, SILC)",TR,2014,42.4,Eurostat (TR verisi TÜİK GYKA)
-EY4,b22_esitsizlik_yonetisim,AB 2014,30.4,,veriler/ekonomi-genis-2026-12-21.csv,"Gini katsayısı (eşdeğer harcanabilir gelir, SILC)",AB-27,2014,30.4,Eurostat (TR verisi TÜİK GYKA)
-EY5,b22_esitsizlik_yonetisim,TR 2006,45.5,,veriler/ekonomi-genis-2026-12-21.csv,"Gini katsayısı (eşdeğer harcanabilir gelir, SILC)",TR,2006,45.5,Eurostat (TR verisi TÜİK GYKA)
-EY6,b22_esitsizlik_yonetisim,TR 2024,46.4,,veriler/ekonomi-genis-2026-12-21.csv,"Gini katsayısı (eşdeğer harcanabilir gelir, SILC)",TR,2024,46.4,Eurostat (TR verisi TÜİK GYKA)
-EY7,b22_esitsizlik_yonetisim,fark 2025,17.0,v[0]-v[1],veriler/ekonomi-genis-2026-12-21.csv,"Gini katsayısı (eşdeğer harcanabilir gelir, SILC)",TR; AB-27,2025,45.6; 28.6,Eurostat (TR verisi TÜİK GYKA)
-EY8,b22_esitsizlik_yonetisim,fark 2014,12.0,v[0]-v[1],veriler/ekonomi-genis-2026-12-21.csv,"Gini katsayısı (eşdeğer harcanabilir gelir, SILC)",TR; AB-27,2014,42.4; 30.4,Eurostat (TR verisi TÜİK GYKA)
+EY1,b22_esitsizlik_yonetisim,"Gini SILC TR 2025, toplam nüfus",43.9,,veriler/gelir-esitsizlik-2026-12-23.csv,"Gini, transferlerden sonra (eşdeğer harcanabilir gelir)",TR,2025,43.9,Eurostat (TR verisi TÜİK)
+EY2,b22_esitsizlik_yonetisim,Gini AB 2025,29.2,,veriler/gelir-esitsizlik-2026-12-23.csv,"Gini, transferlerden sonra (eşdeğer harcanabilir gelir)",AB-27,2025,29.2,Eurostat
+EY3,b22_esitsizlik_yonetisim,Gini TR 2014,41.2,,veriler/gelir-esitsizlik-2026-12-23.csv,"Gini, transferlerden sonra (eşdeğer harcanabilir gelir)",TR,2014,41.2,Eurostat (TR verisi TÜİK)
+EY4,b22_esitsizlik_yonetisim,Gini AB 2014,30.9,,veriler/gelir-esitsizlik-2026-12-23.csv,"Gini, transferlerden sonra (eşdeğer harcanabilir gelir)",AB-27,2014,30.9,Eurostat
+EY5,b22_esitsizlik_yonetisim,Gini TR 2006,44.9,,veriler/gelir-esitsizlik-2026-12-23.csv,"Gini, transferlerden sonra (eşdeğer harcanabilir gelir)",TR,2006,44.9,Eurostat (TR verisi TÜİK)
+EY6,b22_esitsizlik_yonetisim,Gini TR 2024,44.8,,veriler/gelir-esitsizlik-2026-12-23.csv,"Gini, transferlerden sonra (eşdeğer harcanabilir gelir)",TR,2024,44.8,Eurostat (TR verisi TÜİK)
+EY7,b22_esitsizlik_yonetisim,fark 2025,14.7,v[0]-v[1],veriler/gelir-esitsizlik-2026-12-23.csv,"Gini, transferlerden sonra (eşdeğer harcanabilir gelir)",TR; AB-27,2025,43.9; 29.2,Eurostat (TR verisi TÜİK); Eurostat
+EY8,b22_esitsizlik_yonetisim,fark 2014,10.3,v[0]-v[1],veriler/gelir-esitsizlik-2026-12-23.csv,"Gini, transferlerden sonra (eşdeğer harcanabilir gelir)",TR; AB-27,2014,41.2; 30.9,Eurostat (TR verisi TÜİK); Eurostat
 EY9,b22_esitsizlik_yonetisim,S80 TR 2025,8.93,,veriler/ekonomi-ek-2026-12-21.csv,Gelir eşitsizliği: en zengin %20'nin en yoksul %20'ye oranı (S80/S20),TR,2025,8.93,Eurostat (TR verisi TÜİK GYKA)
 EY10,b22_esitsizlik_yonetisim,S80 AB,4.62,,veriler/ekonomi-ek-2026-12-21.csv,Gelir eşitsizliği: en zengin %20'nin en yoksul %20'ye oranı (S80/S20),AB-27,2025,4.62,Eurostat (TR verisi TÜİK GYKA)
 EY11,b22_esitsizlik_yonetisim,S80 TR 2015,8.62,,veriler/ekonomi-ek-2026-12-21.csv,Gelir eşitsizliği: en zengin %20'nin en yoksul %20'ye oranı (S80/S20),TR,2015,8.62,Eurostat (TR verisi TÜİK GYKA)
@@ -2117,15 +2117,12 @@ EY16,b22_esitsizlik_yonetisim,BR 2024,50.3,,veriler/ekonomi-genis-2026-12-21.csv
 EY17,b22_esitsizlik_yonetisim,ZA 2022,54.1,,veriler/ekonomi-genis-2026-12-21.csv,Gini katsayısı,ZA,2022,54.1,Dünya Bankası WDI
 EY18,b22_esitsizlik_yonetisim,MX 2024,42.6,,veriler/ekonomi-genis-2026-12-21.csv,Gini katsayısı,MX,2024,42.6,Dünya Bankası WDI
 EY19,b22_esitsizlik_yonetisim,MX 2014,48.9,,veriler/ekonomi-genis-2026-12-21.csv,Gini katsayısı,MX,2014,48.9,Dünya Bankası WDI
-EY20,b22_esitsizlik_yonetisim,TR 2014,41.2,,veriler/ekonomi-genis-2026-12-21.csv,Gini katsayısı,TR,2014,41.2,Dünya Bankası WDI
-EY21,b22_esitsizlik_yonetisim,TR 2007,38.4,,veriler/ekonomi-genis-2026-12-21.csv,Gini katsayısı,TR,2007,38.4,Dünya Bankası WDI
 EY22,b22_esitsizlik_yonetisim,BR 2014,52.1,,veriler/ekonomi-genis-2026-12-21.csv,Gini katsayısı,BR,2014,52.1,Dünya Bankası WDI
-EY23,b22_esitsizlik_yonetisim,SILC TR 2023,46.2,,veriler/ekonomi-genis-2026-12-21.csv,"Gini katsayısı (eşdeğer harcanabilir gelir, SILC)",TR,2023,46.2,Eurostat (TR verisi TÜİK GYKA)
+EY23,b22_esitsizlik_yonetisim,Gini SILC TR 2023,44.2,,veriler/gelir-esitsizlik-2026-12-23.csv,"Gini, transferlerden sonra (eşdeğer harcanabilir gelir)",TR,2023,44.2,Eurostat (TR verisi TÜİK)
 EY24,b22_esitsizlik_yonetisim,en zengin %10 TR,34.4,,veriler/ekonomi-genis-2026-12-21.csv,En zengin %10'un gelir payı,TR,2023,34.4,Dünya Bankası WDI
 EY25,b22_esitsizlik_yonetisim,en yoksul %10 TR,2.1,,veriler/ekonomi-genis-2026-12-21.csv,En yoksul %10'un gelir payı,TR,2023,2.1,Dünya Bankası WDI
 EY26,b22_esitsizlik_yonetisim,kat TR,16.380952,v[0]/v[1],veriler/ekonomi-genis-2026-12-21.csv,En zengin %10'un gelir payı; En yoksul %10'un gelir payı,TR,2023,34.4; 2.1,Dünya Bankası WDI
 EY27,b22_esitsizlik_yonetisim,kat PL,6.939394,v[0]/v[1],veriler/ekonomi-genis-2026-12-21.csv,En zengin %10'un gelir payı; En yoksul %10'un gelir payı,PL,2023,22.9; 3.3,Dünya Bankası WDI
-EY28,b22_esitsizlik_yonetisim,zengin TR 2007,28.2,,veriler/ekonomi-genis-2026-12-21.csv,En zengin %10'un gelir payı,TR,2007,28.2,Dünya Bankası WDI
 EY29,b22_esitsizlik_yonetisim,zengin PL,22.9,,veriler/ekonomi-genis-2026-12-21.csv,En zengin %10'un gelir payı,PL,2023,22.9,Dünya Bankası WDI
 EY30,b22_esitsizlik_yonetisim,"8,30 TR 2002",50.5,,veriler/ekonomi-ek-2026-12-21.csv,"Günlük 8,30 $ (2021 SAGP) altında yaşayan nüfus",TR,2002,50.5,Dünya Bankası WDI
 EY31,b22_esitsizlik_yonetisim,"8,30 TR 2023",4.1,,veriler/ekonomi-ek-2026-12-21.csv,"Günlük 8,30 $ (2021 SAGP) altında yaşayan nüfus",TR,2023,4.1,Dünya Bankası WDI
@@ -2136,11 +2133,9 @@ EY35,b22_esitsizlik_yonetisim,"8,30 RO 2002",70.9,,veriler/ekonomi-ek-2026-12-21
 EY36,b22_esitsizlik_yonetisim,"8,30 RO 2023",5.1,,veriler/ekonomi-ek-2026-12-21.csv,"Günlük 8,30 $ (2021 SAGP) altında yaşayan nüfus",RO,2023,5.1,Dünya Bankası WDI
 EY37,b22_esitsizlik_yonetisim,"8,30 PL 2023",1.1,,veriler/ekonomi-ek-2026-12-21.csv,"Günlük 8,30 $ (2021 SAGP) altında yaşayan nüfus",PL,2023,1.1,Dünya Bankası WDI
 EY38,b22_esitsizlik_yonetisim,"8,30 MX 2024",21.4,,veriler/ekonomi-ek-2026-12-21.csv,"Günlük 8,30 $ (2021 SAGP) altında yaşayan nüfus",MX,2024,21.4,Dünya Bankası WDI
-EY39,b22_esitsizlik_yonetisim,"8,30 TR 2014 ",20.3,,veriler/ekonomi-ek-2026-12-21.csv,"Günlük 8,30 $ (2021 SAGP) altında yaşayan nüfus",TR,2014,20.3,Dünya Bankası WDI
 EY40,b22_esitsizlik_yonetisim,"8,30 TR 2020",15.0,,veriler/ekonomi-ek-2026-12-21.csv,"Günlük 8,30 $ (2021 SAGP) altında yaşayan nüfus",TR,2020,15.0,Dünya Bankası WDI
 EY41,b22_esitsizlik_yonetisim,ulusal çizgi 2024,13.0,,veriler/claude-ekonomi-2026-12-12.csv,Yoksulluk oranı (ulusal yoksulluk çizgisi),TR,2024,13.0,Dünya Bankası WDI SI.POV.NAHC
 EY42,b22_esitsizlik_yonetisim,2022-23 düşüş,6.7,v[0]-v[1],veriler/ekonomi-ek-2026-12-21.csv,"Günlük 8,30 $ (2021 SAGP) altında yaşayan nüfus",TR,2022; 2023,10.8; 4.1,Dünya Bankası WDI
-EY43,b22_esitsizlik_yonetisim,2014-20 düşüş,5.3,v[0]-v[1],veriler/ekonomi-ek-2026-12-21.csv,"Günlük 8,30 $ (2021 SAGP) altında yaşayan nüfus",TR,2014; 2020,20.3; 15.0,Dünya Bankası WDI
 EY44,b22_esitsizlik_yonetisim,göreli 2025,23.4,,veriler/antalya-2026-12-21.csv,Göreli yoksulluk riski oranı (sosyal transferler sonrası),TR,2025,23.4,Eurostat (TR verisi TÜİK)
 EY45,b22_esitsizlik_yonetisim,göreli 2008,24.7,,veriler/antalya-2026-12-21.csv,Göreli yoksulluk riski oranı (sosyal transferler sonrası),TR,2008,24.7,Eurostat (TR verisi TÜİK)
 EY46,b22_esitsizlik_yonetisim,göreli 2023,20.7,,veriler/antalya-2026-12-21.csv,Göreli yoksulluk riski oranı (sosyal transferler sonrası),TR,2023,20.7,Eurostat (TR verisi TÜİK)
@@ -2200,6 +2195,20 @@ EY99,b22_esitsizlik_yonetisim,TR hukuk düşüş,-0.8661,v[0]-v[1],veriler/ekono
 EY100,b22_esitsizlik_yonetisim,MX hukuk düşüş,-0.644,v[0]-v[1],veriler/ekonomi-ek-2026-12-21.csv,Yönetişim: hukukun üstünlüğü (WGI tahmini),MX,2025; 2010,-1.1682; -0.5242,Dünya Bankası WDI
 EY101,b22_esitsizlik_yonetisim,çalışan yoksulluğu 2025,0.066,,veriler/ekonomi-genis-2026-12-21.csv,"Çalışan yoksulluğu oranı (ILO modellenmiş), toplam, 15+",TR,2025,0.066,ILOSTAT
 EY102,b22_esitsizlik_yonetisim,TR S80 2024,9.06,,veriler/ekonomi-ek-2026-12-21.csv,Gelir eşitsizliği: en zengin %20'nin en yoksul %20'ye oranı (S80/S20),TR,2024,9.06,Eurostat (TR verisi TÜİK GYKA)
+EY103,b22_esitsizlik_yonetisim,"Gini TR 2022, en yüksek",45.3,,veriler/gelir-esitsizlik-2026-12-23.csv,"Gini, transferlerden sonra (eşdeğer harcanabilir gelir)",TR,2022,45.3,Eurostat (TR verisi TÜİK)
+EY104,b22_esitsizlik_yonetisim,2006-2025 en yüksek ve en düşük Gini farkı,4.1,max(v)-min(v),veriler/gelir-esitsizlik-2026-12-23.csv,"Gini, transferlerden sonra (eşdeğer harcanabilir gelir)",TR,2006; 2007; 2008; 2009; 2010; 2011; 2012; 2013; 2014; 2015; 2016; 2017; 2018; 2019; 2020; 2021; 2022; 2023; 2024; 2025,44.9; 43.2; 43.0; 44.2; 43.5; 43.3; 42.8; 42.1; 41.2; 41.9; 42.6; 43.0; 43.0; 41.7; 43.4; 42.5; 45.3; 44.2; 44.8; 43.9,Eurostat (TR verisi TÜİK)
+EY105,b22_esitsizlik_yonetisim,"DB Gini TR 2019, tüketim anketi",41.9091,,veriler/gelir-esitsizlik-2026-12-23.csv,"Dünya Bankası, tüketim anketi: Gini",TR,2019,41.9091,Dünya Bankası PIP
+EY106,b22_esitsizlik_yonetisim,"DB Gini TR 2019, gelir anketi",43.8338,,veriler/gelir-esitsizlik-2026-12-23.csv,"Dünya Bankası, gelir anketi: Gini",TR,2019,43.8338,Dünya Bankası PIP
+EY107,b22_esitsizlik_yonetisim,"DB Gini TR 2017, gelir anketi",43.5317,,veriler/gelir-esitsizlik-2026-12-23.csv,"Dünya Bankası, gelir anketi: Gini",TR,2017,43.5317,Dünya Bankası PIP
+EY108,b22_esitsizlik_yonetisim,en zengin onda birin payı 2014,31.8,,veriler/gelir-esitsizlik-2026-12-23.csv,Gelir payı: 10. onda birlik dilim,TR,2014,31.8,Eurostat (TR verisi TÜİK)
+EY109,b22_esitsizlik_yonetisim,en zengin onda birin payı 2025,34.8,,veriler/gelir-esitsizlik-2026-12-23.csv,Gelir payı: 10. onda birlik dilim,TR,2025,34.8,Eurostat (TR verisi TÜİK)
+EY110,b22_esitsizlik_yonetisim,en yoksul onda birin payı 2014,2.1,,veriler/gelir-esitsizlik-2026-12-23.csv,Gelir payı: 1. onda birlik dilim,TR,2014,2.1,Eurostat (TR verisi TÜİK)
+EY111,b22_esitsizlik_yonetisim,en yoksul onda birin payı 2025,2.2,,veriler/gelir-esitsizlik-2026-12-23.csv,Gelir payı: 1. onda birlik dilim,TR,2025,2.2,Eurostat (TR verisi TÜİK)
+EY112,b22_esitsizlik_yonetisim,en zengin onda birin payı 2006,33.9,,veriler/gelir-esitsizlik-2026-12-23.csv,Gelir payı: 10. onda birlik dilim,TR,2006,33.9,Eurostat (TR verisi TÜİK)
+EY113,b22_esitsizlik_yonetisim,"8,30 dolar altı 2019, tüketim anketi",18.8023,,veriler/gelir-esitsizlik-2026-12-23.csv,"Dünya Bankası, tüketim anketi: günde 8,30 doların altındakiler",TR,2019,18.8023,Dünya Bankası PIP
+EY114,b22_esitsizlik_yonetisim,"8,30 dolar altı 2019, gelir anketi",15.9191,,veriler/gelir-esitsizlik-2026-12-23.csv,"Dünya Bankası, gelir anketi: günde 8,30 doların altındakiler",TR,2019,15.9191,Dünya Bankası PIP
+EY115,b22_esitsizlik_yonetisim,"8,30 dolar altı 2014-2019 düşüş, tüketim anketi",1.4652,v[0]-v[1],veriler/gelir-esitsizlik-2026-12-23.csv,"Dünya Bankası, tüketim anketi: günde 8,30 doların altındakiler",TR,2014; 2019,20.2675; 18.8023,Dünya Bankası PIP
+EY116,b22_esitsizlik_yonetisim,"8,30 dolar altı 2017-2020 düşüş, gelir anketi",1.7319,v[0]-v[1],veriler/gelir-esitsizlik-2026-12-23.csv,"Dünya Bankası, gelir anketi: günde 8,30 doların altındakiler",TR,2017; 2020,16.6975; 14.9656,Dünya Bankası PIP
 BL1,b23_bolgeler,"AB-27 = 100, 2024",100.0,,veriler/ekonomi-ek-2026-12-21.csv,"Kişi başı GSYH, SAGP, AB-27=100",AB-27,2024,100.0,Eurostat nama_10r_2gdp
 BL2,b23_bolgeler,"Kişi başı GSYH, SAGP, AB=100, TR, 2024",69.0,,veriler/ekonomi-ek-2026-12-21.csv,"Kişi başı GSYH, SAGP, AB-27=100",TR,2024,69.0,Eurostat nama_10r_2gdp
 BL3,b23_bolgeler,"Kişi başı GSYH, SAGP, AB=100, TR10 İstanbul, 2024",110.0,,veriler/ekonomi-ek-2026-12-21.csv,"Kişi başı GSYH, SAGP, AB-27=100",TR10 İstanbul,2024,110.0,Eurostat nama_10r_2gdp

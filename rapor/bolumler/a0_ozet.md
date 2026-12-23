@@ -15,7 +15,7 @@
 9. **İhracat faturası büyüyor, hacmi küçülüyor.** Dolar değeri 2026'nın ilk sekiz ayında %4,0 arttı; hacim ilk üç çeyrekte de yıllık olarak geriledi [TO7, TO13, TO14, TO15]. İhracattaki yerli değer payı 2024'te %77,0 [TV1].
 10. **Dış açık ılımlı, finansmanı kısa soluklu.** On iki aylık cari açık 38,4 milyar dolar [DD8]. Açık daha çok krediyle karşılandı, doğrudan yatırım çok küçük kaldı.
 11. **Kamu borcu az, faizi pahalı.** Borç milli gelirin %23,7'si, faiz harcaması %3,9'u; eğitim harcaması ise %3,1 [KM1, KM36, KM37].
-12. **Mutlak yoksunluk azaldı, eşitsizlik azalmadı.** Ciddi yoksunluk 2025'te %12,0; göreli yoksulluk %23,4 ve Gini katsayısı 45,6 [EY52, EY44, EY1].
+12. **Mutlak yoksunluk azaldı, eşitsizlik azalmadı.** Ciddi yoksunluk 2025'te %12,0; göreli yoksulluk %23,4 ve Gini katsayısı 43,9 [EY52, EY44, EY1].
 
 ## Plan için ne değişiyor?
 
