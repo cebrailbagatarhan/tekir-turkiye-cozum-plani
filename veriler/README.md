@@ -78,6 +78,10 @@ Beş paket, Tekir'in önerilerine bağlı başlangıç ölçümleri için. Hepsi
 
 Uyarılar (ayrıntı paket `.md` dosyalarında): CBAM ürün eşlemesi HS4/HS6 düzeyinde yaklaşık, elektrik miktarı yok; Eurostat'ın TR otel doluluk oranı 2018 sonrası gerçekçi değil, analizde kullanılmamalı; Meksika için COFOG yok; para politikası paketinde Aralık 2026 satırları ay tamamlanmadan alındı.
 
+## Ayrıntılı yorum raporu (23 Aralık 2026)
+
+[Türkiye ekonomisi: verinin anlattığı](../rapor/turkiye-verinin-anlattigi.pdf) (257 sayfa) bu klasördeki verileri yorumlar. Bölüm metinleri, sayı kayıtları ve yeniden üretme: [rapor/bolumler](../rapor/bolumler/README.md).
+
 ## Yeni paketler: ihracatta katma değer, finansal erişim, makine yatırımı ve imalat saatleri (22 Aralık 2026)
 
 Üç paket daha, aynı şema ve düzende. Dosya adları ilk indirme tarihini taşır (21 Aralık). Her paketi yazandan ayrı bir denetim kaynağa karşı sınadı; sonuçlar `.md` dosyalarında.

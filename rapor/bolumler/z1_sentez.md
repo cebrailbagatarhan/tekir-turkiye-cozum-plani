@@ -65,7 +65,7 @@ Koşulun kurgusunda da bir sorun var. Saat başına üretim artarken saatin azal
 
 **Antalya temsilî değil.** Bölge 26 bölge içinde kadın istihdamında birinci, işsizlikte en düşük üçüncü [AN3, AN4]. İmalatın Antalya ilinin gelirindeki payı %7,1, ülkede %19,0 [AN12, AN13]. Antalya'da iyi sonuç veren bir pilotun Şanlıurfa'da ya da Kocaeli'de aynı sonucu vereceği varsayılamaz. İkinci bir bölgede küçük bir eş pilot, genelleme sorununu baştan azaltır.
 
-**Gıda zinciri kısmı elimizdeki veriyle sınanamıyor.** Üretici, hal ve perakende fiyatını aynı ürün ve gün için birleştiren bir seri depoda yok. Bu, pilotu gereksiz kılmaz; tersine, pilotun üreteceği ilk değer bu ölçümün kendisi olur.
+**Gıda zinciri kısmının ilk ürünü ölçümün kendisi olur.** Gıda, Kasım 2021'den beri genel fiyatlardan %12,0 fazla, son iki yılda ise %2,4 az arttı [TG8, TG9]. Yani asıl sorun gıdaya özgü bir sıçramadan çok genel enflasyon. Aracının payı ise ölçülmüyor: üretici, hal ve perakende fiyatını aynı ürün ve gün için birleştiren bir seri depoda yok. Kalite eşleştirmesi önemli, çünkü tek bir günde Antalya halinde domatesin kilosu 25 ile 65 lira arasında değişiyordu [TG97, TG98].
 
 ## Beşinci öneri: enerji ve ihracat
 
