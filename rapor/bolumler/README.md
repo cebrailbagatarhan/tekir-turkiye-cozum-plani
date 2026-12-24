@@ -1,11 +1,11 @@
 # Türkiye ekonomisi: verinin anlattığı (23 Aralık 2026)
 
-Depodaki verilerin ayrıntılı yorumu. Okunacak sürüm: [PDF](../turkiye-verinin-anlattigi.pdf). Bu klasör raporun kaynağıdır.
+Depodaki verilerin ayrıntılı yorumu. Okunacak sürümler: [birinci cilt](../turkiye-verinin-anlattigi.pdf) (`a`, `b`, `z` bölümleri) ve [ikinci cilt, yedi yeni konu](../turkiye-yedi-yeni-konu.pdf) (`c` bölümleri). Bu klasör raporun kaynağıdır.
 
 - `*.md`: bölüm metinleri. `sekil` ve `tablo` blokları değer içermez; çizilecek satırları tanımlar.
 - `*.jsonl`: olgu kayıtları. Metindeki `[EN2]` gibi kodlar buraya bağlanır.
-- `olgu-kayitlari.csv`: bütün kayıtlar tek tabloda (dosya, gösterge, bölge, dönem, hesap).
-- `liste.json`: bölüm sırası. `DALLAR.tsv`: yolu `dallar/` ile başlayan dosyaların hangi dalda durduğu.
+- `olgu-kayitlari.csv` ve `olgu-kayitlari-cilt2.csv`: iki cildin kayıtları tek tabloda (dosya, gösterge, bölge, dönem, hesap).
+- `liste.json`, `liste_cilt2.json`: bölüm sırası. `DALLAR.tsv`: yolu `dallar/` ile başlayan dosyaların hangi dalda durduğu.
 
 Yeniden üretme (Python: pandas, matplotlib, markdown, pypdf; Node: playwright):
 

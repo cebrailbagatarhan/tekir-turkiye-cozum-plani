@@ -80,7 +80,7 @@ Uyarılar (ayrıntı paket `.md` dosyalarında): CBAM ürün eşlemesi HS4/HS6 d
 
 ## İkinci tur paketleri (23 Aralık 2026)
 
-Aynı şema ve düzende yeni konular. Her paketi yazandan ayrı bir denetim kaynağa karşı sınadı. Yorum bölümleri: [rapor/bolumler](../rapor/bolumler/) altında `c` ile başlayan dosyalar.
+Aynı şema ve düzende yeni konular. Her paketi yazandan ayrı bir denetim kaynağa karşı sınadı. Yorum: [Türkiye ekonomisi, yedi yeni konu](../rapor/turkiye-yedi-yeni-konu.pdf) (65 sayfa); kaynak dosyalar [rapor/bolumler](../rapor/bolumler/) altında `c` ile başlar.
 
 | Paket | Satır | Kaynak | Konu | Türkiye için öne çıkan |
 |---|---:|---|---|---|

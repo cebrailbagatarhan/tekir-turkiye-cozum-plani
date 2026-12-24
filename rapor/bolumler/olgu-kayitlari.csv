@@ -1822,6 +1822,15 @@ YZ112,b18_yz_arge_teknoloji,iş amaçlı 45-54 AB,26.26,,veriler/ilostat-eurosta
 YZ113,b18_yz_arge_teknoloji,TÜİK 2021,2.7,,veriler/claude-ekonomi-2026-12-12.csv,Girişimlerde yapay zeka kullanım oranı,TR,2021,2.7,TÜİK
 YZ114,b18_yz_arge_teknoloji,kadın iş amaçlı TR,10.54,,veriler/ilostat-eurostat-2026-12-21/yeni_donemler.csv,,,,10.54,Eurostat isoc_ai_iaiu
 YZ115,b18_yz_arge_teknoloji,erkek iş amaçlı TR,15.05,,veriler/ilostat-eurostat-2026-12-21/yeni_donemler.csv,,,,15.05,Eurostat isoc_ai_iaiu
+YZ116,b18_yz_arge_teknoloji,YZ işletme TR 2026,13.9,,veriler/arge-dijital-2026-12-23.csv,"İşletmelerde yapay zekâ, en az bir yapay zekâ teknolojisi: 10+ çalışan",TR,2026,13.9,Eurostat (TR verisi TÜİK)
+YZ117,b18_yz_arge_teknoloji,YZ işletme AB 2026,32.5,,veriler/arge-dijital-2026-12-23.csv,"İşletmelerde yapay zekâ, en az bir yapay zekâ teknolojisi: 10+ çalışan",AB-27,2026,32.5,Eurostat (TR verisi TÜİK)
+YZ118,b18_yz_arge_teknoloji,puan farkı 2025,12.5,v[0]-v[1],veriler/arge-dijital-2026-12-23.csv,"İşletmelerde yapay zekâ, en az bir yapay zekâ teknolojisi: 10+ çalışan",AB-27; TR,2025,19.9; 7.4,Eurostat (TR verisi TÜİK)
+YZ119,b18_yz_arge_teknoloji,puan farkı 2026,18.6,v[0]-v[1],veriler/arge-dijital-2026-12-23.csv,"İşletmelerde yapay zekâ, en az bir yapay zekâ teknolojisi: 10+ çalışan",AB-27; TR,2026,32.5; 13.9,Eurostat (TR verisi TÜİK)
+YZ120,b18_yz_arge_teknoloji,kat 2025,2.689189,v[0]/v[1],veriler/arge-dijital-2026-12-23.csv,"İşletmelerde yapay zekâ, en az bir yapay zekâ teknolojisi: 10+ çalışan",AB-27; TR,2025,19.9; 7.4,Eurostat (TR verisi TÜİK)
+YZ121,b18_yz_arge_teknoloji,kat 2026,2.338129,v[0]/v[1],veriler/arge-dijital-2026-12-23.csv,"İşletmelerde yapay zekâ, en az bir yapay zekâ teknolojisi: 10+ çalışan",AB-27; TR,2026,32.5; 13.9,Eurostat (TR verisi TÜİK)
+YZ122,b18_yz_arge_teknoloji,firma içi Ar-Ge yapan firma payı 2022-2024,7.8,,veriler/arge-dijital-2026-12-23.csv,"Yenilik anketi, firma içinde Ar-Ge yapan yenilikçi firma: 10+ çalışan",TR,2024,7.8,Eurostat (TR verisi TÜİK)
+YZ123,b18_yz_arge_teknoloji,250+ payı 2015,65.7723,,veriler/arge-dijital-2026-12-23.csv,Şirket Ar-Ge'sinde büyüklük payı: 250+ çalışan,TR,2015,65.7723,Eurostat (TR verisi TÜİK)
+YZ124,b18_yz_arge_teknoloji,250+ payı 2024,64.9818,,veriler/arge-dijital-2026-12-23.csv,Şirket Ar-Ge'sinde büyüklük payı: 250+ çalışan,TR,2024,64.9818,Eurostat (TR verisi TÜİK)
 BY1,b19_buyume_yakinsama,Kişi başı reel GSYH 2000,14856.91,,veriler/ekonomi-genis-2026-12-21.csv,"Kişi başı GSYH, SAGP, 2021 sabit uluslararası $",TR,2000,14856.9146,Dünya Bankası WDI
 BY2,b19_buyume_yakinsama,Kişi başı reel GSYH 2025,37402.1,,veriler/ekonomi-genis-2026-12-21.csv,"Kişi başı GSYH, SAGP, 2021 sabit uluslararası $",TR,2025,37402.1029,Dünya Bankası WDI
 BY3,b19_buyume_yakinsama,Kişi başı reel GSYH artışı 2000→2025,2.52,v[1]/v[0],veriler/ekonomi-genis-2026-12-21.csv,"Kişi başı GSYH, SAGP, 2021 sabit uluslararası $",TR,2000; 2025,14856.9146; 37402.1029,Dünya Bankası WDI

@@ -376,7 +376,7 @@ def main():
     kom, arg = sys.argv[1], sys.argv[2:]
     CIKTI.mkdir(exist_ok=True)
     if kom in ("sina", "ciz"):
-        adlar = arg or sorted(p.stem for p in BOLUM.glob("[abz]*.md"))
+        adlar = arg or sorted(p.stem for p in BOLUM.glob("[abcz]*.md"))
         kotu = 0
         for ad in adlar:
             o = olgular(ad); h = olgu_sina(o); u = metin_sina(ad, o); s = []
