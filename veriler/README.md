@@ -89,6 +89,7 @@ Aynı şema ve düzende yeni konular. Her paketi yazandan ayrı bir denetim kayn
 | [beceri-uyum-2026-12-23](beceri-uyum-2026-12-23.md) | 19.392 | Eurostat, OECD, ILOSTAT, TÜİK | Eğitim-iş uyumu, mezun istihdamı, kazanç, yetişkin eğitimi, bilişim | Yeni üniversite mezunu istihdamı %66,6 (AB %86,9); fazla eğitimlilik %36,1 (AB %21,4), 2025 |
 | [yaslanma-emeklilik-2026-12-23](yaslanma-emeklilik-2026-12-23.md) | 20.160 | BM WPP 2024, Eurostat, OECD | Yaşlanma hızı, projeksiyonlar, emekli sayısı ve harcaması, yaşlı geliri, istihdam senaryosu | 65+ payı %10'dan %20'ye 23 yılda (2023-2046, projeksiyon); 100 çalışana 51 aylık alan (2024, tahmin) |
 | [arge-dijital-2026-12-23](arge-dijital-2026-12-23.md) | 19.920 | Eurostat, OECD, Dünya Bankası | Ar-Ge, patent, yenilik, işletmelerde dijital araçlar ve yapay zekâ, dijital beceri | Yapay zekâ kullanan işletme %13,9 (AB %32,5); temel dijital beceri %37,5 (AB %62,3), 2026 |
+| [sirket-demografi-2026-12-23](sirket-demografi-2026-12-23.md) | 19.321 | Eurostat (TÜİK) | Girişim kuruluşu, kapanışı, hayatta kalma, hızlı büyüme; AB iflas endeksleri | Üç yıllık hayatta kalma 2022 %54,9 (zirve), 2024 %49,2; kapanış verisi 2023'te bitiyor |
 <!-- ikinci-tur -->
 
 OECD verisi atıfla kullanıldı; koşul sayfası doğrudan açılamadı (403), metin arama sonucunda okundu.
