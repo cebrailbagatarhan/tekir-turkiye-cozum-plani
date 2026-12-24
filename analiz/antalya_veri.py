@@ -53,6 +53,7 @@ SORGU = {
     "istihdam_orani": ("lfst_r_lfe2emprt", f"{geo(G2)}&sinceTimePeriod=2008&age=Y15-64&age=Y20-64&age=Y15-24&age=Y55-64"),
     "issizlik": ("lfst_r_lfu3rt", f"{geo(G2)}&sinceTimePeriod=2008&isced11=TOTAL&age=Y15-74&age=Y15-24&age=Y15-29"),
     "katilim": ("lfst_r_lfp2act", f"{geo(G2)}&sinceTimePeriod=2008&age=Y15-64"),
+    "katilim_oran": ("lfst_r_lfp2actrt", f"{geo(G2)}&sinceTimePeriod=2008&age=Y15-64"),
     "istihdam_sektor": ("lfst_r_lfe2en2", f"{geo(G2)}&sinceTimePeriod=2008&age=Y_GE15&sex=T"),
     "neet": ("edat_lfse_22", f"{geo(G2)}&sinceTimePeriod=2008&age=Y15-29"),
     "nufus_yas": ("demo_r_pjanaggr3", f"{geo(G3)}&sinceTimePeriod=2008&sex=T"),
@@ -242,8 +243,11 @@ def main():
         ekle(f"İşsizlik oranı, {YAS[x['age']]}, {CINS[x['sex']]}", x, "% (işgücü)", "lfst_r_lfu3rt", g)
     r, g = oku("katilim")
     for x in r:
+        ekle(f"İşgücü, {YAS[x['age']]}, {CINS[x['sex']]}", x, "bin kişi", "lfst_r_lfp2act", g)
+    r, g = oku("katilim_oran")
+    for x in r:
         ekle(f"İşgücüne katılma oranı, {YAS[x['age']]}, {CINS[x['sex']]}", x, "% (yaş grubundaki nüfus)",
-             "lfst_r_lfp2act", g)
+             "lfst_r_lfp2actrt", g)
     r, g = oku("istihdam_sektor")
     for x in r:
         if x["nace_r2"] in NACE:

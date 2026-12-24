@@ -69,7 +69,7 @@ Hizmet enflasyonu ve beklentiler birlikte düşerken makine yatırımı ve imala
 
 [Veri dosyaları ve yöntem notu](veriler/)
 
-**Detaylı veri raporu (13 Aralık 2026):** [Türkiye ekonomisi: detaylı veri raporu](rapor/turkiye-ekonomisi-detayli-rapor.md) · [web sürümü](rapor/) · [genişletilmiş veri (CSV, 18.073 satır)](veriler/ekonomi-genis-2026-12-13.csv)
+**Detaylı veri raporu (13 Aralık 2026):** [Türkiye ekonomisi: detaylı veri raporu](rapor/turkiye-ekonomisi-detayli-rapor.md) · [web sürümü](rapor/) · [genişletilmiş veri (CSV, 18.071 satır)](veriler/ekonomi-genis-2026-12-13.csv)
 
 ## Kaynaklar
 

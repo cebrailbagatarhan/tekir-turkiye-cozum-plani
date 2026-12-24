@@ -6,10 +6,10 @@
 | makine-imalat-2026-12-21 | 29.111 | 239 | 10 | 2008–2026 | Eurostat, OECD Quarterly National Accounts, OECD SDBS ve diğerleri |
 | tiva-2026-12-21 | 27.004 | 243 | 14 | 1995–2024 | OECD TiVA 2026 baskısı, OECD TiM 2025 baskısı |
 | finansal-erisim-2026-12-21 | 19.745 | 772 | 13 | 2004–2025 | Dünya Bankası Global Findex Data, Dünya Bankası WDI |
-| ekonomi-genis-2026-12-21 | 18.377 | 260 | 12 | 1955–2031 | Dünya Bankası WDI, ILOSTAT, IMF WEO ve diğerleri |
-| ekonomi-genis-2026-12-13 | 18.073 | 259 | 12 | 1955–2031 | Dünya Bankası WDI, ILOSTAT, IMF WEO ve diğerleri |
+| ekonomi-genis-2026-12-21 | 18.375 | 260 | 12 | 1955–2031 | Dünya Bankası WDI, ILOSTAT, IMF WEO ve diğerleri |
+| ekonomi-genis-2026-12-13 | 18.071 | 259 | 12 | 1955–2031 | Dünya Bankası WDI, ILOSTAT, IMF WEO ve diğerleri |
 | kobi-2026-12-21 | 16.369 | 348 | 8 | 2006–2025 | OECD SDBS, OECD Financing SMEs and Entrepre, ILOSTAT ve diğerleri |
-| antalya-2026-12-21 | 16.198 | 144 | 11 | 2000–2025 | Eurostat |
+| antalya-2026-12-21 | 16.468 | 147 | 11 | 2000–2025 | Eurostat |
 | tarim-2026-12-13 | 13.738 | 353 | 19 | 2000–2035 | FAOSTAT, FAOSTAT dış ticaret, Dünya Bankası WDI ve diğerleri |
 | tarim-2026-12-21 | 13.738 | 353 | 19 | 2000–2035 | FAOSTAT, FAOSTAT dış ticaret, Dünya Bankası WDI ve diğerleri |
 | ekonomi-ek-2026-12-21 | 12.364 | 137 | 39 | 1996–2028 | Eurostat, Dünya Bankası WDI, Avrupa Komisyonu iş ve tüketici  ve diğerleri |
@@ -20,8 +20,8 @@
 | kamu-maliye-2026-12-21 | 5.068 | 45 | 8 | 2010–2027 | IMF Government Finance Statistic, OECD Global Revenue Statistics, IMF World Economic Outlook ve diğerleri |
 | isletme-enerji-2026-12-14 | 4.739 | 89 | 11 | 2010–2026 | Eurostat |
 | isletme-enerji-2026-12-21 | 4.739 | 89 | 11 | 2010–2026 | Eurostat |
-| goc-konut-2026-12-21 | 2.930 | 31 | 15 | 2008–2026 | Eurostat |
-| goc-konut-2026-12-13 | 2.929 | 31 | 15 | 2008–2026 | Eurostat |
+| goc-konut-2026-12-21 | 2.930 | 34 | 15 | 2008–2026 | Eurostat |
+| goc-konut-2026-12-13 | 2.929 | 34 | 15 | 2008–2026 | Eurostat |
 | claude-tr-yurtdisi-emek-sosyal-2026-12-21 | 1.327 | 29 | 11 | 2015–2026 | OECD Taxing Wages, OECD SOCX, ILOSTAT ve diğerleri |
 | claude-tr-yurtdisi-emek-sosyal-2026-12-14 | 1.291 | 29 | 11 | 2015–2025 | OECD Taxing Wages, OECD SOCX, ILOSTAT ve diğerleri |
 | claude-ekonomi-2026-12-12 | 1.275 | 517 | 13 | 2021–2029 | TÜİK, TCMB, Strateji ve Bütçe Başkanlığı ve diğerleri |

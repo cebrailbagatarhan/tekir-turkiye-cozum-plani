@@ -445,11 +445,11 @@ KK61,b05_konut_kira,Ruhsat 2019 bin,323.4,,dallar/veriler/astra-tr-de-konut-baki
 KK62,b05_konut_kira,Ruhsat 2025 bin,1185.1,,dallar/veriler/astra-tr-de-konut-bakim-2026-12-13/konut.csv,,TR,2025,1185.1,Eurostat sts_cobp
 KK63,b05_konut_kira,Ruhsat ort 2010-17,940.1125,sum(v)/8,dallar/veriler/astra-tr-de-konut-bakim-2026-12-13/konut.csv,,TR,2010; 2011; 2012; 2013; 2014; 2015; 2016; 2017,904.8; 650.9; 768.8; 838.4; 1030.4; 901.8; 1014.0; 1411.8,Eurostat sts_cobp
 KK64,b05_konut_kira,Ruhsat ort 2018-25,748.25,sum(v)/8,dallar/veriler/astra-tr-de-konut-bakim-2026-12-13/konut.csv,,TR,2018; 2019; 2020; 2021; 2022; 2023; 2024; 2025,683.9; 323.4; 561.9; 739.9; 718.6; 921.3; 851.9; 1185.1,Eurostat sts_cobp
-KK65,b05_konut_kira,Ruhsat alan 2026Q2 %,-10.6,,veriler/goc-konut-2026-12-21.csv,"Konut yapı ruhsatları, alan (m²)",TR,2026-Q2,-10.6,Eurostat sts_cobp
-KK66,b05_konut_kira,Maliyet 2026Q3 %,28.8,,veriler/goc-konut-2026-12-21.csv,"Yeni konut, inşaat maliyet endeksi",TR,2026-Q3,28.8,Eurostat
+KK65,b05_konut_kira,Ruhsat alan 2026Q2 %,-10.6,,veriler/goc-konut-2026-12-21.csv,"Konut yapı ruhsatları, alan (m²), yıllık değişim",TR,2026-Q2,-10.6,Eurostat sts_cobp
+KK66,b05_konut_kira,Maliyet 2026Q3 %,28.8,,veriler/goc-konut-2026-12-21.csv,"Yeni konut, inşaat maliyet endeksi, yıllık değişim",TR,2026-Q3,28.8,Eurostat
 KK67,b05_konut_kira,Maliyet kat 2021ort-2026Q2,7.802,v[0]/100,veriler/goc-konut-2026-12-21.csv,"Yeni konut, inşaat maliyet endeksi",TR,2026-Q2,780.2,Eurostat
 KK68,b05_konut_kira,Nominal konut fiyatı kat 2021ort-2026Q2,11.492,v[0]/(sum(v[1:])/4),dallar/veriler/dot-konut-fiyatlari-2026-12-14.csv,"Konut fiyatları, nominal, endeks",Türkiye,2026-Q2; 2021-Q1; 2021-Q2; 2021-Q3; 2021-Q4,4838.687; 360.532; 389.636; 427.116; 506.903,BIS konut fiyatları
-KK69,b05_konut_kira,Maliyet 2026Q2 %,27.9,,veriler/goc-konut-2026-12-21.csv,"Yeni konut, inşaat maliyet endeksi",TR,2026-Q2,27.9,Eurostat
+KK69,b05_konut_kira,Maliyet 2026Q2 %,27.9,,veriler/goc-konut-2026-12-21.csv,"Yeni konut, inşaat maliyet endeksi, yıllık değişim",TR,2026-Q2,27.9,Eurostat
 KK70,b05_konut_kira,İnşaat üretimi Ekim 2026,-9.4,,veriler/ekonomi-ek-2026-12-21.csv,"İnşaat üretimi, yıllık değişim, inşaat (F)",TR,2026-10,-9.4,Eurostat
 KK71,b05_konut_kira,İnşaat üretimi Eylül 2025,20.7,,veriler/ekonomi-ek-2026-12-21.csv,"İnşaat üretimi, yıllık değişim, inşaat (F)",TR,2025-09,20.7,Eurostat
 KK72,b05_konut_kira,İnşaat güveni,-21.5,,veriler/ekonomi-ek-2026-12-21.csv,İnşaat güven göstergesi,TR,2026-11,-21.5,Avrupa Komisyonu

@@ -1,6 +1,6 @@
 # Paket karşılaştırması: `ekonomi-genis-2026-12-13.csv` → `ekonomi-genis-2026-12-21.csv`
 
-- Satır: 18.073 → 18.377
+- Satır: 18.073 → 18.377 (24 Aralık düzeltmesinden sonra 18.071 → 18.375)
 - Yeni satır: 314
 - Değeri değişen (revize) satır: 605
 - Yeni pakette olmayan satır: 10

@@ -33,12 +33,11 @@ En sık karşılaştırılanlar Polonya, Romanya, Macaristan ve Meksika. Bunlar 
 
 Bölümler yazılırken bazı veri dosyalarında kusurlar bulundu. Bunlara dayanan sayılar metne alınmadı ya da uyarıyla verildi:
 
-- Antalya dosyasında "İşgücüne katılma oranı, 15-64" satırları yüzde diye etiketli, ama değerler bin kişi.
-- Göç ve konut dosyasında iki göstergede endeks düzeyi ile yüzde değişim karışmış.
 - Finansal piyasalar dosyasındaki Türkiye "politika faizi" aslında gecelik borçlanma faizi. Aynı dosyanın mevduat faizi TCMB'nin ağırlıklı ortalamasıyla uyuşmuyor.
 - OECD ücret dosyasında Türkiye için 1990-2009 arası bütün yıllar aynı değeri taşıyor.
-- Kasım 2026 enflasyonu geniş ekonomi dosyasında iki ayrı satırda geçiyor.
 - 2025 bütçe açığı, 2024 elektrik üretimi, swap hariç net rezerv ve AB ile ticaret dengesi kaynağa göre değişiyor. İlgili bölümler iki değeri de verir.
+
+24 Aralık'ta dört kusur dosyalarda düzeltildi: Gini serisindeki yaş grubu, Antalya'daki işgücü etiketi, göç ve konut dosyasında karışan birimler ve iki kez yazılmış Kasım enflasyonu.
 
 ## Tarih
 

@@ -18,7 +18,7 @@ Bu sonuç başlangıç yılına bağlı. 2014 serinin en eşit yılıydı. 2006'
 
 Üstteki kazancın kaynağı dilimin tamamı da değil. En zengin %1'in payı 2014'te %7,2, 2025'te %10,6 [GE8, GE9]. Bu artış, beşte birlik dilimin toplam kazancından bile büyük; dilimin geri kalanı pay kaybetti. Ama tek yüzdelik dilim ankette az sayıda haneye dayanır. Oran 2022'de %14,6'ya çıkıp ertesi yıl %11,5'e indi [GE10, GE11]. Böyle bir seride yön okunabilir, tek yılın düzeyi okunamaz. Anketlerin çok zenginleri eksik yakaladığı da bilinir.
 
-Eşitsizliği tek sayıda özetleyen Gini katsayısı (sıfır tam eşitlik, yüz tam eşitsizlik) Türkiye'de 43,9, AB'de 29,2 [GE12, GE13]. Bir düzeltme: raporun önceki sürümünde kullanılan 45,6 ve 28,6 değerleri toplam nüfusun değil, 18 yaş altının Gini'siymiş [GE14, GE15]. Kaynak tablo iki yaş grubunu birlikte veriyor ve depodaki eski dosyaya yanlış olanı girmiş; raporda düzeltildi. Yön değişmiyor: toplam nüfusta da AB ile fark 2014'te 10,3 puandı, 2025'te 14,7 puan [GE16, GE17].
+Eşitsizliği tek sayıda özetleyen Gini katsayısı (sıfır tam eşitlik, yüz tam eşitsizlik) Türkiye'de 43,9, AB'de 29,2 [GE12, GE13]. Raporun ilk sürümünde ve depodaki eski dosyada bu iki sayı yanlışlıkla 18 yaş altına aitti; ikisi de düzeltildi. AB ile fark 2014'te 10,3 puandı, 2025'te 14,7 puan [GE16, GE17].
 
 ## Yoksulluk riskini en çok çocuk sayısı, eğitim ve işsizlik ayırıyor
 

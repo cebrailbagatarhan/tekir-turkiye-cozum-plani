@@ -285,6 +285,8 @@ f = HAM / "eurostat" / "ilc_di12_tr.json"
 if f.exists():
     recs, upd = jsonstat(f)
     for r in recs:
+        if r["age"] != "TOTAL":  # dosyada 18 yaş altı (Y_LT18) da var
+            continue
         ekle("Gini katsayısı (eşdeğer harcanabilir gelir, SILC)", GEO[r["geo"]], r["time"], r["value"], "endeks (0-100)",
              "gerçekleşme", "Eurostat (TR verisi TÜİK GYKA)", ES.format("ilc_di12"), "Gelir referans yılı anket yılından bir önce",
              "gelir dağılımı")
@@ -386,6 +388,9 @@ for elle in ("guncel-2026-belgeler.csv",):
 # --------------------------------------------------------------------------------------------
 df = pd.DataFrame(satirlar)
 df = df.drop_duplicates(subset=["indicator", "region", "period", "source", "status"], keep="last")
+# 12 Aralık paketinden taşınan satır, aynı değer başka kaynaktan zaten varsa ikinci kez yazılmaz
+tasinan = df["note"].astype(str).str.contains("Tekir 12.12.2026 paketinden")
+df = df[~(tasinan & df.duplicated(["indicator", "region", "period", "value"], keep=False))]
 df = df.sort_values(["tema", "indicator", "region", "period"]).reset_index(drop=True)
 df.to_csv(f"{CIKTI}.csv", index=False, quoting=csv.QUOTE_NONNUMERIC, encoding="utf-8")
 meta = {

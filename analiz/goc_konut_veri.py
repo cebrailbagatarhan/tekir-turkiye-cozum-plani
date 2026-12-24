@@ -157,6 +157,8 @@ def isle():
         for r in recs:
             ne = {"BPRM_DW": "daire sayısı", "BPRM_SQM": "alan (m²)"}[r["indic_bt"]]
             b = {"I21": "endeks (2021=100)", "PCH_SM": "% (geçen yılın aynı çeyreğine göre)"}[r["unit"]]
+            if r["unit"] == "PCH_SM":
+                ne += ", yıllık değişim"
             ekle(f"Konut yapı ruhsatları, {ne}", r["geo"], r["time"], r["value"], b, "gerçekleşme", "Eurostat (TR verisi TÜİK)",
                  ES_VIEW.format("sts_cobp_q"), f"Konut binaları (CPA F41001), arındırılmamış; güncelleme {upd}", "konut")
     f = HAM / "insaat_maliyet.json"
@@ -165,6 +167,8 @@ def isle():
         for r in recs:
             ne = {"COST": "inşaat maliyet endeksi", "PRC_PRR": "inşaat üretici fiyatı"}[r["indic_bt"]]
             b = {"I21": "endeks (2021=100)", "PCH_SM": "% (geçen yılın aynı çeyreğine göre)"}[r["unit"]]
+            if r["unit"] == "PCH_SM":
+                ne += ", yıllık değişim"
             ekle(f"Yeni konut, {ne}", r["geo"], r["time"], r["value"], b, "gerçekleşme", "Eurostat (TR verisi TÜİK)",
                  ES_VIEW.format("sts_copi_q"), f"Konut binaları (topluluk konutları hariç); güncelleme {upd}", "konut")
     mulk = {"OWN": "ev sahibi", "OWN_L": "ev sahibi, kredili", "RENT": "kiracı", "RENT_MKT": "kiracı, piyasa kirası",

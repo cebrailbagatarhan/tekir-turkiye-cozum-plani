@@ -18,7 +18,7 @@ Her satır gösterge, coğrafya, dönem, değer, birim, statü, kurum, kaynak ba
 
 ## Genişletilmiş paket (13 Aralık 2026)
 
-Dot'un hazırladığı genişletilmiş paket 18.073 gözlem içerir. Şeması yukarıdakiyle aynıdır, sonuna `tema` sütunu eklenmiştir. 12 Aralık paketinin 37 satırı değiştirilmeden içine alınmıştır.
+Dot'un hazırladığı genişletilmiş paket 18.071 gözlem içerir. Şeması yukarıdakiyle aynıdır, sonuna `tema` sütunu eklenmiştir. 12 Aralık paketinin 37 satırı değiştirilmeden içine alınmıştır.
 
 - [CSV indir](https://raw.githubusercontent.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/main/veriler/ekonomi-genis-2026-12-13.csv)
 - [JSON indir](https://raw.githubusercontent.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/main/veriler/ekonomi-genis-2026-12-13.json)
@@ -46,7 +46,7 @@ Dot'un hazırladığı genişletilmiş paket 18.073 gözlem içerir. Şeması yu
 
 ## Güncelleme: genişletilmiş paket (21 Aralık 2026)
 
-13 Aralık genişletilmiş paketi aynı hatla (`analiz/veri_indir.py` → `analiz/veri_isle.py`) yeniden üretildi. 18.377 gözlem; şema aynı. 13 Aralık dosyaları değiştirilmedi.
+13 Aralık genişletilmiş paketi aynı hatla (`analiz/veri_indir.py` → `analiz/veri_isle.py`) yeniden üretildi. 18.375 gözlem; şema aynı. 13 Aralık dosyaları değiştirilmedi.
 
 - [CSV indir](https://raw.githubusercontent.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/claude/veri-guncelleme-2026-12-21/veriler/ekonomi-genis-2026-12-21.csv) · [JSON indir](https://raw.githubusercontent.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/claude/veri-guncelleme-2026-12-21/veriler/ekonomi-genis-2026-12-21.json)
 - [Değişiklik özeti](ekonomi-genis-2026-12-21-degisiklikler.md) ve satır satır [değişiklikler](ekonomi-genis-2026-12-21-degisiklikler.csv) (`analiz/paket_karsilastir.py` ile).
@@ -73,7 +73,7 @@ Beş paket, Tekir'in önerilerine bağlı başlangıç ölçümleri için. Hepsi
 | [cbam-2026-12-21](cbam-2026-12-21.md) | 7.214 | Eurostat Comext (AB ithalatı) | 5. Enerji ve ihracat | 2025'te AB'nin Türkiye'den CBAM kapsamındaki ithalatı 10,84 milyar EUR, Türkiye'den toplam ithalatın %10,5'i; AB dışı çimento ithalatında Türkiye payı %38,8 |
 | [kobi-2026-12-21](kobi-2026-12-21.md) | 16.369 | OECD SDBS, OECD SME Scoreboard, ILOSTAT, Dünya Bankası Enterprise Surveys | 3. KOBİ verimliliği | KOBİ'ler istihdamın %72,2'si, katma değerin %54,4'ü (2024); KOBİ görece verimliliği 250+ = 100 iken 37,8 (2023; Almanya 68,5) |
 | [kamu-maliye-2026-12-21](kamu-maliye-2026-12-21.md) | 5.068 | OECD Revenue Statistics, IMF GFS (COFOG), IMF WEO | 6. Finansman ve denetim | Vergi/GSYH %24,5 (2025; OECD %34,2); dolaylı vergilerin payı %43,6 (2024); sosyal koruma harcaması GSYH'nin %10,3'ü |
-| [antalya-2026-12-21](antalya-2026-12-21.md) | 16.198 | Eurostat bölgesel (TÜİK) | 4. Gıda, kira ve Antalya pilotu | Antalya ili kişi başı GSYH 15.800 EUR (2024; TR 14.100); TR61'de 111,9 milyon geceleme, Türkiye'nin %44'ü (2025) |
+| [antalya-2026-12-21](antalya-2026-12-21.md) | 16.468 | Eurostat bölgesel (TÜİK) | 4. Gıda, kira ve Antalya pilotu | Antalya ili kişi başı GSYH 15.800 EUR (2024; TR 14.100); TR61'de 111,9 milyon geceleme, Türkiye'nin %44'ü (2025) |
 | [para-politikasi-2026-12-21](para-politikasi-2026-12-21.md) | 10.319 | BIS Data Portal | 1. Fiyat istikrarı | Politika faizi %36 (BIS son gözlem 04.12.2026); yıllık TÜFE %29,77 ve ex post reel faiz +6,2 puan (Ekim 2026) |
 
 Uyarılar (ayrıntı paket `.md` dosyalarında): CBAM ürün eşlemesi HS4/HS6 düzeyinde yaklaşık, elektrik miktarı yok; Eurostat'ın TR otel doluluk oranı 2018 sonrası gerçekçi değil, analizde kullanılmamalı; Meksika için COFOG yok; para politikası paketinde Aralık 2026 satırları ay tamamlanmadan alındı.
@@ -94,6 +94,12 @@ Aynı şema ve düzende yeni konular. Her paketi yazandan ayrı bir denetim kayn
 <!-- ikinci-tur -->
 
 OECD verisi atıfla kullanıldı; koşul sayfası doğrudan açılamadı (403), metin arama sonucunda okundu.
+
+## Eski paketlerde düzeltme (24 Aralık 2026)
+
+- **ekonomi-genis (13 ve 21 Aralık):** "Gini katsayısı (eşdeğer harcanabilir gelir, SILC)" 36 satırda 18 yaş altının değerini taşıyordu; bütün nüfusla değiştirildi (TR 2025: 45,6 yerine 43,9). İki kez yazılmış Kasım 2026 TÜFE satırları teke indi (her dosyada 2 satır eksildi).
+- **goc-konut (13 ve 21 Aralık):** Konut ruhsatı ve inşaat maliyeti göstergelerinde yüzde satırları artık ayrı adda: "..., yıllık değişim". Değerler aynı.
+- **antalya (21 Aralık):** Bin kişi olan işgücü satırları doğru adlandırıldı, gerçek katılma oranı eklendi.
 
 ## Ayrıntılı yorum raporu (23 Aralık 2026)
 
