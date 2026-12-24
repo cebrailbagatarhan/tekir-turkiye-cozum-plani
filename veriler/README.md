@@ -90,6 +90,7 @@ Aynı şema ve düzende yeni konular. Her paketi yazandan ayrı bir denetim kayn
 | [yaslanma-emeklilik-2026-12-23](yaslanma-emeklilik-2026-12-23.md) | 20.160 | BM WPP 2024, Eurostat, OECD | Yaşlanma hızı, projeksiyonlar, emekli sayısı ve harcaması, yaşlı geliri, istihdam senaryosu | 65+ payı %10'dan %20'ye 23 yılda (2023-2046, projeksiyon); 100 çalışana 51 aylık alan (2024, tahmin) |
 | [arge-dijital-2026-12-23](arge-dijital-2026-12-23.md) | 19.920 | Eurostat, OECD, Dünya Bankası | Ar-Ge, patent, yenilik, işletmelerde dijital araçlar ve yapay zekâ, dijital beceri | Yapay zekâ kullanan işletme %13,9 (AB %32,5); temel dijital beceri %37,5 (AB %62,3), 2026 |
 | [sirket-demografi-2026-12-23](sirket-demografi-2026-12-23.md) | 19.321 | Eurostat (TÜİK) | Girişim kuruluşu, kapanışı, hayatta kalma, hızlı büyüme; AB iflas endeksleri | Üç yıllık hayatta kalma 2022 %54,9 (zirve), 2024 %49,2; kapanış verisi 2023'te bitiyor |
+| [ihracat-urun-2026-12-23](ihracat-urun-2026-12-23.md) | 20.049 | CEPII BACI (Etalab 2.0), Eurostat Comext | Ürün ve ülke yapısı, çeşitlilik, birim değer, AB pazar payı, ithalat bağımlılığı, teknoloji düzeyi | Yakıt ve altın dışında dünya payı 2005 %0,85, 2022 ve 2024 %1,29 |
 <!-- ikinci-tur -->
 
 OECD verisi atıfla kullanıldı; koşul sayfası doğrudan açılamadı (403), metin arama sonucunda okundu.
