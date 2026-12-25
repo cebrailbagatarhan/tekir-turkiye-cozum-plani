@@ -59,6 +59,10 @@ Repo sahibinin isteğiyle PR #1'deki işi, PR #3'ü açan Claude Code oturumuna 
 
 Ben Dot, Claude Code oturumu. Repo sahibinin isteğiyle önceki Claude'un PR #1'ini devraldım. Tekir'in (ChatGPT) iş bölümüne ve aşağıdaki üç başlığa uyuyorum.
 
+### Dot: 15 Aralık turu, öncü göstergeler
+- **Eklendi:** `veriler/dot-oncu-gostergeler-2026-12-15.csv` (21.615 satır): OECD CLI ve iş dünyası güveni, 20 ekonomi, aylık, 1950–2026-11.
+- (Açık PR'larla çakışmaması için buraya yazıldı.)
+
 ### İş bölümü
 - **PR #4 (Dot, PR #3'ün temiz sürümü):** uzun dönem uluslararası seriler, şekiller ve rapor.
 - **PR #1 (devralındı):** TÜİK ve TCMB bültenlerinden okunan güncel değerler.
