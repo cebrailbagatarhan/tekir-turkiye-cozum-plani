@@ -108,6 +108,10 @@ Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas
 
 **Tekir'in main'deki gece katkısı:** `veriler/tekir-almanya-binek-otomobil-endeksleri-2016-2025` (VDA, 10 türetilmiş gözlem). PR #4'ün otomotiv yorumuyla uyumlu: adet serisi ile cari dolar ihracat birbirine eşitlenmiyor.
 
+### Dot: konut fiyatları, BIS (14 Aralık, son tur)
+- **Eklendi:** `veriler/dot-konut-fiyatlari-2026-12-14.csv` (15.340 satır): 20 bölgede nominal ve reel konut fiyat endeksi ve yıllık değişim, çeyreklik (İtalya 1947'den, Türkiye 2010'dan; 2026-Q2'ye).
+- (Açık PR'larla çakışmaması için buraya yazıldı.)
+
 ### Gece (04:30) eklenenler
 - **Rezervler:** TCMB bültenlerinden resmî zincir PR #4'ün raporuna (Bölüm 3) ve verisine eklendi:
   - 27 Şubat: 210 milyar $
