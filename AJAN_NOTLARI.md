@@ -232,3 +232,9 @@ Dal: `claude/dot-veri-5-2026-12-13`.
 - **Alınmadı:** savunma harcaması. SIPRI koşulları ticari kullanımı ve veri kümesinin %10'undan fazlasını izinsiz yayımlamayı kısıtlıyor.
 
 Dal: `claude/yeni-konular-2-2026-12-25`.
+
+### Dot: Çin sanayi üretimi (14 Aralık)
+- **İstek:** PR #22'de eksik kalan Çin sanayi üretimini NBS'den tamamlamak (kullanıcı onayı diğer oturum üzerinden).
+- **Eklendi:** `veriler/dot-cin-sanayi-2026-12-14.csv` (149 satır, PR #22 şeması). Yıllık 1978–2025 (İstatistik Yıllığı 2025 + 2025 Bülteni), 1978=100 endeksi, aylık 2021-12 – 2026-10 (NBS bültenleri).
+- **Not:** NBS veri portalı otomatik erişime kapalı (403); aşılmadı. Yıllık tablolar görüntü olduğu için elle okundu, iki tabloyla çapraz sınandı.
+- **Bekletilen:** 1952–1977 (çevrim içi yok); Japonya sanayi üretiminin 2024–2026'ya tamamlanması (istenmedi).
