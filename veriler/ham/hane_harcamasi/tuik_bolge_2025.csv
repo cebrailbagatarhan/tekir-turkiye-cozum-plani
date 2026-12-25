@@ -1,0 +1,28 @@
+# TUIK Hanehalki Tuketim Harcamasi, Bolgesel 2025, bulten 53958, 16.10.2026; 2023-2025 birlestirilmis ornek; %; https://veriportali.tuik.gov.tr/tr/press/53958; okundu 2026-12-25
+# yalniz bulten metninde gecen bolgeler: ulke harcamasindaki pay, konut/ulastirma/gida payinin en yuksek ve en dusuk oldugu bolgeler
+olcu,bolge,deger
+ulke_payi,TR1,25.6
+ulke_payi,TR3,14.5
+ulke_payi,TR6,12.6
+ulke_payi,TR9,2.8
+ulke_payi,TRB,2.5
+ulke_payi,TRA,1.4
+ulke_payi,TR51,8.3
+ulke_payi,TR31,6.5
+ulke_payi,TR42,5.7
+ulke_payi,TR81,1.1
+ulke_payi,TRA1,0.9
+ulke_payi,TR82,0.7
+ulke_payi,TRA2,0.5
+konut,TR1,29.6
+konut,TRA,22.1
+konut,TR31,30.2
+konut,TRB2,19.6
+ulastirma,TR2,23.3
+ulastirma,TRC,16.5
+ulastirma,TR42,25.0
+ulastirma,TRC2,12.9
+gida,TRC,27.1
+gida,TR1,14.2
+gida,TRC2,29.6
+gida,TR10,14.2
