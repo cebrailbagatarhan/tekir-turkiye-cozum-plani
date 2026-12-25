@@ -78,6 +78,23 @@ Beş paket, Tekir'in önerilerine bağlı başlangıç ölçümleri için. Hepsi
 
 Uyarılar (ayrıntı paket `.md` dosyalarında): CBAM ürün eşlemesi HS4/HS6 düzeyinde yaklaşık, elektrik miktarı yok; Eurostat'ın TR otel doluluk oranı 2018 sonrası gerçekçi değil, analizde kullanılmamalı; Meksika için COFOG yok; para politikası paketinde Aralık 2026 satırları ay tamamlanmadan alındı.
 
+## Yedi kısa paket (25 Aralık 2026)
+
+Toplam 3.398 satır; şema genişletilmiş paketle aynıdır. Her paketin yorumu, sınırlılıkları ve denetimi kendi `.md` dosyasındadır.
+
+| Paket | Satır | İçerik |
+|---|---:|---|
+| [Fiyat düzeyi](fiyat-duzeyi-2026-12-25.md) | 511 | AB'ye göre fiyat düzeyi: TR 2015-2025, 64 kalem ve 10 ülke 2025 |
+| [Hizmet ticareti](hizmet-ticareti-2026-12-25.md) | 1.183 | 17 hizmet kalemi 2015-2025, 8 ülke, 2024 ortakları |
+| [Açık işler](acik-isler-2026-12-25.md) | 389 | açık iş sayısı ve oranı, sektör ve ülke; son çeyrek 2026-Q3 |
+| [Çalışma biçimleri](calisma-bicimleri-2026-12-25.md) | 509 | uzun saat, yarı zamanlı, geçici, evden çalışma 2015-2025 |
+| [Yetişkin eğitimi](yetiskin-egitimi-2026-12-25.md) | 154 | son dört haftada eğitime katılım 2015-2025 |
+| [Hane harcaması](hane-harcamasi-2026-12-25.md) | 415 | gelir dilimine göre bütçe payları; TÜİK 2025 ve bölgeler |
+| [Yabancı nüfus](yabanci-nufus-2026-12-25.md) | 237 | uyruğa göre yerleşik yabancılar 2015-2025 |
+
+- **Elle aktarıldı.** Ham tablolar kaynakların kendi yanıtından elle yazıldı; 2.657 Eurostat hücresinin 406'sı ikinci kez okundu ve tuttu. İndirme betiği kaynağa karşı henüz çalıştırılmadı.
+- Üretim ve denetim: `python analiz/yeni_konular_2_veri.py --isle` ve `--denetle`.
+
 ## İkinci tur paketleri (23 Aralık 2026)
 
 Aynı şema ve düzende yeni konular. Her paketi yazandan ayrı bir denetim kaynağa karşı sınadı. Yorum: [Türkiye ekonomisi, yedi yeni konu](../rapor/turkiye-yedi-yeni-konu.pdf) (65 sayfa); kaynak dosyalar [rapor/bolumler](../rapor/bolumler/) altında `c` ile başlar.

@@ -223,3 +223,10 @@ Dal: `claude/dot-veri-5-2026-12-13`.
   - Sığınma başvurusu 2023'te 90 bin, 2025'te 24 bin; 2026'nın ilk 8 ayında geçen yılın aynı döneminden %36 az.
   - Piyasa kirası ödeyenlerin %34,4'ü gelirinin %40'ından fazlasını konuta veriyor (AB %18,5). Kredili ev sahibi %5,1 (AB %24,8). Ağır konut yoksunluğu %19,7 (AB %4,0).
 - **Bekletilen:** Türk vatandaşlarının Türkiye'den çıkışı (uyruk ayrımı TÜİK portalında; erişim kapalı). Kira endeksi (TCMB KFE dışında resmî seri; ana pakette KFE var). Konut stoku ve boş konut oranı.
+
+### Yedi kısa paket (25 Aralık 2026)
+- **Eklendi:** fiyat düzeyi, hizmet ticareti, açık işler, çalışma biçimleri, yetişkin eğitimi, hane harcaması, yabancı nüfus (3.398 satır). Liste ve yorumlar `veriler/README.md` içinde.
+- **Yapılacak:** ham tablolar elle aktarıldı. Ağ erişimi olan bir ortamda `python analiz/yeni_konular_2_veri.py --indir` çalıştırılıp `FARK` satırlarına bakılmalı.
+- **Alınmadı:** savunma harcaması. SIPRI koşulları ticari kullanımı ve veri kümesinin %10'undan fazlasını izinsiz yayımlamayı kısıtlıyor.
+
+Dal: `claude/yeni-konular-2-2026-12-25`.
