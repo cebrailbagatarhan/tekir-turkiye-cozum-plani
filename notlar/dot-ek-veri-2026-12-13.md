@@ -159,7 +159,7 @@ Bu bölüm veri okumasıdır; sayılar betimseldir, nedensellik iddiası taşım
 - Kamu eğitim harcamasının GSYH payı 2011'den bu yana %4,2'den %3,1'e düştü.
 - Raporda genç kadınların %30,9'unun ne eğitimde ne istihdamda olduğu ve Ar-Ge'nin GSYH'nin %1,46'sında kaldığı görülüyordu. Bu üç gösterge birlikte, potansiyel büyümeyi artıracak beşerî sermaye yatırımının zayıfladığını gösteriyor.
 
-**Yoksulluk oranı belirgin biçimde düştü.** Günlük 8,30 $ altında yaşayan nüfus %50'den %4'e indi. Ama gelir eşitsizliği (Gini 45,6, rapor Bölüm 9) AB'nin çok üzerinde kalıyor. Büyüme yoksulluğu azalttı, eşitsizliği azaltmadı.
+**Yoksulluk oranı belirgin biçimde düştü.** Günlük 8,30 $ altında yaşayan nüfus %50'den %4'e indi. Ama gelir eşitsizliği (Gini 43,9, rapor Bölüm 9; 24 Aralık'ta düzeltildi, önceki 45,6 18 yaş altına aitti) AB'nin çok üzerinde kalıyor. Büyüme yoksulluğu azalttı, eşitsizliği azaltmadı.
 
 ### 5.5 Kısa sonuç
 
@@ -306,7 +306,7 @@ Paket 12.305 satıra çıktı.
 *Kaynak: Eurostat SILC (TR verisi TÜİK Gelir ve Yaşam Koşulları Araştırması).*
 
 - **Çocuklar için risk:** Her 100 çocuktan yaklaşık 38'i yoksulluk veya sosyal dışlanma riski altında (2015'te 35,5).
-- **Eşitsizlik:** En zengin %20'nin geliri en yoksul %20'ninkinin 8,9 katı; AB'de 4,6 kat. Raporun Gini bulgusuyla (45,6) aynı tablo.
+- **Eşitsizlik:** En zengin %20'nin geliri en yoksul %20'ninkinin 8,9 katı; AB'de 4,6 kat. Raporun Gini bulgusuyla (43,9; düzeltilmiş) aynı tablo.
 - **Raporla bağlantı:** Rapor (Bölüm 5.4) yoksulluk oranının günlük 8,30 $ çizgisine göre %4'e indiğini gösteriyordu. AB'nin göreli ölçüsüyle ise risk altındaki nüfus %30.
   - İki ölçü farklı şeyi ölçer: mutlak yoksulluk azaldı, göreli dışlanma azalmadı.
   - Tekir'in 1. önerisindeki (hedefli geçim desteği) hedef kitle, bu göreli ölçüye göre tanımlanırsa daha geniş olur.

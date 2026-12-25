@@ -1,0 +1,25 @@
+{
+ "indirme_tarihi": "2026-12-21 11:47",
+ "dosyalar": {
+  "oecd_vergi.csv": {
+   "url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_GLOBAL@DF_RSGLOBAL,2.1/TUR+POL+ROU+HUN+DEU+MEX+BRA+OECD_REP.TAX_REV.S13._T+T_1100+T_1200+T_2000+T_4000+T_5000+T_5111+T_5121._T.PT_B1GQ+PT_OTR_SECTOR.A?startPeriod=2010",
+   "bayt": 244195
+  },
+  "oecd_cofog_oecd_ort.csv": {
+   "url": "https://sdmx.oecd.org/public/rest/data/OECD.GOV.GIP,DSD_GOV_COFOG@DF_GOV_COFOG_YU,1.0/A.OECD_REP.GE.PT_B1GQ+PT_OTE_S13.S13.GF01+GF02+GF03+GF04+GF05+GF06+GF07+GF08+GF09+GF10.YU.PF?startPeriod=2010",
+   "bayt": 34285
+  },
+  "imf_gfs_cofog.csv": {
+   "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.STA,GFS_COFOG,11.0.0/TUR+POL+ROU+HUN+DEU+MEX+BRA.S13.G2MF.TOTOUT_T+GF01_T+GF0170_T+GF02_T+GF03_T+GF04_T+GF05_T+GF06_T+GF07_T+GF08_T+GF09_T+GF10_T.POGDP_PT+POTO_PT.A?startPeriod=2010",
+   "bayt": 2015680
+  },
+  "imf_weo.csv": {
+   "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.RES,WEO,9.0.0/TUR+POL+ROU+HUN+DEU+MEX+BRA.GGR_NGDP+GGX_NGDP+GGXCNL_NGDP+GGXONLB_NGDP+GGXWDG_NGDP.A?startPeriod=2010",
+   "bayt": 2237982
+  },
+  "imf_fpp_ie.json": {
+   "url": "https://www.imf.org/external/datamapper/api/v1/ie/TUR/POL/ROU/HUN/DEU/MEX/BRA",
+   "bayt": 195726
+  }
+ }
+}

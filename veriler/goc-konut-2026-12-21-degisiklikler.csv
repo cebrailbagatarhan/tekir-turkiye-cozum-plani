@@ -1,0 +1,4 @@
+"degisiklik","indicator","region","period","unit","source","value_eski","value_yeni","tema_yeni","source_url_yeni"
+"yeni satır","Türk vatandaşlarının ilk kez sığınma başvurusu, aylık","AB-27","2026-09","kişi","Eurostat (AB ülkelerinin idari kayıtları)","",1540.0,"göç","https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctzm/default/table"
+"revize","Yeni konut, inşaat üretici fiyatı","AB-27","2026-Q3","% (geçen yılın aynı çeyreğine göre)","Eurostat (TR verisi TÜİK)",4.6,4.7,"konut","https://ec.europa.eu/eurostat/databrowser/view/sts_copi_q/default/table"
+"revize","Yeni konut, inşaat üretici fiyatı","AB-27","2026-Q3","endeks (2021=100)","Eurostat (TR verisi TÜİK)",129.8,129.9,"konut","https://ec.europa.eu/eurostat/databrowser/view/sts_copi_q/default/table"

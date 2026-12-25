@@ -1,0 +1,69 @@
+{
+ "account.t.d": {
+  "License_Type": "CC BY-4.0",
+  "License_URL": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+  "Source": "Global Findex Database",
+  "Aggregationmethod": "Weighted Average: For aggregate data, each economy is classified according to the World Bank Group's fiscal year 2024, which runs from July 1, 2023, to June 30, 2024. The Russian Federation is excluded from the Europe and Central Asia (ECA) averages for all indicators, with the exception of account ownership (account.t.d), bank or similar financial institution account ownership (fiaccount.t.d), mobile phone ownership (con1), mobile money account use (mobileaccount.t.d), and internet use (internet).",
+  "Longdefinition": "The percentage of respondents who report having an account (by themselves or together with someone else) at a bank or similar financial institution (see the definition for \"bank or similar financial institution account\") or report personally using a mobile money service in the past year (see the definition for \"mobile money account\"), (% age 15+)"
+ },
+ "FB.CBK.BRCH.P5": {
+  "License_Type": "CC BY-4.0",
+  "License_URL": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+  "Source": "Financial Access Survey, International Monetary Fund (IMF), uri: https://data.imf.org/en/datasets/IMF.STA:FAS",
+  "Aggregationmethod": "Median",
+  "Longdefinition": "Commercial bank branches are retail locations of resident commercial banks and other resident banks that function as commercial banks that provide financial services to customers and are physically separated from the main office but not organized as legally separated subsidiaries.",
+  "Limitationsandexceptions": "Population-based ratios of the number of branches and ATMs assume a uniform distribution of bank outlets within a country's area and across its population, while in most countries bank branches and ATMs are concentrated in urban centers of the country and are accessible only to some individuals."
+ },
+ "FB.ATM.TOTL.P5": {
+  "License_Type": "CC BY-4.0",
+  "License_URL": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+  "Source": "Financial Access Survey, International Monetary Fund (IMF), uri: https://data.imf.org/?sk=E5DCAB7E-A5CA-4892-A6EA-598B5463A34C",
+  "Aggregationmethod": "Median",
+  "Longdefinition": "Automated teller machines (ATMs) are electromechanical devices which enable customers of financial institutions to perform financial transactions such as cash withdrawals, balance inquiries, deposits, transfer of funds, and obtaining account information, using an electronic card.",
+  "Limitationsandexceptions": "Population-based ratios of the number of branches and ATMs assume a uniform distribution of bank outlets within a country's area and across its population, while in most countries bank branches and ATMs are concentrated in urban centers of the country and are accessible only to some individuals."
+ },
+ "FB.CBK.BRWR.P3": {
+  "License_Type": "CC BY-4.0",
+  "License_URL": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+  "Source": "Financial Access Survey, International Monetary Fund (IMF), uri: https://data.imf.org/en/datasets/IMF.STA:FAS",
+  "Aggregationmethod": "Median",
+  "Longdefinition": "Borrowers from commercial banks are the reported number of resident customers that are nonfinancial corporations (public and private) and households who obtained loans from commercial banks and other banks functioning as commercial banks.",
+  "Limitationsandexceptions": "For many countries data cover the total number of loan accounts due to lack of information on loan account holders. For several countries, data cover all borrowers including commercial banks, credit unions and financial cooperatives, deposit taking microfinance institutions, and other deposit takers. These include all resident financial corporations and quasi-corporations (except the central bank) that are mainly engaged in financial intermediation and that issue liabilities included in the national definition of broad money. These institutions have varying names in different countries, such as savings and loan associations, building societies, rural banks and agricultural banks, post office giro institutions, post office savings banks, savings banks, and money market funds."
+ },
+ "FB.CBK.DPTR.P3": {
+  "License_Type": "CC BY-4.0",
+  "License_URL": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+  "Source": "Financial Access Survey, International Monetary Fund (IMF), uri: https://data.imf.org/en/datasets/IMF.STA:FAS",
+  "Aggregationmethod": "Median",
+  "Longdefinition": "Depositors with commercial banks are the reported number of deposit account holders, including both resident non-financial corporations (both public and private) and individuals from the household sector, at commercial banks within the reporting jurisdiction for every 1,000 adults. The major types of deposits are checking accounts, savings accounts, and time deposits.",
+  "Limitationsandexceptions": "For many countries data cover the total number of deposit accounts due to lack of information on account holders."
+ },
+ "IC.FRM.BNKL.ZS": {
+  "License_Type": "CC BY-4.0",
+  "License_URL": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+  "Source": "Enterprise Surveys, World Bank (WB), uri: https://www.enterprisesurveys.org/en/data",
+  "Aggregationmethod": "Unweighted average",
+  "Longdefinition": "Percentage of firms that have bank loans or a line of credit."
+ },
+ "IC.FRM.BNKS.ZS": {
+  "License_Type": "CC BY-4.0",
+  "License_URL": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+  "Source": "Enterprise Surveys, World Bank (WB), uri: https://www.enterprisesurveys.org/en/data",
+  "Aggregationmethod": "Unweighted average",
+  "Longdefinition": "Percentage of firms using banks to finance purchases of fixed assets."
+ },
+ "IC.FRM.CRDC.FL.ZS": {
+  "License_Type": "CC BY-4.0",
+  "License_URL": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+  "Source": "Enterprise Surveys , World Bank Group (WBG), uri: https://www.enterprisesurveys.org/en/data",
+  "Aggregationmethod": "Unweighted average",
+  "Longdefinition": "Firms are categorized as fully credit constrained if they do not have access to external finance, and any of the following two conditions are met: (1) the firm did not apply for a loan for any reason other than the lack of need for it; or (2) the firm applied for a loan but the application was rejected, even when it has access to equity financing. \n\nThis indicator is based on Islam and Rodriguez Meza (2023, Islam, Asif Mohammed and Jorge Luis Rodriguez Meza. “How Prevalent Are Credit-Constrained Firms in the Formal Private Sector? Evidence Using Global Surveys”. World Bank Policy Research Working Paper; no. WPS 10502)."
+ },
+ "IC.FRM.CRDC.PT.ZS": {
+  "License_Type": "CC BY-4.0",
+  "License_URL": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+  "Source": "Enterprise Surveys, World Bank Group (WBG), uri: https://www.enterprisesurveys.org/en/data",
+  "Aggregationmethod": "Unweighted average",
+  "Longdefinition": "Firms are categorized as partially credit constrained if any of the following conditions are met: (1) the firm applied for a loan and the application was partially approved; (2) the firm applied for a loan and the application was rejected, but the firm has access to external sources of finance excluding any  equity finance; or (3) the firm has external finance but did not apply for a loan due to any reason other than no need for it.  \n\nThis indicator is based on Islam and Rodriguez Meza (2023, Islam, Asif Mohammed and Jorge Luis Rodriguez Meza. “How Prevalent Are Credit-Constrained Firms in the Formal Private Sector? Evidence Using Global Surveys”. World Bank Policy Research Working Paper; no. WPS 10502)."
+ }
+}

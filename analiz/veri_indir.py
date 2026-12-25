@@ -111,7 +111,7 @@ EUROSTAT = {
     "namq_10_a10_tr": ("namq_10_a10", "geo=TR&unit=CLV_PCH_SM&s_adj=NSA&na_item=B1G&sinceTimePeriod=2018-Q1"),
     "isoc_eb_ai_tr": ("isoc_eb_ai", "geo=TR&geo=EU27_2020&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10&size_emp=10-49&size_emp=50-249&size_emp=GE250"),
     "nrg_ind_id_tr": ("nrg_ind_id", "geo=TR&geo=EU27_2020&siec=TOTAL"),
-    "ilc_di12_tr": ("ilc_di12", "geo=TR&geo=EU27_2020"),
+    "ilc_di12_tr": ("ilc_di12", "geo=TR&geo=EU27_2020&age=TOTAL"),
     "rd_e_gerdtot_tr": ("rd_e_gerdtot", "geo=TR&geo=EU27_2020&sectperf=TOTAL&unit=PC_GDP"),
 }
 

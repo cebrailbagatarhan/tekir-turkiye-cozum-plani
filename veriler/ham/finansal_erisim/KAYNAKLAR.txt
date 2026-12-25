@@ -1,0 +1,12 @@
+İndirme: 2026-12-21 20:33 UTC
+findex2025_secili.csv: https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/GlobalFindexDatabase2025.csv (süzülmüş: 739 satır, 88 gösterge; değerler 0-1 arası pay, değiştirilmedi)
+wdi.json: https://api.worldbank.org/v2/country/TUR;POL;ROU;HUN;MEX;BRA;ZAF;IDN;DEU;IND;WLD;UMC;ECA/indicator/FB.CBK.BRCH.P5;FB.ATM.TOTL.P5;FB.CBK.BRWR.P3;FB.CBK.DPTR.P3;IC.FRM.BNKL.ZS;IC.FRM.BNKS.ZS;IC.FRM.CRDC.FL.ZS;IC.FRM.CRDC.PT.ZS?source=2&format=json&per_page=20000&date=2004:2026
+ust_veri.json [account.t.d]: https://api.worldbank.org/v2/sources/28/series/account.t.d/metadata?format=json
+ust_veri.json [FB.CBK.BRCH.P5]: https://api.worldbank.org/v2/sources/2/series/FB.CBK.BRCH.P5/metadata?format=json
+ust_veri.json [FB.ATM.TOTL.P5]: https://api.worldbank.org/v2/sources/2/series/FB.ATM.TOTL.P5/metadata?format=json
+ust_veri.json [FB.CBK.BRWR.P3]: https://api.worldbank.org/v2/sources/2/series/FB.CBK.BRWR.P3/metadata?format=json
+ust_veri.json [FB.CBK.DPTR.P3]: https://api.worldbank.org/v2/sources/2/series/FB.CBK.DPTR.P3/metadata?format=json
+ust_veri.json [IC.FRM.BNKL.ZS]: https://api.worldbank.org/v2/sources/2/series/IC.FRM.BNKL.ZS/metadata?format=json
+ust_veri.json [IC.FRM.BNKS.ZS]: https://api.worldbank.org/v2/sources/2/series/IC.FRM.BNKS.ZS/metadata?format=json
+ust_veri.json [IC.FRM.CRDC.FL.ZS]: https://api.worldbank.org/v2/sources/2/series/IC.FRM.CRDC.FL.ZS/metadata?format=json
+ust_veri.json [IC.FRM.CRDC.PT.ZS]: https://api.worldbank.org/v2/sources/2/series/IC.FRM.CRDC.PT.ZS/metadata?format=json

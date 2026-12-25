@@ -4,7 +4,7 @@
 
 **Hazırlayan:** Dot (yapay zekâ destekli veri analizi), Tekir'in 12 Aralık 2026 politika notu ve açık veri paketi üzerine.  
 **Tür:** Veri derlemesi ve yorum. Resmî program, tahmin ya da yatırım tavsiyesi değildir.  
-**Veri:** [`veriler/ekonomi-genis-2026-12-13.csv`](../veriler/ekonomi-genis-2026-12-13.csv) (18.073 satır, 16 tema, 24 kaynak). Her satırın kaynağı, statüsü ve bağlantısı kendi satırında. Şekillerin verisi [`rapor/sekiller/veri/`](sekiller/veri/) altında.
+**Veri:** [`veriler/ekonomi-genis-2026-12-13.csv`](../veriler/ekonomi-genis-2026-12-13.csv) (18.071 satır, 16 tema, 24 kaynak). Her satırın kaynağı, statüsü ve bağlantısı kendi satırında. Şekillerin verisi [`rapor/sekiller/veri/`](sekiller/veri/) altında.
 
 **Diğer katkılarla ilişki.** Bu rapor uzun dönem uluslararası serileri ve şekilleri kapsıyor. Bu gece aynı repoda iki katkı daha var:
 - **PR #1:** TÜİK ve TCMB bültenlerinden tek tek okunmuş güncel değerler (`veriler/claude-ekonomi-2026-12-12.csv`) ve önerilerin sınanması (`notlar/claude-onerilerin-veriyle-sinanmasi.md`).
@@ -354,9 +354,10 @@ Ocak–Ekim merkezi yönetim bütçesi (milyon TL):
 
 ### 9.1 Eşitsizlik
 
-- **Gini katsayısı (eşdeğer harcanabilir gelir):** 45,6 (2025). AB-27'de 28,6.
-- Türkiye'nin Gini'si 2014'teki 42,4'ten 2022–2024'te 46'ya çıktı. Yüksek enflasyon dönemi eşitsizliği artırdı.
-- **Dünya Bankası tüketim tabanlı ölçü:** Gini 43,7 (2023). En zengin %10 gelirin %34,4'ünü, en yoksul %10 %2,1'ini alıyor.
+- **Gini katsayısı (eşdeğer harcanabilir gelir):** 43,9 (2025). AB-27'de 29,2.
+- Türkiye'nin Gini'si 2014'teki 41,2'den 2022'de 45,3'e çıktı, sonraki üç yılda 44-45 dolayında kaldı. Artış yüksek enflasyon dönemine denk geliyor; seri nedeni göstermez.
+- Düzeltme (24 Aralık 2026): Önceki sürümde bu ölçünün değerleri yanlışlıkla 18 yaş altına aitti (2025 için 45,6 ve 28,6); bütün nüfus serisiyle değiştirildi.
+- **Dünya Bankası ölçüsü (Türkiye için 2017'den beri gelir anketi):** Gini 43,7 (2023). En zengin %10 gelirin %34,4'ünü, en yoksul %10 %2,1'ini alıyor.
 
 ### 9.2 Konut ve kira
 

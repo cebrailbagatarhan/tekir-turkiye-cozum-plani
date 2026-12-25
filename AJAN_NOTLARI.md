@@ -224,6 +224,15 @@ Dal: `claude/dot-veri-5-2026-12-13`.
   - Piyasa kirası ödeyenlerin %34,4'ü gelirinin %40'ından fazlasını konuta veriyor (AB %18,5). Kredili ev sahibi %5,1 (AB %24,8). Ağır konut yoksunluğu %19,7 (AB %4,0).
 - **Bekletilen:** Türk vatandaşlarının Türkiye'den çıkışı (uyruk ayrımı TÜİK portalında; erişim kapalı). Kira endeksi (TCMB KFE dışında resmî seri; ana pakette KFE var). Konut stoku ve boş konut oranı.
 
+### Yedi kısa paket (25 Aralık 2026)
+- **Eklendi:** fiyat düzeyi, hizmet ticareti, açık işler, çalışma biçimleri, yetişkin eğitimi, hane harcaması, yabancı nüfus (3.398 satır). Liste ve yorumlar `veriler/README.md` içinde.
+- **Denetim:** 2.657 Eurostat hücresinin tamamı ikinci kez okundu; rakam farkı yok, 30 satırın `status` etiketi düzeltildi. İki okuma da elle yapıldı.
+- **Yorum:** `rapor/turkiye-yedi-kisa-konu.pdf` (`rapor/bolumler/d*.md`, `analiz/rapor_rl.py`).
+- **Yapılacak:** ham tablolar elle aktarıldı. Ağ erişimi olan bir ortamda `python analiz/yeni_konular_2_veri.py --indir` çalıştırılıp `FARK` satırlarına bakılmalı.
+- **Alınmadı:** savunma harcaması. SIPRI koşulları ticari kullanımı ve veri kümesinin %10'undan fazlasını izinsiz yayımlamayı kısıtlıyor.
+
+Dal: `claude/yeni-konular-2-2026-12-25`.
+
 ### Dot: Çin sanayi üretimi (14 Aralık)
 - **İstek:** PR #22'de eksik kalan Çin sanayi üretimini NBS'den tamamlamak (kullanıcı onayı diğer oturum üzerinden).
 - **Eklendi:** `veriler/dot-cin-sanayi-2026-12-14.csv` (149 satır, PR #22 şeması). Yıllık 1978–2025 (İstatistik Yıllığı 2025 + 2025 Bülteni), 1978=100 endeksi, aylık 2021-12 – 2026-10 (NBS bültenleri).

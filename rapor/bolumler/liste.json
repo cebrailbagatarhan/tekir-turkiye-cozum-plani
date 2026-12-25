@@ -1,0 +1,8 @@
+{"baslik":"Türkiye ekonomisi: verinin anlattığı","alt":"Depodaki bütün verilerin ayrıntılı yorumu. Fiyatlar, haneler, iş, üretim, dış denge, kamu, bölgeler ve dünya.","kunye":"23 Aralık 2026. Tekir çözüm planının veri deposuna dayanır. Yapay zekâ desteğiyle hazırlandı; resmî görüş değildir. Veri 12-21 Aralık 2026 arasında toplandı.","olgu_eki":false,
+"bolumler":[{"ad":"a0_ozet","numarasiz":true},{"ad":"a1_nasil_okunur","numarasiz":true},
+{"kisim":"I. Fiyatlar, para ve haneler"},{"ad":"b01_enflasyon"},{"ad":"b02_para_politikasi"},{"ad":"b03_kur_piyasa"},{"ad":"b04_kredi_finansal_erisim"},{"ad":"b05_konut_kira"},{"ad":"b06_gecim"},
+{"kisim":"II. İş ve insan"},{"ad":"b07_istihdam_atil"},{"ad":"b08_kadin_bakim"},{"ad":"b09_ucret_kayitdisi"},{"ad":"b10_egitim_beceri"},{"ad":"b11_saglik_demografi_goc"},{"ad":"b22_esitsizlik_yonetisim"},
+{"kisim":"III. Üretim, ticaret ve teknoloji"},{"ad":"b12_sanayi_makine_saat"},{"ad":"b13_verimlilik_kobi"},{"ad":"b14_dis_ticaret"},{"ad":"b15_katma_deger"},{"ad":"b16_enerji_elektrik"},{"ad":"b17_cbam_emisyon"},{"ad":"b18_yz_arge_teknoloji"},{"ad":"b25_tarim_gida"},
+{"kisim":"IV. Büyüme, kamu ve dış denge"},{"ad":"b19_buyume_yakinsama"},{"ad":"b20_kamu_maliyesi"},{"ad":"b21_dis_denge"},
+{"kisim":"V. Yer ve dünya"},{"ad":"b23_bolgeler"},{"ad":"b24_antalya_turizm"},{"ad":"b26_dunya"},{"ad":"b27_veri_takvimi"},
+{"kisim":"VI. Hepsi birlikte"},{"ad":"z1_sentez"},{"kisim":"Ekler"},{"ad":"z3_karne","numarasiz":true},{"ad":"z2_katalog","numarasiz":true}]}

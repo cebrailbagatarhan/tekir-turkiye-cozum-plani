@@ -1,0 +1,8 @@
+indirme zamanı: 2026-12-21 08:41 UTC
+cbpol_gunluk	1054653 bayt	https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.TR+BR+MX+PL+HU+ZA+CO+CL+ID+IN+US+XM?startPeriod=2015-01-01&detail=dataonly&format=csv
+cbpol_aylik	29460 bayt	https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/M.TR+BR+MX+PL+HU+ZA+CO+CL+ID+IN+US+XM?startPeriod=2015-01&detail=dataonly&format=csv
+cbpol_meta	5310 bayt	https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/M.TR+BR+MX+PL+HU+ZA+CO+CL+ID+IN+US+XM?startPeriod=2026-11&endPeriod=2026-11&format=csv
+tufe	45253 bayt	https://stats.bis.org/api/v2/data/dataflow/BIS/WS_LONG_CPI/1.0/M.TR+BR+MX+PL+HU+ZA+CO+CL+ID+IN+US+XM.771?startPeriod=2015-01&detail=dataonly&format=csv
+kur	50759 bayt	https://stats.bis.org/api/v2/data/dataflow/BIS/WS_XRU/1.0/M.TR+BR+MX+PL+HU+ZA+CO+CL+ID+IN+US+XM..A?startPeriod=2015-01&detail=dataonly&format=csv
+cbta_aylik	111745 bayt	https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBTA/1.0/M.TR+BR+MX+PL+HU+ZA+CO+CL+ID+IN+US+XM.B.XDC+USD..N?startPeriod=2015-01&detail=dataonly&format=csv
+cbta_ceyrek	23904 bayt	https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBTA/1.0/Q.TR+BR+MX+PL+HU+ZA+CO+CL+ID+IN+US+XM.B.XDF_R_B1GQ..N?startPeriod=2015-Q1&detail=dataonly&format=csv
