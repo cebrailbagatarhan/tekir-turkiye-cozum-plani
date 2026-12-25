@@ -171,6 +171,12 @@ Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas
   - WGI'nin altı göstergesinin beşi 2012 düzeyinin altında.
 - **Bekletilen:** Cinsiyete göre ücret farkı (Eurostat'ta TR için yalnız 2014); enerji sübvansiyonunun bütçe maliyeti ölçülmedi.
 
+### Dot: takvim göstergeleri, kalanlar (14 Aralık)
+- **İstek:** PR #19'da listelenen kalan Türkiye takvim göstergelerini en eski veriden toplamak (kullanıcı onayı diğer oturum üzerinden).
+- **Eklendi:** `veriler/dot-tr-takvim-kalan-2026-12-14.csv` (8.059 satır, PR #19 şeması): ulusal TÜFE 1955–, yurt içi ÜFE 2000–, cari denge 1984–, dış ticaret 1960–, rezervler 1950–, yabancı ziyaretçi 2016–.
+- **Bekletilen:** bütçe dengesi, konut satışları, PKA enflasyon beklentisi (EVDS anahtarı ya da TÜİK erişimi gerekiyor).
+(PR #23 ve #24'ün ajan notlarıyla çakışmaması için dördüncü turun önüne yazıldı.)
+
 ### Dot: dördüncü tur, tarım ve gıda (13 Aralık gece)
 - **Eklendi:** ayrı paket `veriler/tarim-2026-12-13.csv` (8.599 satır).
   - Kaynaklar: FAOSTAT (üretim, dünya sırası, gıda enflasyonu, üretici fiyatları), Eurostat/TÜİK (bitkisel ve hayvansal üretim), OECD (tarımsal destek), Dünya Bankası.
