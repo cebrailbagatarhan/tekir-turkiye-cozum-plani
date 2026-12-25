@@ -226,6 +226,8 @@ Dal: `claude/dot-veri-5-2026-12-13`.
 
 ### Yedi kısa paket (25 Aralık 2026)
 - **Eklendi:** fiyat düzeyi, hizmet ticareti, açık işler, çalışma biçimleri, yetişkin eğitimi, hane harcaması, yabancı nüfus (3.398 satır). Liste ve yorumlar `veriler/README.md` içinde.
+- **Denetim:** 2.657 Eurostat hücresinin tamamı ikinci kez okundu; rakam farkı yok, 30 satırın `status` etiketi düzeltildi. İki okuma da elle yapıldı.
+- **Yorum:** `rapor/turkiye-yedi-kisa-konu.pdf` (`rapor/bolumler/d*.md`, `analiz/rapor_rl.py`).
 - **Yapılacak:** ham tablolar elle aktarıldı. Ağ erişimi olan bir ortamda `python analiz/yeni_konular_2_veri.py --indir` çalıştırılıp `FARK` satırlarına bakılmalı.
 - **Alınmadı:** savunma harcaması. SIPRI koşulları ticari kullanımı ve veri kümesinin %10'undan fazlasını izinsiz yayımlamayı kısıtlıyor.
 

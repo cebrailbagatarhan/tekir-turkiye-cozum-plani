@@ -93,6 +93,7 @@ Toplam 3.398 satır; şema genişletilmiş paketle aynıdır. Her paketin yorumu
 | [Yabancı nüfus](yabanci-nufus-2026-12-25.md) | 237 | uyruğa göre yerleşik yabancılar 2015-2025 |
 
 - **Elle aktarıldı.** Ham tablolar kaynakların kendi yanıtından elle yazıldı; 2.657 Eurostat hücresinin tamamı ikinci kez okundu ve rakamlar tuttu; 30 satırın durum etiketi düzeltildi. İndirme betiği kaynağa karşı henüz çalıştırılmadı.
+- Yorum: [Türkiye ekonomisi, yedi kısa konu](../rapor/turkiye-yedi-kisa-konu.pdf) (31 sayfa).
 - Üretim ve denetim: `python analiz/yeni_konular_2_veri.py --isle` ve `--denetle`.
 
 ## İkinci tur paketleri (23 Aralık 2026)
