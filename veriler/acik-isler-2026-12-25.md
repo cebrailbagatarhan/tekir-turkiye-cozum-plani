@@ -24,13 +24,13 @@ Soru: İşverenler hangi sektörlerde eleman arıyor, talep artıyor mu azalıyo
 - Yayıncılık ile telekom ve bilgi işlem sektörlerinin sayıları kaynakta gizli; yalnız oranları var.
 - Bütün sektörler toplamı 2024'ün üçüncü çeyreğinde başlıyor. Daha uzun seri için `sanayi, inşaat ve piyasa hizmetleri` satırları var; bu satırlar 2026'da yeni sektör sınıflamasına (NACE Rev. 2.1) geçti.
 - Düşük oran işgücü bolluğu, zayıf talep ya da ilan vermeden işe alım demek olabilir; bu veri ayırt etmez.
-- Çekya'da 2025'te seri kırılması var.
+- Çekya'da 2025'te seri kırılması var. Bulgaristan, İspanya, İtalya ve Macaristan'ın son yılları geçicidir (`status` sütununda).
 - **Nedensellik yok.** Rakamlar düzeyi ve değişimi gösterir; nedenini göstermez.
 
 ## Doğrulama
 
-- Bütün sektörler, imalat ve inşaatın çeyreklik değerlerinin tümü ikinci kez okundu ve tuttu. İki farklı sınıflamadaki tablolar 2021-2025 imalat ve inşaat değerlerinde aynı.
-- Ham tablolar kaynağın yanıtından **elle aktarıldı**, çünkü hazırlayan ortamın kabuğundan kaynaklara erişim yoktu. Yedi pakette 2.657 Eurostat hücresinden 406'sı ayrı sorgularla ikinci kez okundu; hepsi tuttu. Kalan hücreler yalnız iç tutarlılık sınamalarından ve gözle kontrolden geçti.
+- İki farklı sınıflamadaki tablolar 2021-2025 imalat ve inşaat değerlerinde aynı.
+- Ham tablolar kaynağın yanıtından **elle aktarıldı**, çünkü hazırlayan ortamın kabuğundan kaynaklara erişim yoktu. Yedi paketteki 2.657 Eurostat hücresinin tamamı ve TÜİK bültenlerinden alınan değerler aynı gün ayrı sorgularla ikinci kez okundu; rakam farkı çıkmadı. İkinci okuma da elle yapıldı ve aynı elden çıktı. Bu okumada yalnız 30 satırın `status` etiketi düzeltildi (18'i açık işler, 12'si çalışma biçimleri).
 - Tekrar eden `(indicator, region, period)` ve boş değer yok; CSV ile JSON aynı. `--isle` iki kez çalıştırıldığında dosyalar değişmedi.
 
 ## Kaynak ve lisans

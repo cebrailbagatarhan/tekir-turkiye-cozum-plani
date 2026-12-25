@@ -30,8 +30,8 @@ Soru: Haneler parasını neye harcıyor; yoksul ve varlıklı hanelerin bütçes
 ## Doğrulama
 
 - Eurostat gelir dilimi paylarının toplamı 20 satırın hepsinde binde 998 ile 1002 arasında.
-- TÜİK 2025 Türkiye değerleri bültenin kendi sayfasından okundu ve bültenin alomaliye.com'daki metniyle aynı. Bölge değerleri yalnız TÜİK sayfasından okundu.
-- Ham tablolar kaynağın yanıtından **elle aktarıldı**, çünkü hazırlayan ortamın kabuğundan kaynaklara erişim yoktu. Yedi pakette 2.657 Eurostat hücresinden 406'sı ayrı sorgularla ikinci kez okundu; hepsi tuttu. Kalan hücreler yalnız iç tutarlılık sınamalarından ve gözle kontrolden geçti.
+- TÜİK 2025 Türkiye değerleri bültenin kendi sayfasından okundu ve bültenin alomaliye.com'daki metniyle aynı. Bölge değerleri TÜİK sayfasından iki kez okundu.
+- Ham tablolar kaynağın yanıtından **elle aktarıldı**, çünkü hazırlayan ortamın kabuğundan kaynaklara erişim yoktu. Yedi paketteki 2.657 Eurostat hücresinin tamamı ve TÜİK bültenlerinden alınan değerler aynı gün ayrı sorgularla ikinci kez okundu; rakam farkı çıkmadı. İkinci okuma da elle yapıldı ve aynı elden çıktı. Bu okumada yalnız 30 satırın `status` etiketi düzeltildi (18'i açık işler, 12'si çalışma biçimleri).
 - Tekrar eden `(indicator, region, period)` ve boş değer yok; CSV ile JSON aynı. `--isle` iki kez çalıştırıldığında dosyalar değişmedi.
 
 ## Kaynak ve lisans

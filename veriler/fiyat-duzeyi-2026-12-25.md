@@ -30,9 +30,8 @@ Soru: Türkiye'de fiyatlar AB ortalamasına göre ne kadar düşük, hangi kalem
 
 ## Doğrulama
 
-- 2025 Türkiye fiyat düzeylerinin 64'ü de ikinci kez okundu ve tuttu.
 - Türkiye'nin 2025 değerleri üç ayrı tabloda aynı.
-- Ham tablolar kaynağın yanıtından **elle aktarıldı**, çünkü hazırlayan ortamın kabuğundan kaynaklara erişim yoktu. Yedi pakette 2.657 Eurostat hücresinden 406'sı ayrı sorgularla ikinci kez okundu; hepsi tuttu. Kalan hücreler yalnız iç tutarlılık sınamalarından ve gözle kontrolden geçti.
+- Ham tablolar kaynağın yanıtından **elle aktarıldı**, çünkü hazırlayan ortamın kabuğundan kaynaklara erişim yoktu. Yedi paketteki 2.657 Eurostat hücresinin tamamı ve TÜİK bültenlerinden alınan değerler aynı gün ayrı sorgularla ikinci kez okundu; rakam farkı çıkmadı. İkinci okuma da elle yapıldı ve aynı elden çıktı. Bu okumada yalnız 30 satırın `status` etiketi düzeltildi (18'i açık işler, 12'si çalışma biçimleri).
 - Tekrar eden `(indicator, region, period)` ve boş değer yok; CSV ile JSON aynı. `--isle` iki kez çalıştırıldığında dosyalar değişmedi.
 
 ## Kaynak ve lisans

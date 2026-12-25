@@ -1,4 +1,4 @@
-# jvs_a_rate_r2 (NACE Rev. 2); unit=AVG_A; %; kaynak guncelleme 2026-03-20; okundu 2026-12-25; CZ 2025 = b; AB-27 ve IT 2024-2025, digerleri yer yer p; TR B-S 2025 = d
+# jvs_a_rate_r2 (NACE Rev. 2); unit=AVG_A; %; kaynak guncelleme 2026-03-20; okundu 2026-12-25; CZ 2025 = b; p: BG 2024-2025, ES 2025, IT 2025, HU 2019-2025; TR B-S 2025 = d (ikinci okumada duzeltildi)
 kod,boyut,geo,2015,2019,2022,2024,2025
 B-S,TOTAL,EU27_2020,1.5,2.3,3.0,2.4,2.1
 B-S,TOTAL,BG,0.8,0.9,0.8,0.8,0.9

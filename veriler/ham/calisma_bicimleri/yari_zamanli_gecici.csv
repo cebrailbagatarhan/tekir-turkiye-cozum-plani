@@ -1,4 +1,4 @@
-# lfsi_pt_a; age=Y15-64; kaynak guncelleme 2026-12-10; okundu 2026-12-25; 2021 = b
+# lfsi_pt_a; age=Y15-64; kaynak guncelleme 2026-12-10; okundu 2026-12-25; TR 2021 = b, AB-27 bayraksiz
 # EMP_PT PC_EMP: yari zamanli, istihdamin %'si; EMP_TEMP PC_SAL: gecici sozlesmeli, ucretlilerin %'si; THS_PER: bin kisi
 durum,birim,cins,geo,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025
 EMP_PT,PC_EMP,T,EU27_2020,18.3,18.2,18.2,18.0,18.0,17.8,17.6,17.5,17.7,17.7,17.7

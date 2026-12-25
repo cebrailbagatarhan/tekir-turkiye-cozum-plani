@@ -9,7 +9,7 @@ Kullanım: python analiz/yeni_konular_2_veri.py --isle    (yalnız veriler/ham/ 
 Çıktı: veriler/<konu>-<tarih>.csv / .json (şema: indicator,region,period,value,unit,status,source,source_url,note,tema)
 
 Ham tablolar 25.12.2026'da Eurostat API yanıtlarından ve TÜİK bültenlerinden ELLE aktarıldı; hazırlayan ortamın
-kabuğundan kaynaklara erişim yoktu. Bu yüzden --indir kaynağa karşı hiç çalıştırılmadı; yalnız yapay JSON-stat yanıtıyla sınandı.
+kabuğundan kaynaklara erişim yoktu. Bütün hücreler aynı gün ayrı sorgularla ikinci kez okundu (yeni_konular_2_ikinci_okuma.csv). Bu yüzden --indir kaynağa karşı hiç çalıştırılmadı; yalnız yapay JSON-stat yanıtıyla sınandı.
 TÜİK bültenleri (tuik_*.csv) indirilmez.
 """
 import csv
@@ -28,6 +28,11 @@ TARIH = os.environ.get("VERI_TARIHI", "2026-12-25")
 SEMA = ["indicator", "region", "period", "value", "unit", "status", "source", "source_url", "note", "tema"]
 API = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/"
 SAYFA = "https://ec.europa.eu/eurostat/databrowser/view/{}/default/table"
+# Kaynak bayrakları (ikinci okumada ülke ve yıl olarak çıkarıldı; listede olmayan hücre bayraksızdır)
+JVS_GECICI = {("BG", "2024"), ("BG", "2025"), ("ES", "2025"), ("IT", "2025"), ("HU", "2019"), ("HU", "2022"), ("HU", "2024"), ("HU", "2025")}
+EV_KIRILMA_2019 = {"BG", "PL"}      # lfsa_ehomp: 2021'e ek olarak
+UZUN_KIRILMA_2019 = {"PL"}          # lfsa_qoe_3a2: 2021'e ek olarak
+PT_KIRILMASIZ = {"EU27_2020"}       # lfsi_pt_a: AB toplamında 2021 bayrağı yok
 BOLGE = {"EU27_2020": "AB-27", "EL": "GR"}
 GER, GEC, KIR, TUR = "gerçekleşme", "geçici", "gerçekleşme (seri kırılması)", " (türetilmiş)"
 
@@ -291,7 +296,7 @@ def acik_isler():
                     assert gor[an] == s[y], an
                     continue
                 gor[an] = s[y]
-                d = KIR if (geo, y) == ("CZ", "2025") else GEC if geo in ("EU27_2020", "IT") and y >= "2024" else GER + " (tanım farklı)" if (geo, boy) == ("TR", "TOTAL") else GER
+                d = KIR if (geo, y) == ("CZ", "2025") else GEC if (geo, y) in JVS_GECICI else GER + " (tanım farklı)" if (geo, boy) == ("TR", "TOTAL") else GER
                 p.ekle(f"Açık iş oranı, yıllık, {'10+ çalışan' if boy == 'GE10' else 'bütün büyüklükler'}: {S2[s['kod']]}", geo, y, s[y], ACIK["JVR"][1], d, "jvs_a_rate_r2", n.format(s["kod"]))
     return p
 
@@ -314,19 +319,19 @@ def calisma_bicimleri():
                     continue
                 gor[an] = s[y]
                 p.ekle(f"Evden çalışanlar, {'genellikle' if s['siklik'] == 'USU' else 'bazen'}: {CINS[c]}", geo, y, s[y], "% (istihdam)",
-                       d(y) if geo != "ES" or y < "2021" else ("gerçekleşme (seri kırılması, tanım farklı)" if y == "2021" else GER + " (tanım farklı)"),
+                       (KIR if y == "2019" and geo in EV_KIRILMA_2019 else d(y)) if geo != "ES" or y < "2021" else ("gerçekleşme (seri kırılması, tanım farklı)" if y == "2021" else GER + " (tanım farklı)"),
                        "lfsa_ehomp", "lfsa_ehomp; 15-64 yaş; güncelleme 2026-12-10")
     ST = {"EMP": "tüm çalışanlar", "SAL": "ücretli", "SELF_S": "işveren", "SELF_NS": "kendi hesabına çalışan", "CFAM": "ücretsiz aile işçisi"}
     _, bas, rr = oku("calisma_bicimleri/uzun_saat.csv")
     for s, y in itertools.product(rr, bas[3:]):
-        p.ekle(f"Haftada uzun çalışanlar (49+ saat): {ST[s['durum']]}, {CINS[s['cins']]}", s["geo"], y, s[y], "% (grup istihdamı)", d(y), "lfsa_qoe_3a2",
+        p.ekle(f"Haftada uzun çalışanlar (49+ saat): {ST[s['durum']]}, {CINS[s['cins']]}", s["geo"], y, s[y], "% (grup istihdamı)", KIR if y == "2019" and s["geo"] in UZUN_KIRILMA_2019 else d(y), "lfsa_qoe_3a2",
                "lfsa_qoe_3a2; ana iş; 20-64 yaş; eşik üstveriye göre genellikle 49 saat ve üzeri; güncelleme 2026-12-10")
     AD = {("EMP_PT", "PC_EMP"): ("Yarı zamanlı çalışanlar", "% (istihdam)"), ("EMP_PT", "THS_PER"): ("Yarı zamanlı çalışan sayısı", "bin kişi"),
           ("EMP_TEMP", "PC_SAL"): ("Geçici sözleşmeliler", "% (ücretli)"), ("EMP_TEMP", "THS_PER"): ("Geçici sözleşmeli sayısı", "bin kişi")}
     _, bas, rr = oku("calisma_bicimleri/yari_zamanli_gecici.csv")
     for s, y in itertools.product(rr, bas[4:]):
         g, b = AD[s["durum"], s["birim"]]
-        p.ekle(f"{g}: {CINS[s['cins']]}", s["geo"], y, s[y], b, d(y), "lfsi_pt_a", "lfsi_pt_a; 15-64 yaş; güncelleme 2026-12-10")
+        p.ekle(f"{g}: {CINS[s['cins']]}", s["geo"], y, s[y], b, GER if s["geo"] in PT_KIRILMASIZ else d(y), "lfsi_pt_a", "lfsi_pt_a; 15-64 yaş; güncelleme 2026-12-10")
     return p
 
 
@@ -437,6 +442,9 @@ def denetle():
         eslesen = [v for (ad, ds, kk), v in kaynak.items() if ds == x["tablo"] and kk == k]
         assert eslesen and all(float(v) == float(x["deger"]) for v in eslesen), (x, eslesen)
         tutan += 1
+    dolu = {(ds, k) for (ad, ds, k), v in kaynak.items() if v}
+    okunan = {(x["tablo"], frozenset(tuple(p.split("=")) for p in x["anahtar"].split(";"))) for x in rr}
+    assert dolu <= okunan, f"{len(dolu - okunan)} hücre ikinci kez okunmamış"
     print(f"ikinci okuma: {tutan} hücrenin hepsi tuttu ({len({(ds, k) for (ad, ds, k), v in kaynak.items() if v})} ayrı ve dolu Eurostat hücresi içinde)")
     print("denetim tamam")
 

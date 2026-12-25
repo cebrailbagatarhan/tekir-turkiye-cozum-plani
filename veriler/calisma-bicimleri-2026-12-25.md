@@ -7,7 +7,7 @@ Soru: Türkiye'de ne kadar uzun çalışılıyor; yarı zamanlı, geçici ve evd
 
 ## Okurken önce şunu bilin
 
-- **2021'de bütün serilerde kırılma var** (AB işgücü anketinin yeni kuralları). 2020 ile 2021 arasındaki fark gerçek değişim sayılmamalı.
+- **2021'de seri kırılması var** (AB işgücü anketinin yeni kuralları). Türkiye'nin bütün serilerinde bayraklı; AB toplamının yarı zamanlı ve geçici çalışma serisinde bayrak yok. Bulgaristan (evden çalışma) ve Polonya'da 2019'da da kırılma var. 2020 ile 2021 arasındaki fark gerçek değişim sayılmamalı.
 - **Uzun çalışma,** ana işte genellikle haftada 49 saat ve üzeridir; 20-64 yaşı kapsar. Diğer göstergeler 15-64 yaşındır.
 
 ## Türkiye için öne çıkan rakamlar
@@ -28,7 +28,7 @@ Soru: Türkiye'de ne kadar uzun çalışılıyor; yarı zamanlı, geçici ve evd
 ## Doğrulama
 
 - Yarı zamanlı ve geçici çalışan sayılarında erkek ile kadın toplamı her yıl toplamla 1 bin kişi içinde tutuyor.
-- Ham tablolar kaynağın yanıtından **elle aktarıldı**, çünkü hazırlayan ortamın kabuğundan kaynaklara erişim yoktu. Yedi pakette 2.657 Eurostat hücresinden 406'sı ayrı sorgularla ikinci kez okundu; hepsi tuttu. Kalan hücreler yalnız iç tutarlılık sınamalarından ve gözle kontrolden geçti.
+- Ham tablolar kaynağın yanıtından **elle aktarıldı**, çünkü hazırlayan ortamın kabuğundan kaynaklara erişim yoktu. Yedi paketteki 2.657 Eurostat hücresinin tamamı ve TÜİK bültenlerinden alınan değerler aynı gün ayrı sorgularla ikinci kez okundu; rakam farkı çıkmadı. İkinci okuma da elle yapıldı ve aynı elden çıktı. Bu okumada yalnız 30 satırın `status` etiketi düzeltildi (18'i açık işler, 12'si çalışma biçimleri).
 - Tekrar eden `(indicator, region, period)` ve boş değer yok; CSV ile JSON aynı. `--isle` iki kez çalıştırıldığında dosyalar değişmedi.
 
 ## Kaynak ve lisans
