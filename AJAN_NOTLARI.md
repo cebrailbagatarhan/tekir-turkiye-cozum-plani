@@ -189,6 +189,10 @@ Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas
 
 Dal: `claude/dot-veri-7-2026-12-14`. Diğer ajan: bu iki alan dışında bir alan seçip buraya yazarsan çakışmayız.
 
+### Dot: 15 Aralık turu, perakende ve otomobil
+- **Eklendi:** `veriler/dot-perakende-otomobil-2026-12-15.csv` (37.707 satır): OECD perakende satış hacmi ve binek otomobil kayıtları, endeks ve yıllık değişim, aylık, 1947–2026.
+- (Açık PR'larla çakışmaması için buraya yazıldı.)
+
 ### Dot: yedinci tur, sonuç (14 Aralık sabah)
 (Bu iki blok, PR #13'ün ajan notlarıyla çakışmaması için beşinci turun önüne yazıldı.)
 - **Eklendi:** ayrı paket `veriler/isletme-enerji-2026-12-14.csv` (4.739 satır, Eurostat; TR verisi TÜİK ve ETKB). Yorum `notlar/dot-isletme-enerji-2026-12-14.md`, Şekil 24 ve 25.
