@@ -1,0 +1,428 @@
+STRUCTURE,STRUCTURE_ID,STRUCTURE_NAME,ACTION,REF_AREA,Reference area,MEASURE,Measure,UNIT_MEASURE,Unit of measure,TIME_PERIOD,Time period,OBS_VALUE,Observation value,OBS_STATUS,Observation status,UNIT_MULT,Unit multiplier,DECIMALS,Decimals
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,AUS,Australia,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,15.2,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,AUS,Australia,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,14.7,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,AUS,Australia,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,13.8,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,AUS,Australia,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,13.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,AUS,Australia,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,11.7,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,AUS,Australia,TUD,Trade union density,PT_SAL,Percentage of employees,2024,,12.2,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,AUT,Austria,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,24.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,AUT,Austria,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,23.700001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,AUT,Austria,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,23.200001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,AUT,Austria,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,23,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,AUT,Austria,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,22.700001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,AUT,Austria,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,22.200001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,AUT,Austria,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,21.9,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,AUT,Austria,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,21.200001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,AUT,Austria,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,21.299999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,AUT,Austria,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,20.9,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,AUT,Austria,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,20.299999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,AUT,Austria,TUD,Trade union density,PT_SAL,Percentage of employees,2023,,20.299999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,AUT,Austria,TUD,Trade union density,PT_SAL,Percentage of employees,2024,,20.200001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,BEL,Belgium,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,55.400002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,BEL,Belgium,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,54.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,BEL,Belgium,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,54.400002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,BEL,Belgium,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,53.200001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,BEL,Belgium,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,52.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,BEL,Belgium,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,51.900002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,BEL,Belgium,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,51.799999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,BEL,Belgium,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,51.099998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,BEL,Belgium,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,52.599998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,BEL,Belgium,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,50.599998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,BEL,Belgium,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,49.400002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,BEL,Belgium,TUD,Trade union density,PT_SAL,Percentage of employees,2023,,47.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CAN,Canada,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,28.9,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CAN,Canada,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,28.799999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CAN,Canada,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,28.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CAN,Canada,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,28.200001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CAN,Canada,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,28,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CAN,Canada,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,28,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CAN,Canada,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,27.6,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CAN,Canada,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,27.799999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CAN,Canada,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,29.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CAN,Canada,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,28.9,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CAN,Canada,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,28.200001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CAN,Canada,TUD,Trade union density,PT_SAL,Percentage of employees,2023,,28.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CAN,Canada,TUD,Trade union density,PT_SAL,Percentage of employees,2024,,28.299999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CHL,Chile,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,13.7,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CHL,Chile,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,13.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CHL,Chile,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,14,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CHL,Chile,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,14.7,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CHL,Chile,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,16.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CHL,Chile,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,16.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CHL,Chile,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,16,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CHL,Chile,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,16.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CHL,Chile,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,18.299999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CHL,Chile,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,17.200001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CHL,Chile,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,16.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CHL,Chile,TUD,Trade union density,PT_SAL,Percentage of employees,2023,,16,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,COL,Colombia,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,4.4000001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,COL,Colombia,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,6.6999998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,COL,Colombia,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,5.9000001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,COL,Colombia,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,5.5999999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,COL,Colombia,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,5.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,COL,Colombia,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,5.0999999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,COL,Colombia,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,4.9000001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,COL,Colombia,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,4.9000001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,COL,Colombia,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,5.5999999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,COL,Colombia,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,4.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,COL,Colombia,TUD,Trade union density,PT_SAL,Percentage of employees,2023,,5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,COL,Colombia,TUD,Trade union density,PT_SAL,Percentage of employees,2024,,4.6999998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CRI,Costa Rica,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,23,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CRI,Costa Rica,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,21.799999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CRI,Costa Rica,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,21,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CRI,Costa Rica,TUD,Trade union density,PT_SAL,Percentage of employees,2023,,22.700001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CRI,Costa Rica,TUD,Trade union density,PT_SAL,Percentage of employees,2024,,22.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CZE,Czechia,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,13.9,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CZE,Czechia,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,12.8,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CZE,Czechia,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,12.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CZE,Czechia,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,11.2,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CZE,Czechia,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,11.3,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CZE,Czechia,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,11,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CZE,Czechia,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,10.8,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CZE,Czechia,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,10.9,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CZE,Czechia,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,10.6,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CZE,Czechia,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,10.2,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CZE,Czechia,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,9.6999998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CZE,Czechia,TUD,Trade union density,PT_SAL,Percentage of employees,2023,,9.3999996,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,DNK,Denmark,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,64.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,DNK,Denmark,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,64.199997,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,DNK,Denmark,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,64.099998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,DNK,Denmark,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,63.900002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,DNK,Denmark,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,63.200001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,DNK,Denmark,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,62.599998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,DNK,Denmark,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,63.400002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,DNK,Denmark,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,62.900002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,DNK,Denmark,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,64,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,DNK,Denmark,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,63.099998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,DNK,Denmark,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,61.599998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,DNK,Denmark,TUD,Trade union density,PT_SAL,Percentage of employees,2023,,60.900002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,DNK,Denmark,TUD,Trade union density,PT_SAL,Percentage of employees,2024,,60.400002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,EST,Estonia,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,6.0999999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,EST,Estonia,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,5.6999998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,EST,Estonia,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,5.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,EST,Estonia,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,5.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,EST,Estonia,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,6.0999999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,EST,Estonia,TUD,Trade union density,PT_SAL,Percentage of employees,2023,,5.5999999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,FIN,Finland,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,69.900002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,FIN,Finland,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,68,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,FIN,Finland,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,67.599998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,FIN,Finland,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,66.900002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,FIN,Finland,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,65.099998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,FIN,Finland,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,62.400002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,FIN,Finland,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,60.200001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,FIN,Finland,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,59.400002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,FIN,Finland,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,59.900002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,FIN,Finland,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,57.299999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,FIN,Finland,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,53.799999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,FIN,Finland,TUD,Trade union density,PT_SAL,Percentage of employees,2023,,52.299999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,FIN,Finland,TUD,Trade union density,PT_SAL,Percentage of employees,2024,,51.400002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,FRA,France,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,10.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,DEU,Germany,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,16.799999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,DEU,Germany,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,16.6,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,DEU,Germany,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,16.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,DEU,Germany,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,16.200001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,DEU,Germany,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,15.9,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,DEU,Germany,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,15.6,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,DEU,Germany,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,15.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,DEU,Germany,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,15.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,DEU,Germany,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,15.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,DEU,Germany,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,14.8,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,DEU,Germany,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,14.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,DEU,Germany,TUD,Trade union density,PT_SAL,Percentage of employees,2023,,14.3,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,DEU,Germany,TUD,Trade union density,PT_SAL,Percentage of employees,2024,,14.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,GRC,Greece,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,17.9,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,GRC,Greece,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,14.6,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,GRC,Greece,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,13.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ISL,Iceland,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,85.099998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ISL,Iceland,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,88.599998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ISL,Iceland,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,90.199997,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ISL,Iceland,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,91.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ISL,Iceland,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,90.300003,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ISL,Iceland,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,90.699997,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ISL,Iceland,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,90.300003,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ISL,Iceland,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,91.099998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ISL,Iceland,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,91.900002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ISL,Iceland,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,90.900002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ISL,Iceland,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,90.400002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ISL,Iceland,TUD,Trade union density,PT_SAL,Percentage of employees,2023,,90.599998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,IRL,Ireland,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,30,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,IRL,Ireland,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,26.200001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,IRL,Ireland,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,25.299999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,IRL,Ireland,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,24.200001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,IRL,Ireland,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,26.700001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,IRL,Ireland,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,25.6,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,IRL,Ireland,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,23.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ISR,Israel,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,24.799999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ISR,Israel,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,27.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ITA,Italy,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,33.299999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ITA,Italy,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,33.599998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ITA,Italy,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,33.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ITA,Italy,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,32.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ITA,Italy,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,31.799999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ITA,Italy,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,31.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ITA,Italy,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,30.799999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ITA,Italy,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,30.6,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ITA,Italy,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,31.200001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ITA,Italy,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,30.6,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ITA,Italy,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,30.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ITA,Italy,TUD,Trade union density,PT_SAL,Percentage of employees,2023,,30,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ITA,Italy,TUD,Trade union density,PT_SAL,Percentage of employees,2024,,30.200001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,JPN,Japan,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,17.9,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,JPN,Japan,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,17.700001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,JPN,Japan,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,17.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,JPN,Japan,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,17.299999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,JPN,Japan,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,17.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,JPN,Japan,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,16.9,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,JPN,Japan,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,16.700001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,JPN,Japan,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,16.799999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,JPN,Japan,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,16.799999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,JPN,Japan,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,16.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,JPN,Japan,TUD,Trade union density,PT_SAL,Percentage of employees,2023,,16.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,JPN,Japan,TUD,Trade union density,PT_SAL,Percentage of employees,2024,,16.200001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,KOR,Korea,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,12.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,KOR,Korea,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,13.8,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,KOR,Korea,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,14.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,KOR,Korea,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,12.7,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,KOR,Korea,TUD,Trade union density,PT_SAL,Percentage of employees,2023,,12.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,LVA,Latvia,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,13.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,LVA,Latvia,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,13,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,LVA,Latvia,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,13,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,LVA,Latvia,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,12.9,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,LVA,Latvia,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,12.6,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,LVA,Latvia,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,12.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,LVA,Latvia,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,11.7,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,LVA,Latvia,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,11.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,LVA,Latvia,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,11,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,LVA,Latvia,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,10.3,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,LTU,Lithuania,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,8.3000002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,LTU,Lithuania,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,7.8000002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,LTU,Lithuania,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,7.5999999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,LTU,Lithuania,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,7.3000002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,LTU,Lithuania,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,8.1999998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,LTU,Lithuania,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,9.8999996,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,LTU,Lithuania,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,8.3000002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,LUX,Luxembourg,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,34.099998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,LUX,Luxembourg,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,34.400002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,LUX,Luxembourg,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,34.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,LUX,Luxembourg,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,34.700001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,LUX,Luxembourg,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,33.299999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,LUX,Luxembourg,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,32.400002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,LUX,Luxembourg,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,31.6,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,LUX,Luxembourg,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,29.9,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,LUX,Luxembourg,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,29.700001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,MEX,Mexico,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,12.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,MEX,Mexico,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,13.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,MEX,Mexico,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,12.7,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,MEX,Mexico,TUD,Trade union density,PT_SAL,Percentage of employees,2023,,12.7,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,MEX,Mexico,TUD,Trade union density,PT_SAL,Percentage of employees,2024,,12.8,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NLD,Netherlands,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,18,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NLD,Netherlands,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,17.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NLD,Netherlands,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,17.200001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NLD,Netherlands,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,16.799999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NLD,Netherlands,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,16.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NLD,Netherlands,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,15.8,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NZL,New Zealand,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,18.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NZL,New Zealand,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,17.799999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NZL,New Zealand,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,17.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NZL,New Zealand,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,19.200001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NZL,New Zealand,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,18.799999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NZL,New Zealand,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,19.200001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NZL,New Zealand,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,19.700001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NZL,New Zealand,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,19.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NZL,New Zealand,TUD,Trade union density,PT_SAL,Percentage of employees,2023,,19.299999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NZL,New Zealand,TUD,Trade union density,PT_SAL,Percentage of employees,2024,,20.299999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NOR,Norway,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,50.099998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NOR,Norway,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,49.900002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NOR,Norway,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,50.200001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NOR,Norway,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,49.900002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NOR,Norway,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,49.700001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NOR,Norway,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,51.099998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NOR,Norway,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,50.099998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NOR,Norway,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,49.900002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NOR,Norway,TUD,Trade union density,PT_SAL,Percentage of employees,2023,,50.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NOR,Norway,TUD,Trade union density,PT_SAL,Percentage of employees,2024,,52.099998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,POL,Poland,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,11.9,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SVK,Slovak Republic,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,15.3,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SVK,Slovak Republic,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,15,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SVK,Slovak Republic,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,14.2,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SVK,Slovak Republic,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,13.3,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SVK,Slovak Republic,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,12.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SVK,Slovak Republic,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,12.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SVK,Slovak Republic,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,11.9,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SVK,Slovak Republic,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,11.8,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SVK,Slovak Republic,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,11.9,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SVK,Slovak Republic,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,12,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SVK,Slovak Republic,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,11.8,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SVN,Slovenia,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,22.700001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SVN,Slovenia,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,22,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SVN,Slovenia,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,24.700001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SVN,Slovenia,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,19.9,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SVN,Slovenia,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,21.799999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SVN,Slovenia,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,20.200001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SVN,Slovenia,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,19.6,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SVN,Slovenia,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,21.200001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SVN,Slovenia,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,15.3,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ESP,Spain,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,16.700001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ESP,Spain,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,16.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ESP,Spain,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,15.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ESP,Spain,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,13.7,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ESP,Spain,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,13.2,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ESP,Spain,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,12.7,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ESP,Spain,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,12.6,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ESP,Spain,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,12.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ESP,Spain,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,13.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ESP,Spain,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,13.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ESP,Spain,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,12.8,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ESP,Spain,TUD,Trade union density,PT_SAL,Percentage of employees,2023,,12.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SWE,Sweden,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,67.800003,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SWE,Sweden,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,68.099998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SWE,Sweden,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,67.599998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SWE,Sweden,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,67.400002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SWE,Sweden,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,67.099998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SWE,Sweden,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,66.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SWE,Sweden,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,65.900002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SWE,Sweden,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,65.599998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SWE,Sweden,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,67,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SWE,Sweden,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,67,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SWE,Sweden,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,65.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SWE,Sweden,TUD,Trade union density,PT_SAL,Percentage of employees,2023,,65.199997,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CHE,Switzerland,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,14.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CHE,Switzerland,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,13.9,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CHE,Switzerland,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,13.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CHE,Switzerland,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,13.2,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CHE,Switzerland,TUD,Trade union density,PT_SAL,Percentage of employees,2023,,12.7,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,TUR,Türkiye,TUD,Trade union density,PT_SAL,Percentage of employees,2023,,10.7,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,TUR,Türkiye,TUD,Trade union density,PT_SAL,Percentage of employees,2024,,10.9,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,GBR,United Kingdom,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,23.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,GBR,United Kingdom,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,23.6,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,GBR,United Kingdom,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,23.9,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,GBR,United Kingdom,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,23.200001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,GBR,United Kingdom,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,22.299999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,GBR,United Kingdom,TUD,Trade union density,PT_SAL,Percentage of employees,2023,,22.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,GBR,United Kingdom,TUD,Trade union density,PT_SAL,Percentage of employees,2024,,22,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,USA,United States,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,11.3,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,USA,United States,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,11.3,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,USA,United States,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,11.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,USA,United States,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,11.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,USA,United States,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,10.7,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,USA,United States,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,10.7,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,USA,United States,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,10.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,USA,United States,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,10.3,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,USA,United States,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,10.8,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,USA,United States,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,10.3,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,USA,United States,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,10.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,USA,United States,TUD,Trade union density,PT_SAL,Percentage of employees,2023,,10,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,USA,United States,TUD,Trade union density,PT_SAL,Percentage of employees,2024,,9.8999996,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,IND,India,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,11.8,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,IND,India,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,19.799999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,IDN,Indonesia,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,17.9,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,IDN,Indonesia,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,14.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,IDN,Indonesia,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,13.2,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,IDN,Indonesia,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,12.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,IDN,Indonesia,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,12.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,IDN,Indonesia,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,11.8,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,IDN,Indonesia,TUD,Trade union density,PT_SAL,Percentage of employees,2023,,11.9,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,IDN,Indonesia,TUD,Trade union density,PT_SAL,Percentage of employees,2024,,5.3000002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,AUS,Australia,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,18.200001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,AUS,Australia,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,17,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CRI,Costa Rica,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,13.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CRI,Costa Rica,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,13.7,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CRI,Costa Rica,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,12.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CRI,Costa Rica,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,18.6,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CRI,Costa Rica,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,19.299999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CRI,Costa Rica,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,19.299999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CRI,Costa Rica,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,19.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CRI,Costa Rica,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,20.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,EST,Estonia,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,5.3000002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,EST,Estonia,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,4.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,EST,Estonia,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,EST,Estonia,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,4.6999998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,EST,Estonia,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,5.9000001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,EST,Estonia,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,6,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,FRA,France,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,11,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,FRA,France,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,10.8,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,IRL,Ireland,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,28.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,IRL,Ireland,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,23.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,IRL,Ireland,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,24.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,IRL,Ireland,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,25.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,JPN,Japan,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,17.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,KOR,Korea,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,9.8999996,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,KOR,Korea,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,10.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,KOR,Korea,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,10.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,KOR,Korea,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,10,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,KOR,Korea,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,10,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,KOR,Korea,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,10.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,KOR,Korea,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,11.6,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,LTU,Lithuania,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,9,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,LTU,Lithuania,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,8.1000004,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,LTU,Lithuania,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,7.6999998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,LTU,Lithuania,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,7.0999999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,MEX,Mexico,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,14,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,MEX,Mexico,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,13.8,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,MEX,Mexico,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,13.6,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,MEX,Mexico,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,13.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,MEX,Mexico,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,12.7,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,MEX,Mexico,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,12.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,MEX,Mexico,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,12,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,MEX,Mexico,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,12.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NZL,New Zealand,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,20.299999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NZL,New Zealand,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,19.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NOR,Norway,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,50,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NOR,Norway,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,50,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,POL,Poland,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,16.6,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,POL,Poland,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,14.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,POL,Poland,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,13.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CHE,Switzerland,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,16.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CHE,Switzerland,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,16.6,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CHE,Switzerland,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,16.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CHE,Switzerland,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,15.7,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CHE,Switzerland,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,15.3,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CHE,Switzerland,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,14.9,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,CHE,Switzerland,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,14.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,GBR,United Kingdom,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,26.1,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,GBR,United Kingdom,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,25.6,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,GBR,United Kingdom,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,25,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,GBR,United Kingdom,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,24.700001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,GBR,United Kingdom,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,23.299999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,GBR,United Kingdom,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,23.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,HUN,Hungary,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,9,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,HUN,Hungary,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,7.4000001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,IRL,Ireland,TUD,Trade union density,PT_SAL,Percentage of employees,2023,,22.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,IRL,Ireland,TUD,Trade union density,PT_SAL,Percentage of employees,2024,,22.200001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ISR,Israel,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,30.799999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,ISR,Israel,TUD,Trade union density,PT_SAL,Percentage of employees,2023,,27.200001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NLD,Netherlands,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,14.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NLD,Netherlands,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,15.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NLD,Netherlands,TUD,Trade union density,PT_SAL,Percentage of employees,2023,,13.8,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,POL,Poland,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,10.8,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,POL,Poland,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,9.3999996,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,PRT,Portugal,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,15.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,PRT,Portugal,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,14.6,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,PRT,Portugal,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,13.9,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,SWE,Sweden,TUD,Trade union density,PT_SAL,Percentage of employees,2024,,65.900002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,TUR,Türkiye,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,6.5999999,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,TUR,Türkiye,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,6.3000002,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,TUR,Türkiye,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,6.9000001,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,TUR,Türkiye,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,8,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,TUR,Türkiye,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,8.1999998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,TUR,Türkiye,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,8.6000004,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,TUR,Türkiye,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,9.1999998,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,TUR,Türkiye,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,9.8999996,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,TUR,Türkiye,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,10.4,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,TUR,Türkiye,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,10.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,TUR,Türkiye,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,10.5,,A,Normal value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NZL,New Zealand,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,18.4,,B,Time series break,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,NOR,Norway,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,50.200001,,B,Time series break,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,OECD,OECD,TUD,Trade union density,PT_SAL,Percentage of employees,2012,,17.089111,,E,Estimated value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,OECD,OECD,TUD,Trade union density,PT_SAL,Percentage of employees,2013,,16.857544,,E,Estimated value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,OECD,OECD,TUD,Trade union density,PT_SAL,Percentage of employees,2014,,16.484352,,E,Estimated value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,OECD,OECD,TUD,Trade union density,PT_SAL,Percentage of employees,2015,,16.296755,,E,Estimated value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,OECD,OECD,TUD,Trade union density,PT_SAL,Percentage of employees,2016,,15.951301,,E,Estimated value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,OECD,OECD,TUD,Trade union density,PT_SAL,Percentage of employees,2017,,15.81855,,E,Estimated value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,OECD,OECD,TUD,Trade union density,PT_SAL,Percentage of employees,2018,,15.659195,,E,Estimated value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,OECD,OECD,TUD,Trade union density,PT_SAL,Percentage of employees,2019,,15.593255,,E,Estimated value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,OECD,OECD,TUD,Trade union density,PT_SAL,Percentage of employees,2020,,16.074997,,E,Estimated value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,OECD,OECD,TUD,Trade union density,PT_SAL,Percentage of employees,2021,,15.800541,,E,Estimated value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,OECD,OECD,TUD,Trade union density,PT_SAL,Percentage of employees,2022,,15.321722,,E,Estimated value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,OECD,OECD,TUD,Trade union density,PT_SAL,Percentage of employees,2023,,15.207269,,E,Estimated value,0,Units,1,One
+DATAFLOW,OECD.ELS.SAE:DSD_TUD_CBC@DF_TUD(1.0),Trade union density,I,OECD,OECD,TUD,Trade union density,PT_SAL,Percentage of employees,2024,,15.155582,,E,Estimated value,0,Units,1,One
