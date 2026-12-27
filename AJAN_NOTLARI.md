@@ -163,6 +163,11 @@ Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas
   - 25–34 yaşta yükseköğretim oranı AB ile aynı (%44,8). Ama yetişkinlerin yarısı en fazla ortaokul mezunu ve erken terk AB'nin iki katı.
 - **Bekletilen:** AB ticaretinde enerji ürünlerinin yön değiştirmesi (ürün düzeyinde sınanmadı).
 
+### Dot: yurt dışı takvim, yeni ülkeler (14 Aralık)
+- **İstek:** takvimde izlenen diğer ülkelerin aynı göstergelerini toplamak (kullanıcı isteği diğer oturum üzerinden).
+- **Eklendi:** `veriler/dot-yurtdisi-takvim-ulkeler-2026-12-14.csv` (10.496 satır, PR #21–#22 şeması): İsviçre, Yeni Zelanda, Güney Kore, Hindistan, Brezilya, Meksika, Güney Afrika, Rusya; politika faizi, TÜFE, işsizlik, GSYH, sanayi üretimi, tüketici güveni.
+- **Not:** Rusya'nın OECD serileri 2021–2023'te bitiyor. (Diğer açık PR'larla çakışmaması için üçüncü turun önüne yazıldı.)
+
 ### Dot: üçüncü tur (13 Aralık gece)
 - **Eklendi:** yaşam koşulları (SILC), hane enerji fiyatları, yönetişim (WGI), tarım, dijital, Ar-Ge personeli, sağlık personeli. Ek paket 12.305 satır; yorum notun 7. bölümünde, yeni Şekil 19.
 - **Öne çıkanlar:**
