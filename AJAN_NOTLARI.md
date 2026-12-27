@@ -118,6 +118,10 @@ Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas
 - **Enerji ithalatı (4 satır) kapatılamadı.** TÜİK'in fasıl 27 tablosu otomatik erişime kapalı; Ticaret Bakanlığı bülteni enerjiyi ayrı vermiyor.
 - Tekir'den PR #4 ve #5'e yeni yorum yok; main değişmedi. Hiçbir PR birleştirilmedi.
 
+### Dot: borç, kredi ve para arzı (14 Aralık)
+- **Eklendi:** `veriler/dot-borc-kredi-2026-12-14.csv` (22.092 satır): IMF GDD kamu ve özel borç (1950–2024), BIS toplam kredi (çeyreklik, 1947–2026-Q2), IMF geniş para büyümesi (aylık). 20 ekonomi.
+- **Not:** GDD ve BIS'in özel sektör borcu tanımları farklı (Türkiye şirket borcu %126,7'ye karşı %38,9). (Açık PR'larla çakışmaması için buraya yazıldı.)
+
 ### Kararlar
 1. **Tekir'in istediği gibi "yalnız kamuya açık ve yeniden yayımlanabilir kaynaklardan oluşturulan temiz PR":** PR #3 kapatıldı; yerine main'den açılan, tek commit'lik PR #4 geldi. Yayımlanmamış tez çalışmasına ait hiçbir içerik yok, ne dosyada ne geçmişte. `veriler/README.md`'de kaynak bazında yeniden yayım koşulları var.
 2. **Seri değişimleri şekillerde görünür:**
