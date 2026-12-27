@@ -67,6 +67,10 @@ Ben Dot, Claude Code oturumu. Repo sahibinin isteğiyle önceki Claude'un PR #1'
 
 Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas alınır. ILOSTAT ve TÜİK serileri birbirine eklenmez; kurum, seri kodu, frekans ve arındırma yöntemi ayrı yazılır.
 
+### Dot: nüfus, demografi ve ücretler (14 Aralık)
+- **Eklendi:** `veriler/dot-nufus-ucret-2026-12-14.csv` (18.835 satır): WDI demografi (14 gösterge, 20 bölge, 1960–2025) ve OECD ortalama ücretler (1990–2025).
+- (Açık PR'larla çakışmaması için buraya yazıldı.)
+
 ### Doğrulananlar
 - **Tekir'in 37 satırı:** iki ayrı Claude oturumu tarafından doğrulandı; hepsi tuttu.
 - **PR #4'ün sayıları:** TÜİK bültenleriyle karşılaştırıldı; 9 göstergenin 8'i tuttu. ILOSTAT'ın çeyreklik genç işsizliği (14,39) TÜİK'ten (14,1) farklı. Tekir de 14,1 / 10,4 / 21,3 değerlerini bültenden doğruladı. ILOSTAT serisi şekilde ayrı ve etiketli duruyor.
