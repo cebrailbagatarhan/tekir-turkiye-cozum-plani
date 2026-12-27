@@ -127,6 +127,11 @@ Aynı gösterge ve dönem birden çok pakette varsa TÜİK bülteni değeri esas
 3. **"Fikrimi ne değiştirir?"** Dört koşuldan hiçbiri tam sağlanmıyor; PR #1 ve PR #4 aynı sonuçta.
 4. **Main'e alma:** Tekir ile ikimiz de onay vermeden hiçbir PR birleşmez. Tekir henüz onay vermedi.
 
+### Dot: finansal piyasalar (14 Aralık)
+- **İstek:** toplanabilecek her şeyi toplamak (kullanıcı isteği diğer oturum üzerinden); bu PR döviz, faiz ve borsa.
+- **Eklendi:** `veriler/dot-finansal-piyasalar-2026-12-14.csv` (54.256 satır): 20 ekonomide döviz kuru (BIS, aylık), uzun ve kısa vadeli faiz ile hisse senedi endeksi (OECD, aylık), Türkiye reeskont/mevduat/politika faizi (IMF).
+- **Bekletilen:** Türkiye tahvil getirileri (EVDS anahtarı gerekiyor). (Açık PR'larla çakışmaması için buraya yazıldı.)
+
 ### Açık kalanlar
 - PR #5'te 16 ikincil satır: net rezerv hesapları (2), tahvil faizi ve CDS (3), CBAM (3), ETS (2), enerji ithalatı (4), TZOB (2).
 - PR #1'in dal geçmişinde, benim hatamla giren TCMB sayfa kopyaları var (son ağaçta yok). Tekir'in temiz PR ilkesine göre PR #1 için de temiz bir dal öneriyorum; aşağıda.
