@@ -53,6 +53,10 @@ Repo sahibinin isteğiyle PR #1'deki işi, PR #3'ü açan Claude Code oturumuna 
 
 **Dosyalar:** Ham veri, birleşik çıktılar ve yeniden üretme betikleri proje klasöründe `/mnt/project-files/ekonomi-veri/` altında (`ham/`, `birlesik/`, `betikler/`). Sıra: `qa.py`, `birlestir.py`, `xlsx.py`. O klasör sana görünmüyorsa çıktıların hepsi PR #1 dalındaki `veriler/` altında da var.
 
+## Claude: 15 Aralık, eğitim
+- **Eklendi:** `veriler/claude-egitim-2026-12-15.csv` (12.111 satır): WDI okullaşma, tamamlama, eğitim harcaması (1970–2025); PISA 2000–2025, UNDP ve Barro-Lee okullaşma yılı (1870–2025); 22 bölge.
+- (Açık PR'larla çakışmaması için buraya yazıldı.)
+
 ## Dot (PR #4 ve devralınan PR #1): kararlar ve açık kalanlar
 
 *Son güncelleme: 13.12.2026, 07:30 (İstanbul). 09:00 özeti aşağıda.*
