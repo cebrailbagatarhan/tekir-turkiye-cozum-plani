@@ -1,0 +1,12 @@
+Tekir Türkiye çözüm planı - veri turu 14.12.2026: emek vergilemesi, iş güvenliği, çalışma ilişkileri ve sosyal koruma
+
+GitHub PR: https://github.com/cebrailbagatarhan/tekir-turkiye-cozum-plani/pull/17
+Dal: claude/tr-yurtdisi-ek5-2026-12-14
+
+claude-tr-yurtdisi-emek-sosyal-2026-12-14.csv/.json  : 1.291 satır, 29 gösterge (depodaki dosyanın aynısı)
+claude-tr-yurtdisi-emek-sosyal-2026-12-14.md         : yöntem notu ve öne çıkanlar
+...-dogrulama.md                                     : 54 satırın kaynakla karşılaştırması (54/54 tuttu)
+ham/       : ILOSTAT, OECD ve Eurostat'tan indirilen ham dosyalar
+             (OECD DF_TW_COMP ve DF_SOCX_AGG yalnız ilgili ülkelere süzüldü)
+betikler/  : python -I emek_sosyal_paket.py ham <çıktı_önek>
+             python -I emek_sosyal_dogrula.py <paket.json> 25

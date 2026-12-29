@@ -1,0 +1,17 @@
+﻿Ekonomi;Gösterge;Dönem;Kıyas;Değer;Birim;Kaynak;Kapsam
+Türkiye;GSYH, reel;2026-Ç3;y/y;3.0;%;https://veriportali.tuik.gov.tr/tr/press/58214;Ulusal hesap, zincirlenmiş hacim
+Türkiye;GSYH, reel;2026-Ç3;ç/ç;0.6;%;https://veriportali.tuik.gov.tr/tr/press/58214;Mevsim ve takvim etkisinden arındırılmış
+Türkiye;İşgücü ödemeleri;2026-Ç3;y/y;35.3;%;https://veriportali.tuik.gov.tr/tr/press/58214;Cari TL
+Türkiye;İşgücü ödemelerinin katma değerde payı;2026-Ç3;düzey;34.5;%;https://veriportali.tuik.gov.tr/tr/press/58214;Cari fiyatlarda, önceki yıl %34,3
+Türkiye;İşgücü ödemelerinin pay değişimi;2026-Ç3;y/y;0.2;yüzde puan;https://veriportali.tuik.gov.tr/tr/press/58214;"34,5 eksi 34,3; yuvarlanmış"
+Türkiye;Net işletme artığı / karma gelir payı;2026-Ç3;düzey;47.1;%;https://veriportali.tuik.gov.tr/tr/press/58214;Cari fiyatlarda, önceki yıl %47,4
+Türkiye;Toplam istihdam;2026-Ç3;ç/ç;-62;bin kişi;https://veriportali.tuik.gov.tr/tr/press/57994;"Hanehalkı anketi, net değişim; işten çıkarma sayısı değil"
+Türkiye;Sanayi istihdamı;2026-Ç3;ç/ç;-133;bin kişi;https://veriportali.tuik.gov.tr/tr/press/57994;Hanehalkı anketi, net değişim
+Türkiye;Tarım istihdamı;2026-Ç3;ç/ç;-58;bin kişi;https://veriportali.tuik.gov.tr/tr/press/57994;Hanehalkı anketi, net değişim
+Türkiye;İnşaat istihdamı;2026-Ç3;ç/ç;9;bin kişi;https://veriportali.tuik.gov.tr/tr/press/57994;Hanehalkı anketi, net değişim
+Türkiye;Hizmet istihdamı;2026-Ç3;ç/ç;120;bin kişi;https://veriportali.tuik.gov.tr/tr/press/57994;Hanehalkı anketi, net değişim
+Türkiye;İşsizlik oranı;2026-Ç3;düzey;8.1;%;https://veriportali.tuik.gov.tr/tr/press/57994;Hanehalkı anketi, mevsimsellikten arındırılmış
+Türkiye;Atıl işgücü oranı;2026-Ç3;düzey;30.9;%;https://veriportali.tuik.gov.tr/tr/press/57994;Hanehalkı anketi, geniş tanım
+Türkiye;Nüfus değişiminin işsizliğe katkısı;2026-Ç3;ç/ç;0.25;yüzde puan;https://www.tcmb.gov.tr/wps/wcm/connect/77e51296-e41a-4874-9ca0-3c2f466f66c8/enf26_iv_tam.pdf?MOD=AJPERES;"TCMB hesaplaması; İR 2026-IV, Grafik 2.3.13"
+Türkiye;İstihdam kaybının işsizliğe katkısı;2026-Ç3;ç/ç;0.18;yüzde puan;https://www.tcmb.gov.tr/wps/wcm/connect/77e51296-e41a-4874-9ca0-3c2f466f66c8/enf26_iv_tam.pdf?MOD=AJPERES;"TCMB hesaplaması; İR 2026-IV, Grafik 2.3.13"
+Türkiye;Katılım düşüşünün işsizliğe katkısı;2026-Ç3;ç/ç;-0.29;yüzde puan;https://www.tcmb.gov.tr/wps/wcm/connect/77e51296-e41a-4874-9ca0-3c2f466f66c8/enf26_iv_tam.pdf?MOD=AJPERES;"TCMB hesaplaması; İR 2026-IV, Grafik 2.3.13"

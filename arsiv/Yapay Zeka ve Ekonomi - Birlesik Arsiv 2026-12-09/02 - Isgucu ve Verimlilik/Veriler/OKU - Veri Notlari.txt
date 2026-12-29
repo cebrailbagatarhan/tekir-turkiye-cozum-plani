@@ -1,0 +1,9 @@
+﻿İŞGÜCÜ DÖNÜŞÜMÜ | VERİ PAKETİ
+3 Aralık 2026. 1926–2026 tarihsel inceleme; kesintisiz küresel fesih serisi değildir.
+
+01 CSV — 311 seçilmiş kaynak gözlemi. Dönem, birim, kapsam ve kaynak kodu ayrı.
+02 CSV — 15107 WDI ülke/ekonomi/hazır grup-yıl-gösterge gözlemi. Boş değerler doldurulmadı.
+03 CSV — 47 kaynak ve doğrudan bağlantılar.
+Orijinal — Dünya Bankası kaynak dosyaları değiştirilmeden saklandı. SEÇİLMİŞ GÖZLEMLER diğer yayınlardan birebir alınan seçili değerleri ve her satırın notunu içerir.
+CSV: UTF-8 BOM; ayraç noktalı virgül, ondalık nokta. Gerekirse Türkçe Excel'de Veri > Metinden/CSV'den ve İngilizce ondalık ayarı ile içe aktarın. Excel dosyası sayıları doğrudan sayısal biçimde saklar.
+Ayrılış olayını tekil kişi, net istihdam değişimini işveren feshi, YZ maruziyetini iş kaybı sanmayın.

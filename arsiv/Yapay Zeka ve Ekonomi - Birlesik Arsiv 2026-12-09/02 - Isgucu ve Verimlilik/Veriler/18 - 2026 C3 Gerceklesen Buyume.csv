@@ -1,0 +1,24 @@
+﻿Kod;Coğrafya;Reel Ç3 / Ç2 % (SA veya belirtilen);Reel Ç3 yıllık %;Kaynak;Durum / vintaj
+USA;ABD;1.1;2.29;BB;"İkinci tahmin; BEA çeyreklik karşılığı; SAAR ayrıca %4,3. Yıllık, üç reel seviye ile hesaplandı (BY)."
+CHN;Çin;1.2;4.5;CH;"İlk hesap; q/q SA."
+DEU;Almanya;0.1;1.1;DE;"Detay; yıllık takvim düzeltilmiş. Yalnız fiyat düzeltilmiş yıllık +%1,2."
+JPN;Japonya;0;;JP;Ulusal ilk tahmin: yuvarlanmış q/q ≈0, yıllıklandırılmış −%0,1.
+GBR;Birleşik Krallık;0.7;1.9;GB;İlk tahmin.
+IND;Hindistan;;7.9;ID;"Takvim Ç3 = mali yıl Ç2, 2022/23 baz; q/q derlenmedi."
+FRA;Fransa;-0.2;;FR;"27 Kasım detay; y/y doğrulanamadı."
+RUS;Rusya;;;IM;Birincil ulusal bülten doğrulanmadan gerçekleşme hücresi boş.
+ITA;İtalya;0.1;0.9;IT;1 Aralık detay, SA ve takvim düzeltilmiş.
+CAN;Kanada;0.5;;CA;"Harcama GSYH; üretim yaklaşımı ayrı."
+BRA;Brezilya;-0.4;1.1;BR;Çeyreklik SA, yıllık ham.
+ESP;İspanya;0.6;2.7;ES;İlk çeyrek hesabı.
+KOR;Güney Kore;1;3.4;KR;İlk tahmin.
+MEX;Meksika;0.9;3.3;MX;Düzeltilmiş oranlar.
+AUS;Avustralya;0.3;1.9;AU;SA.
+TUR;Türkiye;0.6;3;TG;"İlk tahmin; farklı düzeltmeler bültende belirtilmiştir."
+IDN;Endonezya;;5.47;IN;"Ham çeyreklik +%1,59; SA sütununa konmadı."
+NLD;Hollanda;0.6;2.1;NL;Öncü q/q. Yıllık Eurostat öncü (NY).
+SAU;Suudi Arabistan;;-3.8;SA;"Yıllık; petrol −%20,4, petrol dışı +%1,9."
+CHE;İsviçre;0.2;2.5;SE;Spor etkinlikleri etkisi düzeltilmiş. Yıllık SECO Tablo 3 (SY).
+EUU;AB-27;0.5;;OQ;19 Kasım OECD vintajı.
+EMU;Avro alanı;0.4;;OQ;19 Kasım OECD vintajı.
+OEC;OECD;0.6;;OQ;19 Kasım OECD vintajı.

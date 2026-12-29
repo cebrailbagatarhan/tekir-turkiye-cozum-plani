@@ -1,0 +1,5 @@
+﻿Model,Görev,Başarılı,Başarı %,Maliyeti bilinen görev,Ortalama USD/görev,Toplam API gideri / başarı USD,Kaynak
+gpt-5,500,325,65.0,500,0.280383,0.431358,https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/info_for_leaderboard.json
+gpt-5-mini,500,299,59.8,500,0.035477,0.059326,https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/info_for_leaderboard.json
+sonnet-4,500,324,64.8,500,0.371453,0.57323,https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/info_for_leaderboard.json
+sonnet-4-5,500,353,70.6,500,0.558335,0.790842,https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/info_for_leaderboard.json

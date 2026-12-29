@@ -1,0 +1,92 @@
+﻿Kaynak kodu;Ölçüm türü;Coğrafya;Dönem;Gösterge;Değer;Birim;Yöntem ve sınır
+WF;Model;Dünya;2027–2032;İş yaratımı, beş makro eğilim;217;milyon pozisyon;"WEF tahmini; trend kalemleri çakışabilir, toplanmaz."
+WF;Model;Dünya;2027–2032;Ortadan kalkması öngörülen işler;128;milyon pozisyon;"WEF tahmini; trend kalemleri çakışabilir, toplanmaz."
+WF;Model;Dünya;2027–2032;Net değişim;89;milyon pozisyon;"WEF tahmini; trend kalemleri çakışabilir, toplanmaz."
+WF;Model;Dünya;2027–2032;Üretken ve ajan tabanlı YZ, net;0.4;milyon pozisyon;"WEF tahmini; trend kalemleri çakışabilir, toplanmaz."
+WF;Model;Dünya;2027–2032;Çalışma çağındaki nüfus artışı, net;11.2;milyon pozisyon;"WEF tahmini; trend kalemleri çakışabilir, toplanmaz."
+WF;Model;Dünya;2027–2032;İklim ve enerji eğilimleri, net;10.1;milyon pozisyon;"WEF tahmini; trend kalemleri çakışabilir, toplanmaz."
+WF;Model;Dünya;2027–2032;Dijital güven ve siber güvenlik teknolojileri, net;6;milyon pozisyon;"WEF tahmini; trend kalemleri çakışabilir, toplanmaz."
+WF;Model;Dünya;2027–2032;Dijital altyapı ve erişim, net;4.9;milyon pozisyon;"WEF tahmini; trend kalemleri çakışabilir, toplanmaz."
+WF;Model;Dünya;2027–2032;Biyoteknoloji ve sağlık teknolojileri, net;4.2;milyon pozisyon;"WEF tahmini; trend kalemleri çakışabilir, toplanmaz."
+WF;Model;Dünya;2027–2032;Fiziksel otomasyon ve robotik, net;1.7;milyon pozisyon;"WEF tahmini; trend kalemleri çakışabilir, toplanmaz."
+WF;Beklenti;Dünya;2027–2032;Yapısal iş hareketi;23;%;"Göstergelerin paydası farklıdır; metrik adına ve WEF yöntemine bakınız."
+WF;Beklenti;Dünya;2027–2032;Net iş büyümesi;6;%;"Göstergelerin paydası farklıdır; metrik adına ve WEF yöntemine bakınız."
+WF;Beklenti;Dünya;2027–2032;YZ’nin işletme büyümesine etkisini bekleyen;60;%;"Göstergelerin paydası farklıdır; metrik adına ve WEF yöntemine bakınız."
+WF;Beklenti;Dünya;2027–2032;Değişmesi beklenen çekirdek beceriler;40;%;"Göstergelerin paydası farklıdır; metrik adına ve WEF yöntemine bakınız."
+WF;Beklenti;Dünya;2027–2032;Formu ne olursa olsun YZ kullanımı beklenen roller;79;%;"Göstergelerin paydası farklıdır; metrik adına ve WEF yöntemine bakınız."
+WF;Beklenti;Dünya;2027–2032;Genişleme bekleyen işveren;49;%;"Göstergelerin paydası farklıdır; metrik adına ve WEF yöntemine bakınız."
+WF;Beklenti;Dünya;2027–2032;Eğitime gerek yok;36;%;"Göstergelerin paydası farklıdır; metrik adına ve WEF yöntemine bakınız."
+WF;Beklenti;Dünya;2027–2032;Mevcut işte beceri kazanımı;31;%;"Göstergelerin paydası farklıdır; metrik adına ve WEF yöntemine bakınız."
+WF;Beklenti;Dünya;2027–2032;Beceri kazanıp yeni göreve geçiş;19;%;"Göstergelerin paydası farklıdır; metrik adına ve WEF yöntemine bakınız."
+WF;Beklenti;Dünya;2027–2032;Gereksinim var ancak erişim beklenmiyor;14;%;"Göstergelerin paydası farklıdır; metrik adına ve WEF yöntemine bakınız."
+WF;Kapsam;Dünya;2026;Tekil işveren yanıtı;1568;adet;WEF, Ek, s.108.
+WF;Kapsam;Dünya;2026;Ekonomi;55;adet;WEF, Ek, s.108.
+WF;Kapsam;Dünya;2026;Sektör;28;adet;WEF, Ek, s.108.
+WT;Beklenti;Türkiye;2027–2032;Yapısal iş hareketi;17;%;"Türkiye’de faaliyet gösteren anketteki işletmelerin beklentileri; ulusal tahmin değil."
+WT;Beklenti;Türkiye;2027–2032;Değişmesi beklenen çekirdek beceriler;42;%;"Türkiye’de faaliyet gösteren anketteki işletmelerin beklentileri; ulusal tahmin değil."
+WT;Beklenti;Türkiye;2027–2032;Genişleme bekleyen işveren;58;%;"Türkiye’de faaliyet gösteren anketteki işletmelerin beklentileri; ulusal tahmin değil."
+WT;Beklenti;Türkiye;2027–2032;YZ’yi belirleyici eğilim gören işveren;52;%;"Türkiye’de faaliyet gösteren anketteki işletmelerin beklentileri; ulusal tahmin değil."
+WT;Beklenti;Türkiye;2027–2032;Daha çok YZ okuryazarlığı bekleyen işveren;83;%;"Türkiye’de faaliyet gösteren anketteki işletmelerin beklentileri; ulusal tahmin değil."
+WT;Beklenti;Türkiye;2027–2032;Eğitime gerek yok;40;%;"Türkiye’de faaliyet gösteren anketteki işletmelerin beklentileri; ulusal tahmin değil."
+WT;Beklenti;Türkiye;2027–2032;Mevcut işte beceri kazanımı;30;%;"Türkiye’de faaliyet gösteren anketteki işletmelerin beklentileri; ulusal tahmin değil."
+WT;Beklenti;Türkiye;2027–2032;Beceri kazanıp yeni göreve geçiş;18;%;"Türkiye’de faaliyet gösteren anketteki işletmelerin beklentileri; ulusal tahmin değil."
+WT;Beklenti;Türkiye;2027–2032;Gereksinim var ancak erişim beklenmiyor;12;%;"Türkiye’de faaliyet gösteren anketteki işletmelerin beklentileri; ulusal tahmin değil."
+OX;İşveren anketi;OECD anket grubu;Geçen yıl;YZ kullanan: toplam kadro artışı bildiren;39;%;"Öz beyan; 13 OECD ülkesi, işveren/işçi kapsamı farklı; Türkiye örneklemde yok."
+OX;İşveren anketi;OECD anket grubu;Geçen yıl;YZ kullanan: toplam kadro düşüşü bildiren;11;%;"Öz beyan; 13 OECD ülkesi, işveren/işçi kapsamı farklı; Türkiye örneklemde yok."
+OX;İşveren anketi;OECD anket grubu;Geçen yıl;YZ kullanmayan: toplam kadro düşüşü bildiren;12;%;"Öz beyan; 13 OECD ülkesi, işveren/işçi kapsamı farklı; Türkiye örneklemde yok."
+OX;İşveren anketi;OECD anket grubu;Geçen yıl;YZ kullanan: kadro azaltımında YZ başat diyen;1;%;"Öz beyan; 13 OECD ülkesi, işveren/işçi kapsamı farklı; Türkiye örneklemde yok."
+OX;İşveren anketi;OECD anket grubu;Geçen yıl;YZ kullanan: genç çalışan daha çok etkilendi diyen;1.7;%;"Öz beyan; 13 OECD ülkesi, işveren/işçi kapsamı farklı; Türkiye örneklemde yok."
+OX;Alt örneklem;OECD anket grubu;Geçen yıl;YZ ilişkili kadro azaltımında erken kariyer daha çok etkilendi;47;%;"Sadece YZ rolü bildirilen küçülmeler; tüm işverenlerin yüzdesi değildir."
+OX;Alt örneklem;OECD anket grubu;Geçen yıl;YZ ilişkili kadro azaltımında deneyimli daha çok etkilendi;9;%;"Sadece YZ rolü bildirilen küçülmeler; tüm işverenlerin yüzdesi değildir."
+OX;Alt örneklem;OECD anket grubu;Geçen yıl;YZ ilişkili kadro azaltımında işe alım dondurma;38;%;"Sadece YZ rolü bildirilen küçülmeler; tüm işverenlerin yüzdesi değildir."
+OX;Alt örneklem;OECD anket grubu;Geçen yıl;YZ ilişkili kadro azaltımında işten çıkarma;28;%;"Sadece YZ rolü bildirilen küçülmeler; tüm işverenlerin yüzdesi değildir."
+OX;Alt örneklem;OECD anket grubu;Geçen yıl;YZ ilişkili kadro azaltımında iki yöntem birlikte;31;%;"Sadece YZ rolü bildirilen küçülmeler; tüm işverenlerin yüzdesi değildir."
+OX;İşveren beklentisi;OECD anket grubu;Sonraki yıl;YZ nedeniyle kadro değişimi beklemeyen;71;%;"YZ kullanan işverenler; yuvarlama ve bilinmiyor nedeniyle toplam 100 olmayabilir."
+OX;İşveren beklentisi;OECD anket grubu;Sonraki yıl;Kadro artışı bekleyen;19;%;"YZ kullanan işverenler; yuvarlama ve bilinmiyor nedeniyle toplam 100 olmayabilir."
+OX;İşveren beklentisi;OECD anket grubu;Sonraki yıl;Kadro düşüşü bekleyen;9;%;"YZ kullanan işverenler; yuvarlama ve bilinmiyor nedeniyle toplam 100 olmayabilir."
+CX;Duyuru;ABD;2026-11;Toplam kesinti duyurusu;75321;potansiyel pozisyon;"Açıklanan plan/işveren gerekçesi; gerçekleşme veya nedensellik sayımı değil."
+CX;Duyuru;ABD;2026-11;Piyasa ve ekonomik koşullar;25107;potansiyel pozisyon;"Açıklanan plan/işveren gerekçesi; gerçekleşme veya nedensellik sayımı değil."
+CX;Duyuru;ABD;2026-11;YZ gerekçesi;20992;potansiyel pozisyon;"Açıklanan plan/işveren gerekçesi; gerçekleşme veya nedensellik sayımı değil."
+CX;Duyuru;ABD;2026-11;Kapanış;10074;potansiyel pozisyon;"Açıklanan plan/işveren gerekçesi; gerçekleşme veya nedensellik sayımı değil."
+CX;Duyuru;ABD;2026-11;Yeniden yapılanma;8092;potansiyel pozisyon;"Açıklanan plan/işveren gerekçesi; gerçekleşme veya nedensellik sayımı değil."
+CX;Duyuru;ABD;2026-11;Gönüllü ayrılma ve paket;6000;potansiyel pozisyon;"Açıklanan plan/işveren gerekçesi; gerçekleşme veya nedensellik sayımı değil."
+CX;Duyuru;ABD;2026-11;Açıklanan işe alım planı;22884;potansiyel pozisyon;"Açıklanan plan/işveren gerekçesi; gerçekleşme veya nedensellik sayımı değil."
+CX;Duyuru;ABD;2026-01/11;Toplam kesinti duyurusu;692510;potansiyel pozisyon;ABD merkezli işverenlerin kamuya açıklanan planları.
+CX;Duyuru;ABD;2026-01/11;YZ gerekçesi;142393;potansiyel pozisyon;ABD merkezli işverenlerin kamuya açıklanan planları.
+CX;Duyuru;ABD;2026-01/11;Açıklanan işe alım planı;678188;potansiyel pozisyon;ABD merkezli işverenlerin kamuya açıklanan planları.
+CX;Duyuru;ABD;2025-01/11;Toplam kesinti duyurusu;1170821;potansiyel pozisyon;Karşılaştırmalı aynı dönem.
+CX;Duyuru;ABD;2025-01/11;Açıklanan işe alım planı;497151;potansiyel pozisyon;Karşılaştırmalı aynı dönem.
+CX;Duyuru;ABD;2025-11;Toplam kesinti duyurusu;71321;potansiyel pozisyon;Karşılaştırmalı aynı ay.
+CX;Duyuru;ABD;2026-10;Toplam kesinti duyurusu;43994;potansiyel pozisyon;Karşılaştırmalı önceki ay.
+BX;Bordro akımı;ABD;2026-10;Toplam işveren ayrılığı;1567;bin olay;"SA, öncü, payda/olay tanımı Challenger ile farklı; seçili sektörler."
+BX;Bordro akımı;ABD;2026-10;Bilgi;74;bin olay;"SA, öncü, payda/olay tanımı Challenger ile farklı; seçili sektörler."
+BX;Bordro akımı;ABD;2026-10;İnşaat;180;bin olay;"SA, öncü, payda/olay tanımı Challenger ile farklı; seçili sektörler."
+BX;Bordro akımı;ABD;2026-10;İmalat;89;bin olay;"SA, öncü, payda/olay tanımı Challenger ile farklı; seçili sektörler."
+BX;Bordro akımı;ABD;2026-10;Perakende;116;bin olay;"SA, öncü, payda/olay tanımı Challenger ile farklı; seçili sektörler."
+BX;Bordro akımı;ABD;2026-10;Taşıma/depolama/kamu hizmetleri;78;bin olay;"SA, öncü, payda/olay tanımı Challenger ile farklı; seçili sektörler."
+BX;Bordro akımı;ABD;2026-10;Finans/sigorta;25;bin olay;"SA, öncü, payda/olay tanımı Challenger ile farklı; seçili sektörler."
+BX;Bordro akımı;ABD;2026-10;Mesleki ve iş hizmetleri;367;bin olay;"SA, öncü, payda/olay tanımı Challenger ile farklı; seçili sektörler."
+BX;Bordro akımı;ABD;2026-10;Sağlık/sosyal yardım;114;bin olay;"SA, öncü, payda/olay tanımı Challenger ile farklı; seçili sektörler."
+BX;Bordro akımı;ABD;2026-10;Eğlence/konaklama;244;bin olay;"SA, öncü, payda/olay tanımı Challenger ile farklı; seçili sektörler."
+BX;Bordro akımı;ABD;2025-10;Toplam işveren ayrılığı;1891;bin olay;SA, Ekim 2026 yayın vintajı.
+SX;Bordro araştırması;ABD;2026-06;22–25 yaş maruz istihdamın daha az maruz gruba göre farkı;-19;%;"Çalışmanın büyüme karşılaştırması; işten çıkarma yüzdesi veya nedensel tahmin değil."
+EX;İşgücü anketi;AB-27;2026-10;İşsizlik oranı;6.2;%;"SA; stok."
+EX;İşgücü anketi;Avro bölgesi;2026-10;İşsizlik oranı;6.6;%;"SA; stok."
+TX;İşgücü anketi;Türkiye;2026-10;İşsizlik;8.3;%;"SA; TÜİK Ekim bülteni."
+TX;İşgücü anketi;Türkiye;2026-10;Genç işsizliği;14.4;%;"SA; TÜİK Ekim bülteni."
+TX;İşgücü anketi;Türkiye;2026-10;Genç kadın işsizliği;22.3;%;"SA; TÜİK Ekim bülteni."
+TX;İşgücü anketi;Türkiye;2026-10;Genç erkek işsizliği;10.5;%;"SA; TÜİK Ekim bülteni."
+TX;İşgücü anketi;Türkiye;2026-10;İstihdam oranı;48.5;%;"SA; TÜİK Ekim bülteni."
+TX;İşgücü anketi;Türkiye;2026-10;İstihdam;32582;bin kişi;"SA; stok."
+TX;İşgücü anketi;Türkiye;2026-10;İşsiz;2937;bin kişi;"SA; stok."
+TA;Kullanım araştırması;Türkiye;2026;Bireylerde üretken YZ kullanımı, 16–74;37.6;%;Birey, yaş alt grubu ve işletmenin paydası ayrı.
+TA;Kullanım araştırması;Türkiye;2026;16–24 yaşta üretken YZ kullanımı;64.9;%;Birey, yaş alt grubu ve işletmenin paydası ayrı.
+TA;Kullanım araştırması;Türkiye;2026;10+ çalışanlı işletmelerde YZ kullanımı;14;%;Birey, yaş alt grubu ve işletmenin paydası ayrı.
+TA;Kullanım araştırması;Türkiye;2026;250+ çalışanlı işletmelerde YZ kullanımı;37.1;%;Birey, yaş alt grubu ve işletmenin paydası ayrı.
+TA;Kullanım araştırması;Türkiye;2026;YZ kullanmayan ama planlayan işletmeler;8.3;%;Birey, yaş alt grubu ve işletmenin paydası ayrı.
+TA;Engel, alt örneklem;Türkiye;2026;Uzmanlık eksikliği;72.3;%;"YZ kullanmayan fakat düşünen girişimler; çoklu yanıt."
+TA;Engel, alt örneklem;Türkiye;2026;Hukuki belirsizlik;66.4;%;"YZ kullanmayan fakat düşünen girişimler; çoklu yanıt."
+TA;Engel, alt örneklem;Türkiye;2026;Veri koruma/gizlilik endişesi;65.4;%;"YZ kullanmayan fakat düşünen girişimler; çoklu yanıt."
+TH;Ücretli çalışma saati;Türkiye;2026 Ç3;Sanayi, inşaat ve ticaret-hizmet çalışılan saat;-0.6;% yıllık değişim;"Kapsanan SGK’lı ücretli saatler; fesih değil."
+IL;Maruziyet modeli;Dünya;2025;Herhangi bir üretken YZ düzeyine maruziyet;25;%;"Görev temelli endeks; kullanım veya iş kaybı değil."
+IL;Maruziyet modeli;Dünya;2025;En yüksek maruziyet düzeyi;3.3;%;"Görev temelli endeks; kullanım veya iş kaybı değil."

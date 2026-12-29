@@ -1,0 +1,16 @@
+﻿Dosya,Kaynak,Durum,Bayt,SHA256
+08 - arXiv ve Arastirmalar\2304.11771v2 - Generative AI at Work.pdf,https://arxiv.org/pdf/2304.11771v2,İndirildi,3374702,146dcc7459824f0f1fe4a1f9ac7e8be06ee098b8b34e686a75131b77e42ce951
+08 - arXiv ve Arastirmalar\2507.09089 - Experienced Developer Productivity.pdf,https://arxiv.org/pdf/2507.09089,İndirildi,5668559,3e18d9e097a3163dbae662e8b7c68ace0510be433891994b136ae7730beab25c
+08 - arXiv ve Arastirmalar\2510.10165 - AI-assisted Programming and Maintenance Burden.pdf,https://arxiv.org/pdf/2510.10165,İndirildi,1586531,446bd9154be2f77e77b2a316f0681573433515876aef58cdd491a9ec0f81594e
+08 - arXiv ve Arastirmalar\2601.10088 - State of AI with OpenRouter.pdf,https://arxiv.org/pdf/2601.10088,İndirildi,10672952,0a3cc52bad6961424c9e6fe83351d2208c5311f99e7e7d6afa65e494de3c4535
+08 - arXiv ve Arastirmalar\2511.15080 - Anthropic Economic Index geographic and enterprise adoption.pdf,https://arxiv.org/pdf/2511.15080,İndirildi,13850183,42c34a517e9184ff06d5e3ab084e8a70c013c6fda60db4c97407bfbd582fde42
+08 - arXiv ve Arastirmalar\2603.28576 - Price Evolution of LLM Inference Services.pdf,https://arxiv.org/pdf/2603.28576,İndirildi,3068918,413e9d42c8c136a28e9645a7a38782c1e241e64bcc5d8055f26c64de60a2c29a
+08 - arXiv ve Arastirmalar\2605.23159 - Generative AI and the Reorganization of Labor Demand.pdf,https://arxiv.org/pdf/2605.23159,İndirildi,3592682,04c4d5ca8ede7ab8f9b387cd2393ad5f97888518c5fcf3f53722bf0256545704
+08 - arXiv ve Arastirmalar\2612.08082 - Young Workers and GenAI Exposed Occupations.pdf,https://arxiv.org/pdf/2612.08082,İndirildi,253774,e061b4889cb2354acc3fc85a61dfa615ff8e8722e5e20b6eac6227ee5a42e852
+08 - arXiv ve Arastirmalar\2510.23669 - What Work is AI Actually Doing.pdf,https://arxiv.org/pdf/2510.23669,İndirildi,1227737,19631dae7403670f9ff9a7d623774580ea0f4772538fde6c6a0d623e552e5c9e
+09 - Calisan Anketleri\KPMG American Worker Survey 2026.pdf,https://kpmg.com/kpmg-us/content/dam/kpmg/corporate-communications/pdf/2026/AmericanWorkerSurvey.pdf,İndirildi,345210,46144a2cf33132c0fd4338eb3c3fd966fef2c2f22ea9b1c7d5192b77aee9f378
+09 - Calisan Anketleri\KPMG American Worker Survey 2025.pdf,https://kpmg.com/kpmg-us/content/dam/kpmg/corporate-communications/pdf/AmericanWorkerSurvey-Whitepaper_v3-secured.pdf,İndirildi,1593785,bb7a2f57d037c2008f370822f004db38f2b77ea45cbe2918870b4264e8243f03
+09 - Calisan Anketleri\WEF Future of Jobs 2025.pdf,https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf,URLError: <urlopen error timed out>,,
+07 - Yeni Kamu Verileri\04 - Ekonomi ve Benimseme\anthropic-claude-ai-2026-06.csv,https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/main/release_2026_06_26/data/aei_claude_ai_2026-06-26.csv,URLError: <urlopen error timed out>,,
+07 - Yeni Kamu Verileri\04 - Ekonomi ve Benimseme\anthropic-api-2026-06.csv,https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/main/release_2026_06_26/data/aei_1p_api_2026-06-26.csv,URLError: <urlopen error timed out>,,
+07 - Yeni Kamu Verileri\04 - Ekonomi ve Benimseme\anthropic-2026-06-metodoloji.md,https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/main/release_2026_06_26/data_documentation.md,FileExistsError: [Errno 17] File exists: 'Yapay Zeka ve Ekonomi - Birlesik Arsiv 2026-12-09\\07 - Yeni Kamu Verileri\\04 - Ekono,,

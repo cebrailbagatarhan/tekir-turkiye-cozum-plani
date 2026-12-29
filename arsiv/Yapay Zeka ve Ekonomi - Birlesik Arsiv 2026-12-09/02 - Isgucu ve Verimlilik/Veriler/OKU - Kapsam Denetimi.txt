@@ -1,0 +1,6 @@
+﻿3 Aralık 2026 | ONS 534 satır; GGDC 2225 yıl-ekonomi, 42 dizi; WDI 8211 yıl-ekonomi/grup; ILO sektör seçimi 39900 satır; ham ILO sektör 781326 satır; seçili LU2 1380 satır.
+
+ONS: BEIR/BEAO açıklamasına göre hareketli aylar toplanmaz.
+GGDC atıf: Timmer, M. P., de Vries, G. J., & de Vries, K. (2015). Patterns of Structural Change in Developing Countries, Routledge Handbook of Industry and Development, 65–83.
+ILOSTAT: ham arşiv bütün yayımlanan coğrafyaları ve sınıflamaları içerir. 20 ülkelik çalışma sayfası seçkidir. LU2, LU4 değildir. TÜİK ve ILO seviyeleri ayrı.
+İŞKUR Ekim bülteni resmî bağlantıdan kontrol edildi; PDF ve tabloların yerel kopyası alınamadığında gözlemler ve bağlantı bulunur.

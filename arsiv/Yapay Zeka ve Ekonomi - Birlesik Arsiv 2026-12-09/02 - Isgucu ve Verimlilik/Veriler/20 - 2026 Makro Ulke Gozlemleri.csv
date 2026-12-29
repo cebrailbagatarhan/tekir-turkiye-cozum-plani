@@ -1,0 +1,103 @@
+﻿Kaynak;Coğrafya;Dönem;Gösterge;Değer;Birim;Kapsam
+TG;Türkiye;2026 Ç3;Reel GSYH;3;% yıllık;"İlk tahmin; zincirlenmiş hacim; bileşen büyüme oranı katkı puanı değildir."
+TG;Türkiye;2026 Ç3;Tarım katma değeri;19;% yıllık;"İlk tahmin; zincirlenmiş hacim; bileşen büyüme oranı katkı puanı değildir."
+TG;Türkiye;2026 Ç3;Bilgi ve iletişim katma değeri;7.7;% yıllık;"İlk tahmin; zincirlenmiş hacim; bileşen büyüme oranı katkı puanı değildir."
+TG;Türkiye;2026 Ç3;Sanayi katma değeri (geniş);1.8;% yıllık;"İlk tahmin; zincirlenmiş hacim; bileşen büyüme oranı katkı puanı değildir."
+TG;Türkiye;2026 Ç3;İnşaat katma değeri;-2;% yıllık;"İlk tahmin; zincirlenmiş hacim; bileşen büyüme oranı katkı puanı değildir."
+TG;Türkiye;2026 Ç3;Finans ve sigorta katma değeri;-2.3;% yıllık;"İlk tahmin; zincirlenmiş hacim; bileşen büyüme oranı katkı puanı değildir."
+TG;Türkiye;2026 Ç3;Kamu/eğitim/sağlık katma değeri;2.3;% yıllık;"İlk tahmin; zincirlenmiş hacim; bileşen büyüme oranı katkı puanı değildir."
+TG;Türkiye;2026 Ç3;Ticaret/ulaştırma/konaklama katma değeri;1.4;% yıllık;"İlk tahmin; zincirlenmiş hacim; bileşen büyüme oranı katkı puanı değildir."
+TG;Türkiye;2026 Ç3;Hanehalkı tüketimi;2.9;% yıllık;"İlk tahmin; zincirlenmiş hacim; bileşen büyüme oranı katkı puanı değildir."
+TG;Türkiye;2026 Ç3;Kamu tüketimi;0.2;% yıllık;"İlk tahmin; zincirlenmiş hacim; bileşen büyüme oranı katkı puanı değildir."
+TG;Türkiye;2026 Ç3;Sabit sermaye yatırımı;-1;% yıllık;"İlk tahmin; zincirlenmiş hacim; bileşen büyüme oranı katkı puanı değildir."
+TG;Türkiye;2026 Ç3;Mal ve hizmet ihracat hacmi;-0.6;% yıllık;"İlk tahmin; zincirlenmiş hacim; bileşen büyüme oranı katkı puanı değildir."
+TG;Türkiye;2026 Ç3;Mal ve hizmet ithalat hacmi;-4.9;% yıllık;"İlk tahmin; zincirlenmiş hacim; bileşen büyüme oranı katkı puanı değildir."
+TG;Türkiye;2026 Ç3;Reel GSYH;0.6;% çeyreklik;Mevsim ve takvim düzeltilmiş ilk tahmin.
+TS;Türkiye;2026 Ç3;İnşaat yatırımı;-1.9;% yıllık;"SBB; hacim değişimi."
+TS;Türkiye;2026 Ç3;Makine teçhizat yatırımı;-1.6;% yıllık;"SBB; hacim değişimi."
+TS;Türkiye;2026 Ç3;Net dış talep katkısı;0.8;yüzde puan yıllık;"İthalat hacmi daha hızlı düştüğü için pozitif katkı; ihracat büyümesi değildir."
+TI;Türkiye;2026-09;Sanayi üretimi;2.6;% yıllık;Takvim düzeltilmiş
+TI;Türkiye;2026-09;İmalat üretimi;2.6;% yıllık;Takvim düzeltilmiş
+TI;Türkiye;2026-09;Madencilik;1.2;% yıllık;Takvim düzeltilmiş
+TI;Türkiye;2026-09;Elektrik/gaz/buhar;4;% yıllık;Takvim düzeltilmiş
+TI;Türkiye;2026-09;Sanayi üretimi;2.1;% aylık;Mevsim ve takvim düzeltilmiş
+TI;Türkiye;2026-09;İmalat üretimi;2.3;% aylık;Mevsim ve takvim düzeltilmiş
+TI;Türkiye;2026-09;Madencilik;1.1;% aylık;Mevsim ve takvim düzeltilmiş
+TI;Türkiye;2026-09;Elektrik/gaz/buhar;0.1;% aylık;Mevsim ve takvim düzeltilmiş
+TL;Türkiye;2026-10;İşsizlik;8.3;%;"Mevsim düzeltilmiş; atıl işgücünde takvim etkisi de giderilmiştir."
+TL;Türkiye;2026-10;Genç işsizliği;14.4;%;"Mevsim düzeltilmiş; atıl işgücünde takvim etkisi de giderilmiştir."
+TL;Türkiye;2026-10;Atıl işgücü;31.6;%;"Mevsim düzeltilmiş; atıl işgücünde takvim etkisi de giderilmiştir."
+TL;Türkiye;2026-10;İşgücüne katılma;52.8;%;"Mevsim düzeltilmiş; atıl işgücünde takvim etkisi de giderilmiştir."
+TL;Türkiye;2026-10;İstihdam oranı;48.5;%;"Mevsim düzeltilmiş; atıl işgücünde takvim etkisi de giderilmiştir."
+TL;Türkiye;2026-10;İstihdam;32582;bin kişi;Mevsim düzeltilmiş.
+TL;Türkiye;2026-10;Fiili haftalık çalışma;41.8;saat;Mevsim ve takvim düzeltilmiş 15+ istihdam.
+TQ;Türkiye;2026 Ç3;İşsizlik;8.1;%;Çeyreklik, aylık Ekimle birleştirmeyin.
+TQ;Türkiye;2026 Ç3;Genç işsizliği;14.1;%;Çeyreklik, aylık Ekimle birleştirmeyin.
+TQ;Türkiye;2026 Ç3;Atıl işgücü;30.9;%;Çeyreklik, aylık Ekimle birleştirmeyin.
+TH;Türkiye;2026 Ç3;Ücretli istihdam (kapsanan sektörler);1.8;% yıllık;"Sanayi, inşaat, ticaret ve hizmet kapsamı; ulusal GSYH paydası değildir."
+TH;Türkiye;2026 Ç3;Ücretli çalışılan saat (kapsanan sektörler);-0.6;% yıllık;"Sanayi, inşaat, ticaret ve hizmet kapsamı; ulusal GSYH paydası değildir."
+TH;Türkiye;2026 Ç3;Sanayi ücretli istihdamı;-1.2;% yıllık;"Sanayi, inşaat, ticaret ve hizmet kapsamı; ulusal GSYH paydası değildir."
+TH;Türkiye;2026 Ç3;Sanayi çalışılan saat;-2.6;% yıllık;"Sanayi, inşaat, ticaret ve hizmet kapsamı; ulusal GSYH paydası değildir."
+TH;Türkiye;2026 Ç3;Nominal saatlik işgücü maliyeti;37;% yıllık;"Sanayi, inşaat, ticaret ve hizmet kapsamı; ulusal GSYH paydası değildir."
+TH;Türkiye;2026 Ç3;Ücretli istihdam (kapsanan sektörler);0.5;% çeyreklik;Mevsim ve takvim düzeltilmiş.
+TH;Türkiye;2026 Ç3;Ücretli çalışılan saat (kapsanan sektörler);-2.1;% çeyreklik;Mevsim ve takvim düzeltilmiş.
+TH;Türkiye;2026 Ç3;Sanayi ücretli istihdamı;0.1;% çeyreklik;Mevsim ve takvim düzeltilmiş.
+TH;Türkiye;2026 Ç3;Sanayi çalışılan saat;-3.2;% çeyreklik;Mevsim ve takvim düzeltilmiş.
+TP;Türkiye;2026 Ç2;Sanayi çalışan başına üretim;4.1;% yıllık;"HMB; Ç2; tüm ekonomi değildir."
+TP;Türkiye;2026 Ç2;Sanayi saat başına üretim;1.4;% yıllık;"HMB; Ç2; tüm ekonomi değildir."
+TK;Türkiye;2026-11;İmalat kapasite kullanımı SA;74.1;%;"Anket; kapasite kullanımı üretim artış oranı değildir."
+TK;Türkiye;2026-11;İmalat kapasite kullanımı ham;74.4;%;"Anket; kapasite kullanımı üretim artış oranı değildir."
+TK;Türkiye;2026-11;Makine teçhizat kapasite kullanımı ham;64.1;%;"Anket; kapasite kullanımı üretim artış oranı değildir."
+TK;Türkiye;2026-11;Otomotiv kapasite kullanımı ham;73;%;"Anket; kapasite kullanımı üretim artış oranı değildir."
+TK;Türkiye;2026-11;Elektronik kapasite kullanımı ham;77.5;%;"Anket; kapasite kullanımı üretim artış oranı değildir."
+TK;Türkiye;2026-11;İlaç kapasite kullanımı ham;80.4;%;"Anket; kapasite kullanımı üretim artış oranı değildir."
+TC;Türkiye;2026-11;TÜFE;30.08;% yıllık;"3 Aralık yayını; TÜİK."
+TC;Türkiye;2026-11;TÜFE;1.11;% aylık;"3 Aralık yayını; TÜİK."
+TT;Türkiye;2026-11;Mal ihracatı;24.562;milyar cari USD;"Öncü; mal ticareti, nominal dolar; reel mal+hizmet ölçüsünden ayrıdır."
+TT;Türkiye;2026-11;Mal ithalatı;34.988;milyar cari USD;"Öncü; mal ticareti, nominal dolar; reel mal+hizmet ölçüsünden ayrıdır."
+TT;Türkiye;2026-11;Mal dış ticaret açığı;10.427;milyar cari USD;"Öncü; mal ticareti, nominal dolar; reel mal+hizmet ölçüsünden ayrıdır."
+TT;Türkiye;2026-11;Mal ihracatı;9.1;% yıllık;"Öncü; cari dolar"
+TT;Türkiye;2026-11;Mal ithalatı;14.7;% yıllık;"Öncü; cari dolar"
+TV;Türkiye;2026;Reel GSYH büyümesi;3.3;%;"OVP tahmini; gerçekleşme değil."
+INF;Türkiye;2026;Yıl sonu enflasyon;29.5;%;"TCMB Kasım rapor tahmini; IMF ortalama yıllık TÜFE ile aynı değil."
+BB;ABD;2026 Ç3;Reel GSYH;4.3;% çeyreklik yıllıklandırılmış;"İkinci tahmin; SAAR."
+BB;ABD;2026 Ç3;Özel yurtiçi nihai satış;5.8;% çeyreklik yıllıklandırılmış;"İkinci tahmin; SAAR."
+BB;ABD;2026 Ç3;Reel gayrisafi yurt içi gelir;4.4;% çeyreklik yıllıklandırılmış;"İkinci tahmin; SAAR."
+BB;ABD;2026 Ç3;PCE fiyatı;2.1;% çeyreklik yıllıklandırılmış;"İkinci tahmin; SAAR."
+BP;ABD;2026 Ç3;Tarım dışı iş kesimi çıktısı;3.7;% çeyreklik yıllıklandırılmış;"BLS öncü; ayrı kapsamlar, reel GSYH değil."
+BP;ABD;2026 Ç3;Tarım dışı çalışılan saat;0.1;% çeyreklik yıllıklandırılmış;"BLS öncü; ayrı kapsamlar, reel GSYH değil."
+BP;ABD;2026 Ç3;Tarım dışı saat başına üretim;3.6;% çeyreklik yıllıklandırılmış;"BLS öncü; ayrı kapsamlar, reel GSYH değil."
+BP;ABD;2026 Ç3;İmalat çıktısı;1.3;% çeyreklik yıllıklandırılmış;"BLS öncü; ayrı kapsamlar, reel GSYH değil."
+BP;ABD;2026 Ç3;İmalat çalışılan saat;1;% çeyreklik yıllıklandırılmış;"BLS öncü; ayrı kapsamlar, reel GSYH değil."
+BP;ABD;2026 Ç3;İmalat saat başına üretim;0.3;% çeyreklik yıllıklandırılmış;"BLS öncü; ayrı kapsamlar, reel GSYH değil."
+FE;ABD;2026-10;Sanayi üretimi;-0.4;% aylık;Fed G.17, 17 Kasım ilk veri vintajı.
+FE;ABD;2026-10;İmalat üretimi;0.3;% aylık;Fed G.17, 17 Kasım ilk veri vintajı.
+FE;ABD;2026-10;Madencilik;-0.8;% aylık;Fed G.17, 17 Kasım ilk veri vintajı.
+FE;ABD;2026-10;Kamu hizmetleri;-4.3;% aylık;Fed G.17, 17 Kasım ilk veri vintajı.
+FE;ABD;2026-10;Sanayi kapasite kullanımı;76.4;%;17 Kasım ilk yayın vintajı.
+EP;AB-27;2026-09;Sanayi üretimi;0.5;% aylık;Mevsim düzeltilmiş, ilk tahmin.
+EP;AB-27;2026-09;Sanayi üretimi;-0.8;% yıllık;İlk tahmin.
+EP;Avro alanı;2026-09;Sanayi üretimi;0.2;% aylık;Mevsim düzeltilmiş, ilk tahmin.
+EP;Avro alanı;2026-09;Sanayi üretimi;-1.5;% yıllık;İlk tahmin.
+UN;Dünya;2026 Ç2;İmalat üretimi;1.5;% çeyreklik;"UNIDO; harmonize; ihracat nominal, üretim endeksi hacim."
+UN;Dünya;2026 Ç2;İmalat ihracatı (cari USD);6.1;% çeyreklik;"UNIDO; harmonize; ihracat nominal, üretim endeksi hacim."
+UN;Dünya;2026 Ç2;Orta-yüksek ve yüksek teknoloji imalat üretimi;2;% çeyreklik;"UNIDO; harmonize; ihracat nominal, üretim endeksi hacim."
+UN;Dünya;2026 Ç2;Orta-yüksek ve yüksek teknoloji imalat ihracatı (cari USD);7.1;% çeyreklik;"UNIDO; harmonize; ihracat nominal, üretim endeksi hacim."
+CI;Çin;2026-10;Belirli büyüklük üstü sanayi reel katma değeri;4.8;% yıllık;Kapsam ulusal tüm imalat firmalarıyla birebir aynı değildir.
+CI;Çin;2026-10;İmalat reel katma değeri;5.4;% yıllık;Kapsam ulusal tüm imalat firmalarıyla birebir aynı değildir.
+CI;Çin;2026-10;Yüksek teknoloji imalatı reel katma değeri;17.6;% yıllık;Kapsam ulusal tüm imalat firmalarıyla birebir aynı değildir.
+CI;Çin;2026-10;Ekipman imalatı reel katma değeri;10.6;% yıllık;Kapsam ulusal tüm imalat firmalarıyla birebir aynı değildir.
+II;Hindistan;2026-10;Sanayi üretim endeksi;13.2;% yıllık;Hızlı ilk tahmin, baz 2022/23.
+II;Hindistan;2026-10;İmalat endeksi;14.3;% yıllık;Hızlı ilk tahmin, baz 2022/23.
+II;Hindistan;2026-10;Elektrik ve gaz;21;% yıllık;Hızlı ilk tahmin, baz 2022/23.
+FR;Fransa;2026 Ç3;GSYH;-0.2;% çeyreklik;27 Kasım detay.
+FR;Fransa;2026 Ç3;Hanehalkı satın alma gücü, tüketim birimi başına;0.2;% çeyreklik;27 Kasım detay.
+IT;İtalya;2026 Ç3;Hane tüketimi (toplam nihai tüketim);0.3;% çeyreklik;"1 Aralık detay; ilk tahminden sonra revize."
+IT;İtalya;2026 Ç3;Sabit sermaye yatırımı;-0.7;% çeyreklik;"1 Aralık detay; ilk tahminden sonra revize."
+IT;İtalya;2026 Ç3;İhracat;-0.8;% çeyreklik;"1 Aralık detay; ilk tahminden sonra revize."
+IT;İtalya;2026 Ç3;İthalat;0.3;% çeyreklik;"1 Aralık detay; ilk tahminden sonra revize."
+IT;İtalya;2026 Ç3;Sanayi reel katma değeri;-0.8;% çeyreklik;"1 Aralık detay; ilk tahminden sonra revize."
+TS2;Türkiye;2026;Reel büyüme beklentisi;2.9;%;"Piyasa katılımcısı anketi; TCMB tahmini değil."
+TS2;Türkiye;2027;Reel büyüme beklentisi;3.9;%;Piyasa katılımcısı anketi.
+TV;Türkiye;2027;Reel GSYH büyüme öngörüsü;4.2;%;OVP program öngörüsü.
+INF;Türkiye;2027;Yıl sonu enflasyon;21;%;TCMB Kasım rapor tahmini.
