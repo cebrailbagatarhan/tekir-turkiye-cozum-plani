@@ -36,3 +36,14 @@ TZOB'un Ankara, İzmir, İstanbul, Mersin, Antalya ve Bursa'dan yayımladığı 
 **Kaynaklar:** [Kasım 2026 TZOB](https://www.tzob.org.tr/kasim-ayinda-uretici-market-ile-girdi-fiyatlarinda-yasanan-degisimler/), [Kasım 2025 TZOB](https://www.tzob.org.tr/kasimureticimarket2025/), [Aralık 2025 TZOB](https://www.tzob.org.tr/2025-yili-ve-aralik-ayi-uretici-market-ile-girdi-fiyatlarinda-yasanan-degisimler/); diğer tarihler CSV'de satır bazında.
 
 Sonuç: 1 Ocak üretime ara verme çağrısının market fiyatına yansıdığı henüz bu gözlemlerle ölçülemez. Yeni TZOB gözlemlerinde aynı kapsamı ve ürün tanımını koruyun; fiyat artışını tek başına eyleme atfetmeyin.
+
+## Toptan/tescil fiyatı için birincil borsa gözlemleri (1 Ocak ek kontrol)
+
+İzmir Ticaret Borsasının [Kasım 2026 aylık bülteni, s.25](https://itb.org.tr/uploads/newsletters/30112026-aylik-tescil-bulteni.pdf#page=25) ile [16 Aralık 2026 günlük bülteni, s.7](https://itb.org.tr/uploads/newsletters/16122026-gunluk-tescil-bulteni.pdf#page=7) bütün piliç tescillerini ayrı satış şekillerinde veriyor. Tescil tutarı ve miktarından hesaplanan ağırlıklı fiyatlar:
+
+| Dönem | Tescil miktarı (kg) | Tescil tutarı (TL) | TL/kg |
+|---|---:|---:|---:|
+| Kasım 2026 | 1.660.772,52 | 180.391.584,67 | 108,62 |
+| 16 Aralık 2026 | 382.079,58 | 40.099.722,71 | 104,95 |
+
+Bu birincil yerel borsa fiyatı, canlı hayvan yetiştirme hakedişi veya belirli market zincirinin net satın alma sözleşmesi değildir. Tek gün ile aylık ortalamayı trend olarak kıyaslamayın; perakende fiyatı farklı tarih ve kapsam taşır. Entegre firmanın 35 TL canlı kg bakım bedeli iddiası, borsada bütün piliç satış fiyatı ve tüketici market fiyatı üç ayrı ticari aşamadır. CSV'ye TR-35 bölgesiyle iki ayrı gösterge gözlemi eklendi.
