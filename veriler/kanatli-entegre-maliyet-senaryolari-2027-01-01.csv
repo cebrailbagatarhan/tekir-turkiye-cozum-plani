@@ -1,0 +1,5 @@
+"status","name","feedPrice","fcr","chickPrice","fee","health","yieldRate","processing","feedPerKg","chickPerKg","costLive","costCarcass","maxFee","spread","live_kg","chicks_placed","benchmark_wholesale_tl_kg"
+"senaryo_gerceklesme_degil","Ucuz girdi",22,1.6,20,15,2,0.7,8,35.2,8.3481,60.5481,94.4973,22.3169,10.4527,35936.25,15000,104.95
+"senaryo_gerceklesme_degil","Orta",26,1.66,25,20,2,0.7,8,43.16,10.4351,75.5951,115.9931,12.2699,-11.0431,35936.25,15000,104.95
+"senaryo_gerceklesme_degil","35 TL üst bedel",26,1.66,25,35,2,0.7,8,43.16,10.4351,90.5951,137.4216,12.2699,-32.4716,35936.25,15000,104.95
+"senaryo_gerceklesme_degil","Pahalı girdi",30,1.8,35,35,3,0.65,12,54,14.6092,106.6092,176.0142,-11.1917,-71.0642,35936.25,15000,104.95
